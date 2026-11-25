@@ -1,13 +1,20 @@
 ---
-import { projectMeta, projectReadiness, projectStatusLabel } from "../../../functions/_lib/project-links.js";
+import {
+  projectMeta,
+  projectReadiness,
+  projectStatusLabel,
+  projectTypes,
+  validProjectUrl,
+} from "../../../functions/_lib/project-links.js";
 
 interface Props {
   project: any;
   authorMode: boolean;
   compact?: boolean;
+  index?: number;
   headingLevel?: "h2" | "h3";
 }
-const { project, authorMode, compact = false, headingLevel = "h2" } = Astro.props;
+const { project, authorMode, compact = false, index = 0, headingLevel = "h2" } = Astro.props;
 const Heading = headingLevel;
 const meta = projectMeta(project.frontMatter);
 const primary = meta.links[0];
@@ -19,7 +26,14 @@ const highlights = compact ? [] : meta.highlights.slice(0, 3);
 const isPrivate = meta.status === "private";
 const published = !(project.draft || project.hidden);
 const writingCount = (project.compendium?.pieces || 0) + (project.compendium?.linkedPosts || 0);
-const evidenceCount = meta.evidence.length;
+const evidenceItems = meta.evidence as Array<{ kind: string; title: string; src?: string; alt?: string }>;
+const evidenceCount = evidenceItems.length;
+const visualEvidence = evidenceItems.find((item) => (item.kind === "image" || item.kind === "diagram") && item.src);
+const rawCover = project.frontMatter?.image;
+const coverSrc = visualEvidence?.src || (validProjectUrl(rawCover) ? rawCover : "");
+const coverAlt = visualEvidence?.alt || visualEvidence?.title || project.frontMatter?.image_alt || project.title;
+const indexLabel = index > 0 ? String(index).padStart(2, "0") : "";
+const ledgerContext = [meta.period, meta.org].filter(Boolean).join(" · ");
 const compendiumParts = [
   writingCount > 0 ? `${writingCount} ${writingCount === 1 ? "writing" : "writings"}` : "",
   evidenceCount > 0 ? `${evidenceCount} ${evidenceCount === 1 ? "artifact" : "artifacts"}` : "",
@@ -31,25 +45,72 @@ const confirmPublish = published
   ? (`Unpublish “${project.title}”? It will no longer be visible on the public site.`)
   : (`Publish “${project.title}”? It will be visible on the public site.`);
 ---
-<article class={compact ? "project-entry is-compact" : "project-entry"}>
-  <div class="project-status">
-    {meta.status && <span class={"project-badge project-badge-" + meta.status}>{projectStatusLabel(meta.status)}</span>}
-    {authorMode && meta.featured && <span class="project-badge">Featured</span>}
-    {authorMode && <span class="project-badge">{published ? ("Published") : ("Draft")}</span>}
+<article class:list={["project-entry", { "is-compact": compact, "is-featured": meta.featured && !compact, "is-live": meta.status === "live" }]}>
+  <div class="project-card-ledger">
+    <div class="project-status">
+      {indexLabel && <span class="project-index-num">{indexLabel}</span>}
+      {meta.status && <span class={"project-badge project-badge-" + meta.status}>{projectStatusLabel(meta.status)}</span>}
+      {authorMode && meta.featured && <span class="project-badge">Featured</span>}
+      {authorMode && <span class="project-badge">{published ? ("Published") : ("Draft")}</span>}
+    </div>
+    {ledgerContext && <span class="project-ledger-context">{ledgerContext}</span>}
   </div>
-  <Heading class="project-title"><a href={href}>{project.title}</a></Heading>
-  {facts.length > 0 && <p class="project-facts-line">{facts.join(" · ")}</p>}
-  {compendiumParts.length > 0 && <p class="project-compendium-line">{compendiumParts.join(" · ")}</p>}
-  <p class="project-blurb">{project.summary}</p>
-  {highlights.length > 0 && <ul class="project-highlights">{highlights.map((item) => <li>{item}</li>)}</ul>}
-  {stack.length > 0 && <ul class="project-stack" aria-label="Stack">
-    {stack.map((item) => <li>{item}</li>)}
-    {hiddenStack > 0 && <li>+{hiddenStack}</li>}
-  </ul>}
-  {missing.length > 0 && <p class="project-missing">Missing: {missing.join(", ")}</p>}
+
+  <div class:list={["project-entry-body", { "project-entry-body--split": !compact }]}>
+    <div class="project-entry-main">
+      <Heading class="project-title"><a href={href}>{project.title}</a></Heading>
+      {facts.length > 0 && <p class="project-facts-line">{facts.join(" · ")}</p>}
+      {compendiumParts.length > 0 && <p class="project-compendium-line">{compendiumParts.join(" · ")}</p>}
+      <p class="project-blurb">{project.summary}</p>
+      {highlights.length > 0 && <ul class="project-highlights">{highlights.map((item) => <li>{item}</li>)}</ul>}
+      {stack.length > 0 && <ul class="project-stack" aria-label="Stack">
+        {stack.map((item) => <li>{item}</li>)}
+        {hiddenStack > 0 && <li>+{hiddenStack}</li>}
+      </ul>}
+      {missing.length > 0 && <p class="project-missing">Missing: {missing.join(", ")}</p>}
+    </div>
+
+    {!compact && (
+      <aside class="project-entry-aside" aria-label="Dossier contents">
+        {coverSrc && (
+          <a class="project-entry-cover" href={href} tabindex="-1" aria-hidden="true">
+            <img src={coverSrc} alt={coverAlt} loading="lazy" decoding="async" />
+          </a>
+        )}
+        <div class="project-manifest">
+          <div class="project-manifest-title">Dossier contents</div>
+          <dl class="project-manifest-rows">
+            <div>
+              <dt>Writings</dt>
+              <dd>{writingCount > 0 ? `${writingCount + 1} pieces` : "Overview"}</dd>
+            </div>
+            <div>
+              <dt>Evidence</dt>
+              <dd>{evidenceCount > 0 ? `${evidenceCount} ${evidenceCount === 1 ? "artifact" : "artifacts"}` : isPrivate ? "Confidential" : "Synthesis"}</dd>
+            </div>
+            <div>
+              <dt>Links</dt>
+              <dd>{meta.links.length > 0 ? `${meta.links.length} attached` : "—"}</dd>
+            </div>
+          </dl>
+          {meta.links.length > 0 && (
+            <ul class="project-manifest-links">
+              {meta.links.slice(0, 4).map((link: { type: keyof typeof projectTypes; label: string; href: string }) => (
+                <li>
+                  <span>{projectTypes[link.type]}</span>
+                  <a href={link.href}>{link.label} ↗</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </aside>
+    )}
+  </div>
+
   <div class="project-actions">
-    {primary && <a href={primary.href}>{primary.label} ↗</a>}
-    <a href={href}>{isPrivate ? ("Read the case study") : ("View project")} →</a>
+    {primary && <a class="project-action-primary" href={primary.href}>{primary.label} ↗</a>}
+    <a class="project-action-dossier" href={href}>{isPrivate ? ("Read the case study") : ("View project")} →</a>
     {authorMode && <button type="button" class="project-control" data-author-action="edit-post" data-source-path={project.sourcePath}>Edit</button>}
     {authorMode && <button type="button" class="project-control" data-author-action="toggle-featured" data-source-path={project.sourcePath} data-featured-to={meta.featured ? "off" : "on"}>{meta.featured ? ("Remove featured") : ("Feature")}</button>}
     {authorMode && <button type="button" class="project-control" data-author-action="toggle-publish" data-source-path={project.sourcePath} data-publish-to={published ? "draft" : "public"} data-confirm={confirmPublish}>{published ? ("Unpublish") : ("Publish")}</button>}

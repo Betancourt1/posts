@@ -6,6 +6,7 @@ import {
   projectMeta,
   projectPieceMeta,
   projectPieceTypeLabel,
+  projectSlugFromPath,
   projectStatusLabel,
   projectTypes,
 } from "../../../functions/_lib/project-links.js";
@@ -48,6 +49,7 @@ const facts = [
 const contentHref = (path: string) => (authorMode ? "/admin" : "") + path;
 const parent = contentHref("/proyectos-profesionales/");
 const projectNotebook = projectFolderForSourcePath(page.sourcePath);
+const dossierSlug = projectDossier?.slug || projectSlugFromPath(page.path);
 const pieces = projectDossier?.pieces || [];
 const linkedWritings = projectDossier?.linkedWritings || [];
 const totalWritings = pieces.length + linkedWritings.length;
@@ -58,20 +60,27 @@ const jumpSections = [
   evidence.length > 0 ? { id: "evidence", label: `Evidence (${evidence.length})` } : null,
   primary ? { id: "resources", label: `Resources (${meta.links.length})` } : null,
 ].filter(Boolean) as { id: string; label: string }[];
+const sectionIndex = (id: string) => {
+  const idx = jumpSections.findIndex((item) => item.id === id);
+  return idx >= 0 ? String(idx + 1).padStart(2, "0") : "";
+};
 ---
 
 <article class="project-overview">
   <header class="project-dossier-header">
     <div class="project-top-bar">
       <a class="project-parent" href={parent}>← Projects</a>
-      {authorMode && (
-        <div class="project-actions">
-          <button type="button" class="project-control" data-author-action="edit-post" data-source-path={page.sourcePath}>Edit project</button>
-          {projectNotebook && (
-            <button type="button" class="project-control" data-author-action="add-post" data-notebook={projectNotebook}>+ Add writing</button>
-          )}
-        </div>
-      )}
+      <div class="project-top-meta">
+        {dossierSlug && <span class="project-dossier-id">DOSSIER // {dossierSlug}</span>}
+        {authorMode && (
+          <div class="project-actions">
+            <button type="button" class="project-control" data-author-action="edit-post" data-source-path={page.sourcePath}>Edit project</button>
+            {projectNotebook && (
+              <button type="button" class="project-control" data-author-action="add-post" data-notebook={projectNotebook}>+ Add writing</button>
+            )}
+          </div>
+        )}
+      </div>
     </div>
     {meta.status && <p class="project-status"><span class={"project-badge project-badge-" + meta.status}>{projectStatusLabel(meta.status)}</span></p>}
     <h1>{page.title}</h1>
@@ -86,13 +95,23 @@ const jumpSections = [
     {meta.status === "private" && <p class="project-note">Private work: the code and data are confidential. This page describes the approach and results.</p>}
     {jumpSections.length > 1 && (
       <nav class="project-jump-nav" aria-label="Dossier sections">
-        {jumpSections.map((section) => <a href={"#" + section.id}>{section.label}</a>)}
+        {jumpSections.map((section, idx) => (
+          <a href={"#" + section.id}>
+            <span class="project-jump-num">{String(idx + 1).padStart(2, "0")}</span>
+            <span>{section.label}</span>
+          </a>
+        ))}
       </nav>
     )}
   </header>
 
   {bodyHtml && (
     <div id="overview" class="project-section">
+      {jumpSections.length > 1 && (
+        <div class="project-section-head">
+          <h2 class="project-section-eyebrow">{sectionIndex("overview")} / Overview</h2>
+        </div>
+      )}
       <section class="post-body" set:html={bodyHtml} />
     </div>
   )}
@@ -100,7 +119,7 @@ const jumpSections = [
   {(totalWritings > 0 || (authorMode && projectNotebook)) && (
     <section id="writings" class="project-section project-writings" aria-labelledby="project-writings-heading">
       <div class="project-section-head">
-        <h2 id="project-writings-heading" class="project-section-eyebrow">Expository writings</h2>
+        <h2 id="project-writings-heading" class="project-section-eyebrow">{sectionIndex("writings") ? `${sectionIndex("writings")} / ` : ""}Expository writings</h2>
         {authorMode && projectNotebook && (
           <button type="button" class="project-control" data-author-action="add-post" data-notebook={projectNotebook}>+ Add writing</button>
         )}
@@ -120,11 +139,12 @@ const jumpSections = [
                 </div>
                 <h3 class="project-writing-title"><a href={contentHref(piece.path)}>{piece.title}</a></h3>
                 {piece.summary && <p class="project-writing-summary">{piece.summary}</p>}
-                {authorMode && piece.sourcePath && (
-                  <div class="project-actions">
+                <div class="project-writing-footer">
+                  <a class="project-writing-read" href={contentHref(piece.path)}>Read piece →</a>
+                  {authorMode && piece.sourcePath && (
                     <button type="button" class="project-control" data-author-action="edit-post" data-source-path={piece.sourcePath}>Edit</button>
-                  </div>
-                )}
+                  )}
+                </div>
               </li>
             );
           })}
@@ -138,6 +158,9 @@ const jumpSections = [
                 </div>
                 <h3 class="project-writing-title"><a href={contentHref(post.path)}>{post.title}</a></h3>
                 {post.summary && <p class="project-writing-summary">{post.summary}</p>}
+                <div class="project-writing-footer">
+                  <a class="project-writing-read" href={contentHref(post.path)}>Read post →</a>
+                </div>
               </li>
             );
           })}
@@ -151,7 +174,7 @@ const jumpSections = [
   {evidence.length > 0 && (
     <section id="evidence" class="project-section project-evidence" aria-labelledby="project-evidence-heading">
       <div class="project-section-head">
-        <h2 id="project-evidence-heading" class="project-section-eyebrow">Evidence &amp; artifacts</h2>
+        <h2 id="project-evidence-heading" class="project-section-eyebrow">{sectionIndex("evidence") ? `${sectionIndex("evidence")} / ` : ""}Evidence &amp; artifacts</h2>
       </div>
       <div class="project-evidence-grid">
         {evidence.map((item) => {
@@ -210,7 +233,7 @@ const jumpSections = [
 
   {primary && (
     <section id="resources" class="project-section" aria-labelledby="project-resources-heading">
-      <h2 id="project-resources-heading" class="project-section-eyebrow">Code &amp; resources</h2>
+      <h2 id="project-resources-heading" class="project-section-eyebrow">{sectionIndex("resources") ? `${sectionIndex("resources")} / ` : ""}Code &amp; resources</h2>
       <nav class="project-resources" aria-label="Project resources">
         <div class="project-primary">
           <span>{projectTypes[primary.type]}</span>

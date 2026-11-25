@@ -85,4 +85,6 @@ test("project dossier overview and piece views expose writings, evidence, and na
   assert.match(piece, /\/js\/image-viewer\.js/);
 
   assert.match(entry, /project-compendium-line/);
+  assert.match(entry, /project-manifest/);
+  assert.match(overview, /project-dossier-id/);
 });

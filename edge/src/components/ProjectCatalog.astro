@@ -14,12 +14,26 @@ const isFeatured = (project: any) => projectMeta(project.frontMatter).featured;
 const featured = sortProjects(projects.filter(isFeatured));
 const more = sortProjects(projects.filter((project) => !isFeatured(project)));
 const grouped = featured.length > 0 && more.length > 0;
-const groups: { id: string; heading: string; entries: any[]; compact: boolean }[] = [
-  { id: "featured", heading: "Featured", entries: featured, compact: false },
-  { id: "more", heading: "More work", entries: more, compact: true },
+const groups: { id: string; heading: string; entries: any[]; compact: boolean; startIndex: number }[] = [
+  { id: "featured", heading: "Featured dossiers", entries: featured, compact: false, startIndex: 1 },
+  { id: "more", heading: "Archive", entries: more, compact: true, startIndex: featured.length + 1 },
 ].filter((group) => group.entries.length > 0);
+const totalWritings = projects.reduce(
+  (sum, project) => sum + (project.compendium?.pieces || 0) + (project.compendium?.linkedPosts || 0),
+  0,
+);
+const totalArtifacts = projects.reduce(
+  (sum, project) => sum + projectMeta(project.frontMatter).evidence.length,
+  0,
+);
+const ledgerParts = [
+  `${projects.length} ${projects.length === 1 ? "dossier" : "dossiers"}`,
+  totalWritings > 0 ? `${totalWritings} ${totalWritings === 1 ? "writing" : "writings"}` : "",
+  totalArtifacts > 0 ? `${totalArtifacts} ${totalArtifacts === 1 ? "artifact" : "artifacts"}` : "",
+].filter(Boolean);
 ---
-<header class="page-header">
+<header class="page-header project-catalog-header">
+  <p class="project-catalog-eyebrow">DOSSIER INDEX // {ledgerParts.join(" · ")}</p>
   <h1>{title}</h1>
   {description && <p class="lead">{description}</p>}
   {authorMode && <div class="project-actions"><button type="button" class="project-control" data-author-action="add-post" data-notebook={notebook}>New project</button>
@@ -29,9 +43,17 @@ const groups: { id: string; heading: string; entries: any[]; compact: boolean }[
   {groups.map((group) => (
     <div class={"project-group project-group-" + group.id}>
       {grouped && <h2 class="project-group-title">{group.heading}</h2>}
-      {group.entries.map((project) => (
-        <ProjectEntry project={project} authorMode={authorMode} compact={group.compact} headingLevel={grouped ? "h3" : "h2"} />
-      ))}
+      <div class={group.compact ? "project-grid-more" : "project-grid-featured"}>
+        {group.entries.map((project, idx) => (
+          <ProjectEntry
+            project={project}
+            authorMode={authorMode}
+            compact={group.compact}
+            index={group.startIndex + idx}
+            headingLevel={grouped ? "h3" : "h2"}
+          />
+        ))}
+      </div>
     </div>
   ))}
 </section>
