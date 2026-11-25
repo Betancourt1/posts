@@ -742,3 +742,104 @@ Undated fixture.
   assert.ok(months.every(({ key }) => /^\d{4}-\d{2}$/.test(key)));
   assert.ok(months.every(({ count }) => typeof count === "number"));
 });
+
+test("loads project dossiers, sub-pieces, linked writings, and catalog compendium counts from D1", async (t) => {
+  const mf = new Miniflare({
+    modules: true,
+    script: "export default { fetch() { return new Response('ok'); } }",
+    d1Databases: { DB: "PROJECT_DOSSIER_TEST_DB" },
+  });
+  t.after(() => mf.dispose());
+
+  const db = await mf.getD1Database("DB");
+  const sql = await readFile(migrationPath, "utf8");
+  for (const statement of migrationStatements(sql)) {
+    await db.prepare(statement).run();
+  }
+
+  const dossierFixtures = [
+    ["content/_index.md", "---\ntitle: Home\ndraft: false\n---\n"],
+    ["content/proyectos-profesionales/_index.md", "---\ntitle: Projects\ndraft: false\n---\n"],
+    ["content/posts/_index.md", "---\ntitle: Blog\ndraft: false\n---\n"],
+    ["content/proyectos-profesionales/math_dossier/index.md", `---
+title: Math Dossier
+date: 2026-06-01
+draft: false
+featured: true
+summary: 3D dependency explorer.
+evidence:
+  - kind: image
+    title: Cluster view
+    src: /uploads/cluster.png
+project_links:
+  - type: code
+    label: GitHub
+    href: https://github.com/example/math
+---
+Core synthesis.`],
+    ["content/proyectos-profesionales/math_dossier/architecture.md", `---
+title: Rendering Architecture
+date: 2026-06-02
+draft: false
+piece_type: architecture
+order: 1
+summary: Offline coordinate layout.
+---
+Architecture details.`],
+    ["content/proyectos-profesionales/math_dossier/benchmarks.md", `---
+title: Frame Budget Benchmarks
+date: 2026-06-03
+draft: false
+piece_type: analysis
+order: 2
+summary: 60 FPS measurements.
+---
+Benchmarks details.`],
+    ["content/posts/2026/junio/math_notes.md", `---
+title: Why Graphs Matter
+date: 2026-06-04
+draft: false
+project: math_dossier
+summary: Linked blog essay.
+---
+Essay body.`],
+  ];
+
+  for (const [index, [path, rawMarkdown]] of dossierFixtures.entries()) {
+    await replaceProjectedSource(db, projectSource({
+      path,
+      rawMarkdown,
+      blobSha: `dossier-blob-${index}`,
+      commitSha: "dossier-commit",
+      projectorVersion: "1",
+    }), null);
+  }
+  await finishProjection(db);
+
+  const catalog = await loadPublicPage(db, "/proyectos-profesionales/");
+  assert.equal(catalog.items.length, 1, "sub-pieces are excluded from the top-level catalog");
+  assert.equal(catalog.items[0].path, "/proyectos-profesionales/math_dossier/");
+  assert.deepEqual(catalog.items[0].compendium, { pieces: 2, linkedPosts: 1 });
+
+  const dossier = await loadPublicPage(db, "/proyectos-profesionales/math_dossier/");
+  assert.equal(dossier.projectContext, null);
+  assert.equal(dossier.projectDossier.slug, "math_dossier");
+  assert.deepEqual(
+    dossier.projectDossier.pieces.map((p) => p.title),
+    ["Rendering Architecture", "Frame Budget Benchmarks"],
+  );
+  assert.deepEqual(
+    dossier.projectDossier.linkedWritings.map((p) => p.title),
+    ["Why Graphs Matter"],
+  );
+
+  const firstPiece = await loadPublicPage(db, "/proyectos-profesionales/math_dossier/architecture/");
+  assert.equal(firstPiece.projectDossier, null);
+  assert.equal(firstPiece.projectContext.parent.title, "Math Dossier");
+  assert.equal(firstPiece.projectContext.prev, null);
+  assert.equal(firstPiece.projectContext.next.title, "Frame Budget Benchmarks");
+
+  const secondPiece = await loadPublicPage(db, "/proyectos-profesionales/math_dossier/benchmarks/");
+  assert.equal(secondPiece.projectContext.prev.title, "Rendering Architecture");
+  assert.equal(secondPiece.projectContext.next, null);
+});

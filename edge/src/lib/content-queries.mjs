@@ -1,5 +1,10 @@
 import { contentStoragePath } from "../../../functions/_lib/content-storage.js";
 import { sitePathForStoredRoute } from "../../../functions/_lib/paths.js";
+import {
+  isProjectPiecePath,
+  projectSlugFromPath,
+  sortProjectPieces,
+} from "../../../functions/_lib/project-links.js";
 import { renderMarkdown } from "./content-projector.mjs";
 import { catalogEntry, catalogOrder } from "./catalog.mjs";
 import { contentExcerpt } from "./content-excerpt.mjs";
@@ -623,4 +628,133 @@ export async function latestSyncTimestamp(db) {
   `).first();
 
   return row?.finishedAt || null;
+}
+
+export async function projectDossierPieces(db, slug, options = {}) {
+  const cleanSlug = String(slug || "").trim();
+  if (!cleanSlug) return [];
+  const { includeDrafts, includeHidden } = visibilityOptions(options);
+  const enPrefix = `/proyectos-profesionales/${cleanSlug}/%`;
+  const esPrefix = `/es/proyectos-profesionales/${cleanSlug}/%`;
+  const result = await db.prepare(`
+    SELECT
+      ${documentColumns("d", { body: options.body === true, tags: options.tags !== false })},
+      canonical.path AS path
+    FROM documents AS d
+    JOIN routes AS canonical
+      ON canonical.document_id = d.id
+     AND canonical.kind = 'canonical'
+    WHERE d.section = 'proyectos-profesionales'
+      AND d.kind = 'page'
+      AND (canonical.path LIKE ? OR canonical.path LIKE ?)
+      AND (? = 1 OR d.draft = 0)
+      AND (? = 1 OR d.hidden = 0)
+      AND ${catalogEntry()}
+    LIMIT ?
+  `).bind(enPrefix, esPrefix, includeDrafts, includeHidden, positiveLimit(options.limit, 200)).all();
+
+  const pieces = hydrateDocuments(result).filter(
+    (doc) => isProjectPiecePath(doc.path) && projectSlugFromPath(doc.path) === cleanSlug,
+  );
+  return sortProjectPieces(pieces);
+}
+
+export async function projectLinkedWritings(db, slug, internalPaths = [], options = {}) {
+  const cleanSlug = String(slug || "").trim();
+  const normalizedPaths = new Set(
+    (Array.isArray(internalPaths) ? internalPaths : [])
+      .filter((href) => typeof href === "string" && href.startsWith("/"))
+      .map((href) => normalizeRoute(href)),
+  );
+  if (!cleanSlug && !normalizedPaths.size) return [];
+
+  const { includeDrafts, includeHidden } = visibilityOptions(options);
+  const byProjectResult = cleanSlug
+    ? await db.prepare(`
+      SELECT
+        ${documentColumns("d", { body: false, tags: false })},
+        canonical.path AS path
+      FROM documents AS d
+      JOIN routes AS canonical
+        ON canonical.document_id = d.id
+       AND canonical.kind = 'canonical'
+      WHERE d.section = 'posts'
+        AND d.kind = 'page'
+        AND lower(COALESCE(json_extract(d.frontmatter_json, '$.project'), '')) = lower(?)
+        AND (? = 1 OR d.draft = 0)
+        AND (? = 1 OR d.hidden = 0)
+        AND ${catalogEntry()}
+      ORDER BY
+        CASE WHEN d.date IS NULL OR d.date = '' THEN 1 ELSE 0 END,
+        d.date DESC,
+        d.title COLLATE NOCASE ASC
+      LIMIT 100
+    `).bind(cleanSlug, includeDrafts, includeHidden).all()
+    : { results: [] };
+
+  const seen = new Map();
+  for (const doc of hydrateDocuments(byProjectResult)) {
+    seen.set(doc.path, doc);
+  }
+
+  for (const targetPath of normalizedPaths) {
+    if (seen.has(targetPath)) continue;
+    const doc = await resolveDocument(db, targetPath, { ...options, tags: false })
+      || await resolveDocument(db, `/es${targetPath}`, { ...options, tags: false });
+    if (!doc || doc.kind !== "page") continue;
+    if (!options.includeHidden && doc.hidden) continue;
+    const sitePath = sitePathForStoredRoute(doc.canonicalPath || doc.path);
+    seen.set(sitePath, { ...doc, path: sitePath });
+  }
+
+  return [...seen.values()];
+}
+
+export async function projectCompendiumCounts(db, options = {}) {
+  const { includeDrafts, includeHidden } = visibilityOptions(options);
+  const [piecesResult, linkedResult] = await Promise.all([
+    db.prepare(`
+      SELECT canonical.path AS path
+      FROM documents AS d
+      JOIN routes AS canonical
+        ON canonical.document_id = d.id
+       AND canonical.kind = 'canonical'
+      WHERE d.section = 'proyectos-profesionales'
+        AND d.kind = 'page'
+        AND (? = 1 OR d.draft = 0)
+        AND (? = 1 OR d.hidden = 0)
+        AND ${catalogEntry()}
+    `).bind(includeDrafts, includeHidden).all(),
+    db.prepare(`
+      SELECT lower(json_extract(d.frontmatter_json, '$.project')) AS slug
+      FROM documents AS d
+      WHERE d.section = 'posts'
+        AND d.kind = 'page'
+        AND json_extract(d.frontmatter_json, '$.project') IS NOT NULL
+        AND trim(json_extract(d.frontmatter_json, '$.project')) <> ''
+        AND (? = 1 OR d.draft = 0)
+        AND (? = 1 OR d.hidden = 0)
+        AND ${catalogEntry()}
+    `).bind(includeDrafts, includeHidden).all(),
+  ]);
+
+  const counts = {};
+  const ensure = (slug) => {
+    if (!counts[slug]) counts[slug] = { pieces: 0, linkedPosts: 0 };
+    return counts[slug];
+  };
+
+  for (const row of piecesResult.results || []) {
+    const sitePath = sitePathForStoredRoute(row.path);
+    if (!isProjectPiecePath(sitePath)) continue;
+    const slug = projectSlugFromPath(sitePath);
+    if (slug) ensure(slug).pieces += 1;
+  }
+
+  for (const row of linkedResult.results || []) {
+    const slug = String(row.slug || "").trim();
+    if (slug) ensure(slug).linkedPosts += 1;
+  }
+
+  return counts;
 }

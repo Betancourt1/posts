@@ -7,7 +7,7 @@
   var opener = null;
   var openingAnimation = null;
 
-  document.querySelectorAll(".post .post-body img, .post-featured-image img, .photo-post-figure img").forEach(function (image) {
+  document.querySelectorAll(".post .post-body img, .post-featured-image img, .photo-post-figure img, .project-overview .post-body img, .project-evidence-media img").forEach(function (image) {
     var trigger = image.closest("a") || image;
     image.classList.add("image-expandable");
     trigger.setAttribute("aria-haspopup", "dialog");

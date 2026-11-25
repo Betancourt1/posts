@@ -1,6 +1,24 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { applyProjectFields, projectFields, projectMeta, projectOrder, projectReadiness, sortProjects } from "./project-links.js";
+import {
+  applyProjectFields,
+  applyProjectPieceFields,
+  isProjectPiecePath,
+  isProjectPieceSourcePath,
+  isProjectRootPath,
+  isProjectRootSourcePath,
+  projectFields,
+  projectFolderForSourcePath,
+  projectMeta,
+  projectNotebookSlug,
+  projectOrder,
+  projectPieceFields,
+  projectPieceMeta,
+  projectReadiness,
+  projectSlugFromPath,
+  sortProjectPieces,
+  sortProjects,
+} from "./project-links.js";
 
 const link = { type: "code", label: "Repo", href: "https://example.org/" };
 
@@ -13,13 +31,13 @@ test("projectMeta normalizes hand-written front matter", () => {
   assert.deepEqual(meta, {
     role: "Lead developer", period: "2026", org: "", status: "live",
     highlights: ["a", "b", "c", "d"], technologies: ["Python", "SQL"],
-    links: [link], order: 3, featured: true,
+    links: [link], evidence: [], order: 3, featured: true,
   });
 });
 
 test("projectMeta tolerates missing or malformed values", () => {
   assert.deepEqual(projectMeta(), {
-    role: "", period: "", org: "", status: "", highlights: [], technologies: [], links: [], order: null, featured: false,
+    role: "", period: "", org: "", status: "", highlights: [], technologies: [], links: [], evidence: [], order: null, featured: false,
   });
   const meta = projectMeta({ project_links: "https://example.org/", status: "<script>", order: "abc", highlights: 5 });
   assert.deepEqual([meta.links, meta.status, meta.order, meta.highlights], [[], "", null, []]);
@@ -90,4 +108,52 @@ test("projectReadiness lists what a catalog entry still needs", () => {
 test("projectFields still rejects invalid resources", () => {
   assert.throws(() => projectFields({ project_links: [{ type: "code", label: "x", href: "javascript:alert(1)" }] }));
   assert.throws(() => projectFields({ project_links: "nope" }));
+});
+
+test("project evidence normalizes valid artifacts and rejects unsafe URLs", () => {
+  const evidence = [
+    { kind: "image", title: "Architecture diagram", src: "/uploads/arch.png", caption: "Multi-gRPC stack" },
+    { kind: "code", title: "Core query", language: "SQL", snippet: "SELECT 1;\nSELECT 2;", href: "https://github.com/example/repo" },
+    { kind: "interactive", title: "3D map", src: "/visuals/map.html" },
+    { kind: "document", title: "Thesis PDF", href: "https://example.org/paper.pdf" },
+  ];
+  const fields = projectFields({ evidence });
+  assert.equal(fields.evidence.length, 4);
+  assert.equal(fields.evidence[1].language, "sql");
+  assert.equal(fields.evidence[1].snippet, "SELECT 1;\nSELECT 2;");
+
+  assert.throws(() => projectFields({ evidence: [{ kind: "image", title: "Bad", src: "javascript:alert(1)" }] }));
+  assert.throws(() => projectFields({ evidence: [{ kind: "interactive", title: "HTTP", src: "http://example.org/embed" }] }));
+  assert.throws(() => projectFields({ evidence: [{ kind: "code", title: "Empty" }] }));
+});
+
+test("project dossier path helpers and piece normalization work for flat and folder projects", () => {
+  assert.equal(isProjectRootPath("/proyectos-profesionales/math/"), true);
+  assert.equal(isProjectPiecePath("/proyectos-profesionales/math/pipeline/"), true);
+  assert.equal(isProjectPiecePath("/proyectos-profesionales/math/"), false);
+  assert.equal(projectSlugFromPath("/proyectos-profesionales/math/pipeline/"), "math");
+
+  assert.equal(isProjectRootSourcePath("content/proyectos-profesionales/math.md"), true);
+  assert.equal(isProjectRootSourcePath("content/proyectos-profesionales/math/index.md"), true);
+  assert.equal(isProjectRootSourcePath("content/proyectos-profesionales/_index.md"), false);
+  assert.equal(isProjectRootSourcePath("content/proyectos-profesionales/math/pipeline.md"), false);
+
+  assert.equal(isProjectPieceSourcePath("content/proyectos-profesionales/math/pipeline.md"), true);
+  assert.equal(isProjectPieceSourcePath("content/proyectos-profesionales/math/index.md"), false);
+  assert.equal(projectFolderForSourcePath("content/proyectos-profesionales/math.md"), "content/proyectos-profesionales/math");
+  assert.equal(projectFolderForSourcePath("content/proyectos-profesionales/math/index.md"), "content/proyectos-profesionales/math");
+  assert.equal(projectNotebookSlug("content/proyectos-profesionales/math"), "math");
+
+  assert.deepEqual(projectPieceMeta({ piece_type: "Architecture", order: "2" }), { pieceType: "architecture", order: 2 });
+  assert.deepEqual(projectPieceFields({ piece_type: "devlog", order: 1 }), { piece_type: "devlog", order: 1 });
+  const pieceFm = { title: "Notes", piece_type: "nope", order: "abc" };
+  applyProjectPieceFields(pieceFm);
+  assert.deepEqual(pieceFm, { title: "Notes" });
+
+  const ordered = sortProjectPieces([
+    { title: "B", date: "2026-01-01", frontMatter: {} },
+    { title: "A", date: "2026-01-02", frontMatter: { order: 2 } },
+    { title: "C", date: "2025-12-01", frontMatter: { order: 1 } },
+  ]);
+  assert.deepEqual(ordered.map((p) => p.title), ["C", "A", "B"]);
 });

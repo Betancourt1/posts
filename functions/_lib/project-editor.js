@@ -1,9 +1,24 @@
-import { projectStatuses, projectTypes } from "./project-links.js";
+import { projectEvidenceKinds, projectPieceTypes, projectStatuses, projectTypes } from "./project-links.js";
 
 // Section headings for a new case study. The page title is already the h1, so these start at h2.
 export const projectCaseSkeleton = "## Problem\n\n## What I built\n\n## Outcome\n\n## How it works\n";
 
 export const projectEditorMarkup = `
+<section id="project-piece-editor" aria-label="Project writing" hidden>
+  <fieldset class="project-group">
+    <legend>Project writing</legend>
+    <div class="project-grid">
+      <label>Piece type
+        <select id="project-piece-type">
+          <option value="">General writing</option>
+          ${Object.entries(projectPieceTypes).map(([type, label]) => `<option value="${type}">${label}</option>`).join("")}
+        </select>
+      </label>
+      <label>Order in dossier <input id="project-piece-order" type="number" step="1" placeholder="1" inputmode="numeric"></label>
+    </div>
+    <small>This piece appears inside the parent project’s Expository writings section.</small>
+  </fieldset>
+</section>
 <section id="project-editor" aria-label="Project" hidden>
   <fieldset class="project-group">
     <legend>Presentation</legend>
@@ -26,6 +41,14 @@ export const projectEditorMarkup = `
       <span id="project-results-label">Results (up to 4)</span>
       <div id="project-highlights" role="group" aria-labelledby="project-results-label"></div>
       <button type="button" id="project-highlight-add">Add result</button>
+    </div>
+  </fieldset>
+  <fieldset class="project-group">
+    <legend>Evidence &amp; artifacts</legend>
+    <p>Attach curated visuals, diagrams, videos, interactive embeds, code excerpts, or documents to this project dossier.</p>
+    <div id="project-evidence-rows"></div>
+    <div class="project-tools">
+      <button type="button" id="project-evidence-add">Add evidence</button>
     </div>
   </fieldset>
   <fieldset class="project-group">
@@ -58,6 +81,23 @@ export const projectEditorMarkup = `
       </div>
     </fieldset>
   </template>
+  <template id="project-evidence-row">
+    <fieldset>
+      <legend>Evidence</legend>
+      <select data-ev="kind" aria-label="Evidence kind">${Object.entries(projectEvidenceKinds).map(([kind, label]) => `<option value="${kind}">${label}</option>`).join("")}</select>
+      <input data-ev="title" aria-label="Evidence title" placeholder="Title or label" autocomplete="off">
+      <input data-ev="src" aria-label="Media or embed source" placeholder="/uploads/… or https://…" autocomplete="off">
+      <input data-ev="href" aria-label="External or site link" placeholder="Optional link (https://… or /path/)" autocomplete="off">
+      <input data-ev="caption" aria-label="Caption" placeholder="Short explanation or context" autocomplete="off">
+      <input data-ev="language" aria-label="Code language" placeholder="Code language (e.g. python, sql)" autocomplete="off" hidden>
+      <textarea data-ev="snippet" aria-label="Code snippet" rows="4" placeholder="Code excerpt" hidden></textarea>
+      <div class="project-row-actions">
+        <button type="button" data-move="up" aria-label="Move evidence up">↑</button>
+        <button type="button" data-move="down" aria-label="Move evidence down">↓</button>
+        <button type="button" data-remove>Remove</button>
+      </div>
+    </fieldset>
+  </template>
   <template id="project-highlight-row">
     <div class="project-highlight">
       <input aria-label="Result" placeholder="A concrete result" autocomplete="off">
@@ -67,19 +107,21 @@ export const projectEditorMarkup = `
 </section>`;
 
 export const projectEditorStyles = `
-#project-editor { margin-block: 1.2rem 2rem; }
+#project-editor, #project-piece-editor { margin-block: 1.2rem 2rem; }
 #project-editor [hidden] { display: none !important; }
-#project-editor p, #project-editor small, #writing-status { color: var(--muted); }
-#project-editor small { display: block; margin: .3rem 0; }
-#project-editor .project-group { border: 1px solid var(--line); margin: 0 0 1rem; padding: .8rem; min-width: 0; }
-#project-editor .project-group > legend { padding-inline: .4rem; font-size: 1rem; }
-#project-editor label { display: block; font-size: .85rem; color: var(--muted); }
+#project-piece-editor [hidden] { display: none !important; }
+#project-editor p, #project-editor small, #project-piece-editor small, #writing-status { color: var(--muted); }
+#project-editor small, #project-piece-editor small { display: block; margin: .3rem 0; }
+#project-editor .project-group, #project-piece-editor .project-group { border: 1px solid var(--line); margin: 0 0 1rem; padding: .8rem; min-width: 0; }
+#project-editor .project-group > legend, #project-piece-editor .project-group > legend { padding-inline: .4rem; font-size: 1rem; }
+#project-editor label, #project-piece-editor label { display: block; font-size: .85rem; color: var(--muted); }
 #project-editor label.project-check { display: flex; align-items: center; gap: .5rem; align-self: end; min-height: 2.6rem; color: var(--ink); }
-#project-editor .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .6rem 1rem; margin-bottom: .6rem; }
-#project-editor :is(button, select, input:not([type="checkbox"])) { font: inherit; color: var(--ink); background: var(--panel); padding: .45rem; border: 1px solid var(--line); min-height: 2.4rem; }
-#project-editor label :is(select, input:not([type="checkbox"])) { display: block; width: 100%; margin-top: .2rem; }
+#project-editor .project-grid, #project-piece-editor .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .6rem 1rem; margin-bottom: .6rem; }
+#project-editor :is(button, select, textarea, input:not([type="checkbox"])), #project-piece-editor :is(button, select, input:not([type="checkbox"])) { font: inherit; color: var(--ink); background: var(--panel); padding: .45rem; border: 1px solid var(--line); min-height: 2.4rem; }
+#project-editor label :is(select, input:not([type="checkbox"])), #project-piece-editor label :is(select, input:not([type="checkbox"])) { display: block; width: 100%; margin-top: .2rem; }
 #project-editor fieldset fieldset { border: 1px solid var(--line); margin: .6rem 0; padding: .6rem; }
-#project-editor fieldset fieldset input { display: block; width: 100%; margin: .35rem 0; }
+#project-editor fieldset fieldset :is(input, textarea) { display: block; width: 100%; margin: .35rem 0; }
+#project-editor fieldset fieldset textarea { font-family: monospace; font-size: .85rem; resize: vertical; }
 #project-editor .project-results { margin-top: .8rem; font-size: .85rem; color: var(--muted); }
 #project-editor .project-highlight { display: flex; gap: .5rem; margin: .35rem 0; }
 #project-editor .project-highlight input { flex: 1; min-width: 0; }
@@ -103,8 +145,8 @@ export const projectEditorStyles = `
 #project-preview li { padding: .05rem .45rem; border: 1px solid var(--line); font-size: .75rem; color: var(--muted); }
 #project-preview .pv-actions { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .9rem; color: var(--accent); }
 @media (max-width: 640px) {
-  #project-editor :is(button, select, input:not([type="checkbox"])) { min-height: 44px; }
-  #project-editor .project-grid { grid-template-columns: 1fr; }
+  #project-editor :is(button, select, input:not([type="checkbox"])), #project-piece-editor :is(button, select, input:not([type="checkbox"])) { min-height: 44px; }
+  #project-editor .project-grid, #project-piece-editor .project-grid { grid-template-columns: 1fr; }
 }
 `;
 
@@ -112,13 +154,17 @@ export const projectEditorStyles = `
 // Uses string concatenation only: this source lives inside a String.raw template.
 export const projectEditorScript = "var PROJECT_STATUSES = " + JSON.stringify(projectStatuses) + ";\n" +
   "var PROJECT_TYPES = " + JSON.stringify(projectTypes) + ";\n" +
+  "var PROJECT_EVIDENCE_KINDS = " + JSON.stringify(projectEvidenceKinds) + ";\n" +
+  "var PROJECT_PIECE_TYPES = " + JSON.stringify(projectPieceTypes) + ";\n" +
   "var PROJECT_CASE_SKELETON = " + JSON.stringify(projectCaseSkeleton) + ";\n" +
   String.raw`
 // hooks: { title(), summary(), tags(), bodyEmpty(), insert(markdown) } read the surrounding editor.
 function bindProjectEditor(onEdit, request, hooks) {
   const MAX_RESULTS = 4;
   const panel = document.querySelector("#project-editor");
+  const piecePanel = document.querySelector("#project-piece-editor");
   const rows = panel.querySelector("#project-rows");
+  const evidenceRows = panel.querySelector("#project-evidence-rows");
   const featured = panel.querySelector("#project-featured");
   const picker = panel.querySelector("#writing-select");
   const status = panel.querySelector("#writing-status");
@@ -128,6 +174,8 @@ function bindProjectEditor(onEdit, request, hooks) {
   const preview = panel.querySelector("#project-preview");
   const previewNote = panel.querySelector("#project-preview-note");
   const field = (name) => panel.querySelector("#project-" + name);
+  const pieceTypeField = piecePanel.querySelector("#project-piece-type");
+  const pieceOrderField = piecePanel.querySelector("#project-piece-order");
   const labelHints = {
     demo: "View the demo",
     code: "Browse the repository",
@@ -166,8 +214,17 @@ function bindProjectEditor(onEdit, request, hooks) {
     if (known(labelHints, type)) row.querySelectorAll("input")[0].placeholder = labelHints[type];
   }
 
+  function refreshEvidenceRow(row) {
+    const kind = row.querySelector('[data-ev="kind"]').value;
+    const isCode = kind === "code";
+    row.querySelector('[data-ev="src"]').hidden = isCode;
+    row.querySelector('[data-ev="language"]').hidden = !isCode;
+    row.querySelector('[data-ev="snippet"]').hidden = !isCode;
+  }
+
   function renumber() {
     Array.from(rows.children).forEach((row, index) => { row.querySelector("legend").textContent = "Resource " + (index + 1); });
+    Array.from(evidenceRows.children).forEach((row, index) => { row.querySelector("legend").textContent = "Evidence " + (index + 1); });
     Array.from(highlightList.children).forEach((row, index) => {
       row.querySelector("input").setAttribute("aria-label", "Result " + (index + 1));
     });
@@ -189,6 +246,23 @@ function bindProjectEditor(onEdit, request, hooks) {
     return row;
   }
 
+  function addEvidence(item) {
+    item = item || {};
+    const row = panel.querySelector("#project-evidence-row").content.firstElementChild.cloneNode(true);
+    const kind = known(PROJECT_EVIDENCE_KINDS, item.kind) ? item.kind : "image";
+    row.querySelector('[data-ev="kind"]').value = kind;
+    row.querySelector('[data-ev="title"]').value = plain(item.title);
+    row.querySelector('[data-ev="src"]').value = plain(item.src);
+    row.querySelector('[data-ev="href"]').value = plain(item.href);
+    row.querySelector('[data-ev="caption"]').value = plain(item.caption);
+    row.querySelector('[data-ev="language"]').value = plain(item.language);
+    row.querySelector('[data-ev="snippet"]').value = plain(item.snippet);
+    evidenceRows.append(row);
+    refreshEvidenceRow(row);
+    renumber();
+    return row;
+  }
+
   function addHighlight(value) {
     if (highlightList.children.length >= MAX_RESULTS) return null;
     const row = panel.querySelector("#project-highlight-row").content.firstElementChild.cloneNode(true);
@@ -198,10 +272,35 @@ function bindProjectEditor(onEdit, request, hooks) {
     return row;
   }
 
+  function parseInteger(raw) {
+    const text = plain(raw).trim();
+    const number = Number(text);
+    return text && Number.isFinite(number) ? Math.trunc(number) : "";
+  }
+
   function order() {
-    const raw = field("order").value.trim();
-    const number = Number(raw);
-    return raw && Number.isFinite(number) ? Math.trunc(number) : "";
+    return parseInteger(field("order").value);
+  }
+
+  function readEvidence() {
+    return Array.from(evidenceRows.children, (row) => {
+      const kind = row.querySelector('[data-ev="kind"]').value;
+      const item = {
+        kind: kind,
+        title: row.querySelector('[data-ev="title"]').value.trim(),
+      };
+      const src = row.querySelector('[data-ev="src"]').value.trim();
+      const href = row.querySelector('[data-ev="href"]').value.trim();
+      const caption = row.querySelector('[data-ev="caption"]').value.trim();
+      const language = row.querySelector('[data-ev="language"]').value.trim();
+      const snippet = row.querySelector('[data-ev="snippet"]').value.trimEnd();
+      if (src && kind !== "code") item.src = src;
+      if (href) item.href = href;
+      if (caption) item.caption = caption;
+      if (kind === "code" && language) item.language = language;
+      if (kind === "code" && snippet) item.snippet = snippet;
+      return item;
+    }).filter((item) => item.title || item.src || item.href || item.caption || item.snippet);
   }
 
   function read() {
@@ -211,6 +310,7 @@ function bindProjectEditor(onEdit, request, hooks) {
         const [label, href] = row.querySelectorAll("input");
         return { type: row.querySelector("select").value, label: label.value.trim(), href: href.value.trim() };
       }).filter((link) => link.label || link.href),
+      evidence: readEvidence(),
       role: field("role").value.trim(),
       period: field("period").value.trim(),
       org: field("org").value.trim(),
@@ -218,6 +318,13 @@ function bindProjectEditor(onEdit, request, hooks) {
       order: order(),
       highlights: Array.from(highlightList.querySelectorAll("input"), (input) => input.value.trim()).filter(Boolean),
       technologies: field("stack").value.split(",").map((item) => item.trim()).filter(Boolean),
+    };
+  }
+
+  function readPiece() {
+    return {
+      piece_type: known(PROJECT_PIECE_TYPES, pieceTypeField.value) ? pieceTypeField.value : "",
+      order: parseInteger(pieceOrderField.value),
     };
   }
 
@@ -274,6 +381,10 @@ function bindProjectEditor(onEdit, request, hooks) {
     renderPreview(fields);
   }
 
+  piecePanel.addEventListener("input", () => {
+    onEdit();
+  });
+
   panel.addEventListener("input", (event) => {
     const row = event.target.closest("#project-rows > fieldset");
     if (row) {
@@ -285,6 +396,10 @@ function bindProjectEditor(onEdit, request, hooks) {
         if (type) select.value = type;
       }
       refreshRow(row);
+    }
+    const evRow = event.target.closest("#project-evidence-rows > fieldset");
+    if (evRow) {
+      refreshEvidenceRow(evRow);
     }
     sync();
     onEdit();
@@ -300,6 +415,17 @@ function bindProjectEditor(onEdit, request, hooks) {
     sync();
     onEdit();
   });
+  evidenceRows.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    const row = button.closest("fieldset");
+    if (button.hasAttribute("data-remove")) row.remove();
+    if (button.dataset.move === "up" && row.previousElementSibling) evidenceRows.insertBefore(row, row.previousElementSibling);
+    if (button.dataset.move === "down" && row.nextElementSibling) evidenceRows.insertBefore(row.nextElementSibling, row);
+    renumber();
+    sync();
+    onEdit();
+  });
   highlightList.addEventListener("click", (event) => {
     const button = event.target.closest("button");
     if (!button) return;
@@ -310,6 +436,7 @@ function bindProjectEditor(onEdit, request, hooks) {
   });
   highlightAdd.onclick = () => { const row = addHighlight(); if (row) row.querySelector("input").focus(); sync(); onEdit(); };
   panel.querySelector("#project-add").onclick = () => { add().querySelector("input").focus(); sync(); onEdit(); };
+  panel.querySelector("#project-evidence-add").onclick = () => { addEvidence().querySelector('[data-ev="title"]').focus(); sync(); onEdit(); };
   caseButton.onclick = () => hooks.insert(PROJECT_CASE_SKELETON);
   panel.querySelector("#writing-load").onclick = async () => {
     status.textContent = "Loading…";
@@ -336,18 +463,25 @@ function bindProjectEditor(onEdit, request, hooks) {
       status.textContent = "";
       if (!active) return;
       Array.from(rows.children).forEach(refreshRow);
+      Array.from(evidenceRows.children).forEach(refreshEvidenceRow);
       lastPreview = "";
       lastEmpty = null;
       sync();
     },
+    showPiece(active) {
+      piecePanel.hidden = !active;
+    },
     sync,
     read,
+    readPiece,
     // Resets every field first, so a stored draft never leaves stale values behind.
     load(fields) {
       fields = fields || {};
       rows.replaceChildren();
+      evidenceRows.replaceChildren();
       highlightList.replaceChildren();
       for (const link of Array.isArray(fields.project_links) ? fields.project_links : []) add(link);
+      for (const item of Array.isArray(fields.evidence) ? fields.evidence : []) addEvidence(item);
       featured.checked = fields.featured === true;
       const state = plain(fields.status).trim().toLowerCase();
       field("status").value = known(PROJECT_STATUSES, state) ? state : "";
@@ -361,6 +495,13 @@ function bindProjectEditor(onEdit, request, hooks) {
       field("stack").value = Array.isArray(fields.technologies) ? fields.technologies.map(plain).filter(Boolean).join(", ") : plain(fields.technologies);
       renumber();
       sync();
+    },
+    loadPiece(fields) {
+      fields = fields || {};
+      const type = plain(fields.piece_type).trim().toLowerCase();
+      pieceTypeField.value = known(PROJECT_PIECE_TYPES, type) ? type : "";
+      const number = typeof fields.order === "number" ? fields.order : /^-?\d+$/.test(plain(fields.order).trim()) ? Number(fields.order) : NaN;
+      pieceOrderField.value = Number.isInteger(number) ? String(number) : "";
     },
   };
 }

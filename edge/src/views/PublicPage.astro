@@ -10,6 +10,7 @@ import NotFound from "../components/NotFound.astro";
 import Photography from "../components/Photography.astro";
 import ProjectCatalog from "../components/ProjectCatalog.astro";
 import ProjectOverview from "../components/ProjectOverview.astro";
+import ProjectPiece from "../components/ProjectPiece.astro";
 import Quotes from "../components/Quotes.astro";
 import ReadingForm from "../components/ReadingForm.astro";
 import Single from "../components/Single.astro";
@@ -289,7 +290,22 @@ const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").in
   )}
 
   {model.layout === "single" && (page.section === "proyectos-profesionales" ? (
-    <ProjectOverview page={page} authorMode={authorMode} bodyHtml={removeLegacyLinkSpacing(page.bodyHtml || "")} />
+    model.projectContext ? (
+      <ProjectPiece
+        page={page}
+        tags={tagsFor(page)}
+        authorMode={authorMode}
+        bodyHtml={removeLegacyLinkSpacing(page.bodyHtml || "")}
+        projectContext={model.projectContext}
+      />
+    ) : (
+      <ProjectOverview
+        page={page}
+        authorMode={authorMode}
+        bodyHtml={removeLegacyLinkSpacing(page.bodyHtml || "")}
+        projectDossier={model.projectDossier}
+      />
+    )
   ) : ["books", "libros"].includes(page.section) ? (
     <BookDetail
       title={title}

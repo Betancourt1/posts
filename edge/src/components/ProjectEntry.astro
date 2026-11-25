@@ -18,6 +18,13 @@ const hiddenStack = meta.technologies.length - stack.length;
 const highlights = compact ? [] : meta.highlights.slice(0, 3);
 const isPrivate = meta.status === "private";
 const published = !(project.draft || project.hidden);
+const writingCount = (project.compendium?.pieces || 0) + (project.compendium?.linkedPosts || 0);
+const evidenceCount = meta.evidence.length;
+const compendiumParts = [
+  writingCount > 0 ? `${writingCount} ${writingCount === 1 ? "writing" : "writings"}` : "",
+  evidenceCount > 0 ? `${evidenceCount} ${evidenceCount === 1 ? "artifact" : "artifacts"}` : "",
+  meta.links.length > 0 ? `${meta.links.length} ${meta.links.length === 1 ? "resource" : "resources"}` : "",
+].filter(Boolean);
 const missingLabels: Record<string, string> = { summary: "summary", role: "role", stack: "stack", highlights: "results", links: "links" };
 const missing = authorMode ? projectReadiness(project.frontMatter, project.frontMatter?.summary).map((key: string) => missingLabels[key]) : [];
 const confirmPublish = published
@@ -32,6 +39,7 @@ const confirmPublish = published
   </div>
   <Heading class="project-title"><a href={href}>{project.title}</a></Heading>
   {facts.length > 0 && <p class="project-facts-line">{facts.join(" · ")}</p>}
+  {compendiumParts.length > 0 && <p class="project-compendium-line">{compendiumParts.join(" · ")}</p>}
   <p class="project-blurb">{project.summary}</p>
   {highlights.length > 0 && <ul class="project-highlights">{highlights.map((item) => <li>{item}</li>)}</ul>}
   {stack.length > 0 && <ul class="project-stack" aria-label="Stack">

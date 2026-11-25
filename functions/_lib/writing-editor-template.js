@@ -2645,6 +2645,14 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
         var preferredUrl = editorCore.adminNotebookUrl(preferredNotebook);
         var selectedNotebook = notebooks.find(function (notebook) { return notebook.path === preferredNotebook; })
           || notebooks.find(function (notebook) { return editorCore.adminNotebookUrl(notebook.path) === preferredUrl; });
+        var projectPieceMatch = !selectedNotebook && String(preferredNotebook || "").match(/^content(?:_en|_es)?\\/proyectos-profesionales\\/([^/]+)$/);
+        if (projectPieceMatch) {
+          var synthetic = document.createElement("option");
+          synthetic.value = preferredNotebook;
+          synthetic.textContent = "Project: " + projectPieceMatch[1].replace(/[-_]+/g, " ");
+          synthetic.selected = true;
+          els.notebook.appendChild(synthetic);
+        }
         notebooks.forEach(function (notebook) {
           var option = document.createElement("option");
           option.value = notebook.path;
@@ -3028,6 +3036,7 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
           sourceIdentity = payload.sourceIdentity || sourcePath;
           frontMatter = payload.frontMatter || {};
           if (isProject()) projectEditor.load(frontMatter);
+          if (isProjectPiece()) projectEditor.loadPiece(frontMatter);
           savedUrl = payload.url || "";
           els.notebookField.hidden = true;
           els.title.value = frontMatter.title || "";
@@ -3170,6 +3179,10 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
           Object.assign(payload, projectEditor.read());
           payload.body = editorBodyValue();
         }
+        if (isProjectPiece()) {
+          Object.assign(payload, projectEditor.readPiece());
+          payload.body = editorBodyValue();
+        }
         if (isWritingPost()) {
           payload.essay = els.writingType.value === "essay";
           payload.technical = els.writingType.value === "technical";
@@ -3185,6 +3198,7 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
         });
 
         if (isProject()) Object.assign(nextFrontMatter, projectEditor.read());
+        if (isProjectPiece()) Object.assign(nextFrontMatter, projectEditor.readPiece());
         if (isWritingPost()) {
           nextFrontMatter.essay = els.writingType.value === "essay";
           nextFrontMatter.technical = els.writingType.value === "technical";
@@ -4192,6 +4206,7 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
           technical: isWritingPost() ? els.writingType.value === "technical" : undefined,
           pinned: isWritingPost() ? els.pinned.checked : undefined,
           project: isProject() ? projectEditor.read() : undefined,
+          projectPiece: isProjectPiece() ? projectEditor.readPiece() : undefined,
           image: els.image.value,
           imageAlt: els.imageAlt.value,
           caption: els.caption.value,
@@ -4343,6 +4358,7 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
           technical: isWritingPost() ? els.writingType.value === "technical" : undefined,
           pinned: isWritingPost() ? els.pinned.checked : undefined,
           project: isProject() ? projectEditor.read() : undefined,
+          projectPiece: isProjectPiece() ? projectEditor.readPiece() : undefined,
           image: els.image.value,
           imageAlt: els.imageAlt.value,
           caption: els.caption.value,
@@ -4405,6 +4421,7 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
         if (isWritingPost() && (stored.technical === true) !== current.technical) differs = true;
         if (isWritingPost() && typeof stored.pinned === "boolean" && stored.pinned !== current.pinned) differs = true;
         if (isProject() && stored.project && JSON.stringify(stored.project) !== JSON.stringify(current.project)) differs = true;
+        if (isProjectPiece() && stored.projectPiece && JSON.stringify(stored.projectPiece) !== JSON.stringify(current.projectPiece)) differs = true;
         if (!differs) return;
         var minutes = Math.max(1, Math.round((Date.now() - stored.savedAt) / 60000));
         els.draftRestoreText.textContent = "Unsaved draft from " + minutes + " min ago. Restore it?";
@@ -4416,6 +4433,7 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
         els.draftRestore.hidden = true;
         if (!stored || !draftMatchesEditor(stored)) return;
         if (isProject() && stored.project) projectEditor.load(Object.assign(projectEditor.read(), stored.project));
+        if (isProjectPiece() && stored.projectPiece) projectEditor.loadPiece(Object.assign(projectEditor.readPiece(), stored.projectPiece));
         els.title.value = String(stored.title || "");
         els.summary.value = String(stored.summary || "");
         loadedBodySource = String(stored.body || "");
@@ -4467,8 +4485,20 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
       }
 
       function isProject() {
-        var notebook = mode === "edit" ? notebookPathForContent(sourcePath) : els.notebook.value;
-        return editorController.kind === "post" && /^content(?:_en|_es)?\\/proyectos-profesionales$/.test(notebook);
+        if (editorController.kind !== "post") return false;
+        if (mode === "edit") {
+          return /^content(?:_en|_es)?\\/proyectos-profesionales\\/(?!_index\\.md$)[^/]+\\.md$/.test(sourcePath) ||
+            /^content(?:_en|_es)?\\/proyectos-profesionales\\/[^/]+\\/index\\.md$/.test(sourcePath);
+        }
+        return /^content(?:_en|_es)?\\/proyectos-profesionales$/.test(els.notebook.value);
+      }
+
+      function isProjectPiece() {
+        if (editorController.kind !== "post") return false;
+        if (mode === "edit") {
+          return /^content(?:_en|_es)?\\/proyectos-profesionales\\/[^/]+\\/(?!_?index\\.md$)[^/]+\\.md$/.test(sourcePath);
+        }
+        return /^content(?:_en|_es)?\\/proyectos-profesionales\\/[^/]+$/.test(els.notebook.value);
       }
 
       function isWritingPost() {
@@ -4505,8 +4535,17 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
 
       function syncPhotoEditor() {
         projectEditor.show(isProject());
-        els.summary.placeholder = isProject() ? "Short catalog description" : "Add a subtitle…";
-        els.body.placeholder = isProject() ? "Project case study (optional)" : "Start writing an article…";
+        projectEditor.showPiece(isProjectPiece());
+        els.summary.placeholder = isProject()
+          ? "Short catalog description"
+          : isProjectPiece()
+            ? "Short summary for the project dossier"
+            : "Add a subtitle…";
+        els.body.placeholder = isProject()
+          ? "Project synthesis (optional)"
+          : isProjectPiece()
+            ? "Write an expository piece for this project…"
+            : "Start writing an article…";
         els.writingTypeField.hidden = !isWritingPost();
         els.pinnedField.hidden = !isWritingPost();
         var photo = isPhotoEditor();

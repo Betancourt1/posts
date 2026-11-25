@@ -65,3 +65,24 @@ test("catalog admin controls exist only in author mode and carry their intent as
   assert.match(tools, /patch = \{ draft: true, hidden: true \}/);
   assert.doesNotMatch(tools.slice(tools.indexOf("function toggleProject"), tools.indexOf("function boot")), /waitForPublicState|setTimeout/);
 });
+
+test("project dossier overview and piece views expose writings, evidence, and navigation", async () => {
+  const [overview, piece, entry] = await Promise.all([
+    read("../src/components/ProjectOverview.astro"),
+    read("../src/components/ProjectPiece.astro"),
+    read("../src/components/ProjectEntry.astro"),
+  ]);
+  assert.match(overview, /id="writings"/);
+  assert.match(overview, /id="evidence"/);
+  assert.match(overview, /id="resources"/);
+  assert.match(overview, /data-author-action="add-post"/);
+  assert.match(overview, /sandbox="allow-scripts allow-popups"/);
+  assert.match(overview, /\/js\/image-viewer\.js/);
+
+  assert.match(piece, /project-breadcrumb/);
+  assert.match(piece, /project-dossier-nav/);
+  assert.match(piece, /project-dossier-toc/);
+  assert.match(piece, /\/js\/image-viewer\.js/);
+
+  assert.match(entry, /project-compendium-line/);
+});

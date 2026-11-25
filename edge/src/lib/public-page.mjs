@@ -5,6 +5,12 @@ import {
   storedRouteForSitePath,
 } from "../../../functions/_lib/paths.js";
 import {
+  isProjectPiecePath,
+  isProjectRootPath,
+  projectMeta,
+  projectSlugFromPath,
+} from "../../../functions/_lib/project-links.js";
+import {
   archiveMonthCounts,
   archiveItems,
   backlinks,
@@ -13,6 +19,9 @@ import {
   navSections,
   normalizeRoute,
   homePosts,
+  projectCompendiumCounts,
+  projectDossierPieces,
+  projectLinkedWritings,
   recentPosts,
   resolveDocument,
   sectionItems,
@@ -163,6 +172,20 @@ export async function loadPublicPage(db, requestedPath, options = {}) {
   const recentItemsPromise = layout === "home"
     ? recentPosts(db, { ...options, limit: 10 })
     : Promise.resolve([]);
+  const isProjectCatalog = layout === "list" && document.section === "proyectos-profesionales";
+  const isProjectRoot = layout === "single"
+    && document.section === "proyectos-profesionales"
+    && isProjectRootPath(canonicalPath);
+  const isProjectPiece = layout === "single"
+    && document.section === "proyectos-profesionales"
+    && isProjectPiecePath(canonicalPath);
+  const projectSlug = (isProjectRoot || isProjectPiece) ? projectSlugFromPath(canonicalPath) : "";
+  const internalWritingLinks = isProjectRoot
+    ? projectMeta(document.frontMatter).links
+      .filter((link) => link.type === "writing" && link.href.startsWith("/"))
+      .map((link) => link.href)
+    : [];
+
   const isSingleBook = layout === "single" && ["books", "libros"].includes(document.section);
   const backlinksPromise = layout === "single" && ["posts", "zettelkasten", "books", "libros"].includes(document.section)
     ? backlinks(db, document.id, options)
@@ -170,20 +193,77 @@ export async function loadPublicPage(db, requestedPath, options = {}) {
   const relatedBooksPromise = isSingleBook
     ? sectionItems(db, document.section, { ...options, body: false, tags: false })
     : Promise.resolve([]);
+  const projectCountsPromise = isProjectCatalog
+    ? projectCompendiumCounts(db, listItemOptions)
+    : Promise.resolve({});
+  const projectPiecesPromise = (isProjectRoot || isProjectPiece) && projectSlug
+    ? projectDossierPieces(db, projectSlug, { ...options, body: false, tags: false })
+    : Promise.resolve([]);
+  const projectLinkedPromise = isProjectRoot && projectSlug
+    ? projectLinkedWritings(db, projectSlug, internalWritingLinks, options)
+    : Promise.resolve([]);
+  const projectParentPromise = isProjectPiece && projectSlug
+    ? resolveDocument(db, `/proyectos-profesionales/${projectSlug}/`, readOptions)
+      .then((parent) => parent || resolveDocument(db, `/es/proyectos-profesionales/${projectSlug}/`, readOptions))
+    : Promise.resolve(null);
   const guestbookPromise = layout === "guestbook"
     ? db.prepare("SELECT id, name, site, message, created_at FROM guestbook_entries ORDER BY created_at DESC LIMIT 200").all()
     : Promise.resolve({ results: [] });
 
-  const [tags, archives, items, recentItems, linkedFrom, siblingBooks, guestbook] = await Promise.all([
+  const [
+    tags,
+    archives,
+    items,
+    recentItems,
+    linkedFrom,
+    siblingBooks,
+    projectCounts,
+    projectPieces,
+    linkedWritings,
+    projectParent,
+    guestbook,
+  ] = await Promise.all([
     tagsPromise,
     archivePromise,
     itemsPromise,
     recentItemsPromise,
     backlinksPromise,
     relatedBooksPromise,
+    projectCountsPromise,
+    projectPiecesPromise,
+    projectLinkedPromise,
+    projectParentPromise,
     guestbookPromise,
   ]);
   const relatedBooks = isSingleBook ? selectRelatedBooks(document, siblingBooks, 4) : [];
+  const catalogItems = isProjectCatalog
+    ? items
+      .filter((item) => !(item.section === "proyectos-profesionales" && isProjectPiecePath(item.path)))
+      .map((item) => {
+        const slug = item.section === "proyectos-profesionales" ? projectSlugFromPath(item.path) : "";
+        const counts = slug ? projectCounts[slug] : null;
+        return counts ? { ...item, compendium: counts } : item;
+      })
+    : items;
+  const projectDossier = isProjectRoot
+    ? { slug: projectSlug, pieces: projectPieces, linkedWritings }
+    : null;
+  const projectContext = isProjectPiece
+    ? (() => {
+      const index = projectPieces.findIndex((piece) => piece.path === canonicalPath);
+      const parentPath = projectParent ? sitePathForStoredRoute(projectParent.canonicalPath) : `/proyectos-profesionales/${projectSlug}/`;
+      return {
+        slug: projectSlug,
+        parent: projectParent
+          ? { title: projectParent.title, path: parentPath, sourcePath: projectParent.sourcePath }
+          : { title: projectSlug.replace(/[-_]+/g, " "), path: parentPath, sourcePath: null },
+        pieces: projectPieces,
+        index,
+        prev: index > 0 ? projectPieces[index - 1] : null,
+        next: index >= 0 && index < projectPieces.length - 1 ? projectPieces[index + 1] : null,
+      };
+    })()
+    : null;
   const chrome = await siteChrome(db, archives, options);
 
   return {
@@ -194,10 +274,12 @@ export async function loadPublicPage(db, requestedPath, options = {}) {
     description: document.description || document.summary,
     layout,
     page: { ...document, path: canonicalPath, canonicalPath, tags, layout },
-    items: archives || items,
+    items: archives || catalogItems,
     recentItems,
     backlinks: linkedFrom,
     relatedBooks,
+    projectDossier,
+    projectContext,
     entries: guestbook.results || [],
   };
 }

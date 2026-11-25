@@ -1,0 +1,131 @@
+---
+import TagList from "./TagList.astro";
+import { displayDate } from "./_utils";
+import { projectPieceMeta, projectPieceTypeLabel } from "../../../functions/_lib/project-links.js";
+import type { TagItem } from "./types";
+
+interface Props {
+  page: any;
+  bodyHtml: string;
+  tags?: TagItem[];
+  authorMode: boolean;
+  projectContext: {
+    slug: string;
+    parent: { title: string; path: string; sourcePath: string | null };
+    pieces: any[];
+    index: number;
+    prev: any | null;
+    next: any | null;
+  };
+}
+
+const { page, bodyHtml, tags = [], authorMode, projectContext } = Astro.props;
+const contentHref = (path: string) => (authorMode ? "/admin" : "") + path;
+const catalogHref = contentHref("/proyectos-profesionales/");
+const parentHref = contentHref(projectContext.parent.path);
+const pieceMeta = projectPieceMeta(page.frontMatter);
+const pieceLabel = projectPieceTypeLabel(pieceMeta.pieceType);
+const dateLabel = displayDate(page.date);
+const bodyMarkdown = String(page.bodyMarkdown || "");
+const wordCount = bodyMarkdown.trim() ? bodyMarkdown.trim().split(/\s+/).length : 0;
+const readingTime = Math.max(1, Math.ceil(wordCount / 220));
+const hasSidenotes = bodyHtml.includes('class="sidenote-endnotes"');
+const titleInBody = /^\s*#\s+\S/m.test(bodyMarkdown);
+---
+
+<article class:list={["post", "project-piece", { "post--has-sidenotes": hasSidenotes }]}>
+  <header class="post-header project-piece-header">
+    <nav class="project-breadcrumb" aria-label="Project navigation">
+      <a href={catalogHref}>← Projects</a>
+      <span aria-hidden="true">/</span>
+      <a href={parentHref}>{projectContext.parent.title}</a>
+    </nav>
+
+    <div class="project-piece-meta-row">
+      <div class="project-piece-meta">
+        {pieceLabel && <span class="project-badge">{pieceLabel}</span>}
+        {dateLabel && <span>{dateLabel}</span>}
+        <span>{readingTime} min read</span>
+      </div>
+      {authorMode && page.sourcePath && (
+        <div class="project-actions">
+          <button type="button" class="project-control" data-author-action="edit-post" data-source-path={page.sourcePath}>Edit writing</button>
+          <button type="button" class="project-control" data-author-action="delete-post" data-source-path={page.sourcePath}>Delete</button>
+        </div>
+      )}
+    </div>
+
+    {!titleInBody && <h1 class="post-title">{page.title}</h1>}
+    {page.summary && <p class="project-summary">{page.summary}</p>}
+  </header>
+
+  {wordCount >= 400 && (
+    <div class="article-outline-rail">
+      <div class="article-outline-position">
+        <nav class="article-outline" data-min-headings={2} aria-label="Article sections" tabindex="0" hidden><ol></ol></nav>
+      </div>
+    </div>
+  )}
+
+  {bodyHtml && <section class="post-body" set:html={bodyHtml} />}
+
+  {tags.length > 0 && (
+    <footer class="post-footer">
+      <TagList tags={tags} />
+    </footer>
+  )}
+
+  <nav class="project-dossier-nav" aria-label="Dossier navigation">
+    <div class="project-dossier-pager">
+      {projectContext.prev ? (
+        <a class="project-pager-link" href={contentHref(projectContext.prev.path)}>
+          <span class="project-pager-label">← Previous</span>
+          <span class="project-pager-title">{projectContext.prev.title}</span>
+        </a>
+      ) : (
+        <a class="project-pager-link" href={parentHref}>
+          <span class="project-pager-label">← Dossier</span>
+          <span class="project-pager-title">{projectContext.parent.title}</span>
+        </a>
+      )}
+      {projectContext.next && (
+        <a class="project-pager-link project-pager-link--next" href={contentHref(projectContext.next.path)}>
+          <span class="project-pager-label">Next →</span>
+          <span class="project-pager-title">{projectContext.next.title}</span>
+        </a>
+      )}
+    </div>
+
+    {projectContext.pieces.length > 1 && (
+      <div class="project-dossier-index">
+        <h2 class="project-section-eyebrow">In this dossier</h2>
+        <ol class="project-dossier-toc">
+          <li><a href={parentHref}>{projectContext.parent.title} (Overview)</a></li>
+          {projectContext.pieces.map((piece) => {
+            const current = piece.path === page.path;
+            const kind = projectPieceTypeLabel(projectPieceMeta(piece.frontMatter).pieceType);
+            return (
+              <li aria-current={current ? "page" : undefined}>
+                {current ? (
+                  <span class="project-toc-current">{piece.title}</span>
+                ) : (
+                  <a href={contentHref(piece.path)}>{piece.title}</a>
+                )}
+                {kind && <span class="project-toc-kind">{kind}</span>}
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+    )}
+  </nav>
+</article>
+
+<dialog class="image-viewer" aria-label="Expanded image" data-image-viewer data-open-label="Expand image">
+  <button type="button" class="image-viewer-close" aria-label="Close image" autofocus>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+  </button>
+  <div class="image-viewer-viewport"><img alt="" /></div>
+</dialog>
+<script is:inline src="/js/image-viewer.js" defer></script>
+<script is:inline src="/js/article-outline.js" defer></script>

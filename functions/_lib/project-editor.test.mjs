@@ -7,10 +7,12 @@ const html = postEditorHtml();
 
 test("project panel keeps its ids and adds namespaced fields without duplicating any editor id", () => {
   for (const id of [
-    "project-editor", "project-status", "project-role", "project-period", "project-org", "project-order",
-    "project-featured", "project-stack", "project-highlights", "project-highlight-add", "project-rows",
-    "project-add", "writing-load", "writing-select", "writing-status", "project-preview", "project-template",
-    "project-row", "project-highlight-row",
+    "project-editor", "project-piece-editor", "project-piece-type", "project-piece-order",
+    "project-status", "project-role", "project-period", "project-org", "project-order",
+    "project-featured", "project-stack", "project-highlights", "project-highlight-add",
+    "project-evidence-rows", "project-evidence-add", "project-evidence-row",
+    "project-rows", "project-add", "writing-load", "writing-select", "writing-status",
+    "project-preview", "project-template", "project-row", "project-highlight-row",
   ]) assert.equal(html.split(`id="${id}"`).length - 1, 1, id);
 
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);

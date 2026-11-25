@@ -1,5 +1,13 @@
 import { contentStoragePath, isNotebookIndex, mergedNotebookPath, projectionSourcePath } from "./content-storage.js";
-import { applyProjectFields, projectFields } from "./project-links.js";
+import {
+  applyProjectFields,
+  applyProjectPieceFields,
+  isProjectPieceSourcePath,
+  isProjectRootSourcePath,
+  projectFields,
+  projectNotebookSlug,
+  projectPieceFields,
+} from "./project-links.js";
 import {
   deleteGitHubFile,
   deleteGitHubFiles,
@@ -215,6 +223,12 @@ function collectUploadReferences(frontMatter, body) {
     });
   }
 
+  if (Array.isArray(frontMatter.evidence)) {
+    frontMatter.evidence.forEach((item) => {
+      add(item?.src);
+    });
+  }
+
   for (const match of String(body || "").matchAll(/!\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g)) {
     add(match[1]);
   }
@@ -406,13 +420,28 @@ export async function createPost(env, payload) {
   if (book !== null && (typeof book !== "object" || !/^content(?:_en)?\/books$/.test(requestedNotebook))) {
     throw new Error("Invalid books notebook.");
   }
-  const indexFile = await readGitHubFile(env, `${requestedNotebook}/_index.md`);
-  if (!indexFile) throw new Error("Invalid notebook.");
+  const pieceProjectSlug = projectNotebookSlug(requestedNotebook);
+  let notebook = "";
+  if (pieceProjectSlug) {
+    const sectionNotebook = requestedNotebook.split("/").slice(0, 2).join("/");
+    const sectionIndex = await readGitHubFile(env, `${sectionNotebook}/_index.md`);
+    const parentProject = (await readGitHubFile(env, `${requestedNotebook}/index.md`))
+      || (await readGitHubFile(env, `${requestedNotebook}.md`));
+    if (!sectionIndex || !parentProject) throw new Error("Invalid notebook.");
+    notebook = parentProject.path.replace(/\/index\.md$/, "").replace(/\.md$/, "");
+  } else {
+    const indexFile = await readGitHubFile(env, `${requestedNotebook}/_index.md`);
+    if (!indexFile) throw new Error("Invalid notebook.");
+    notebook = indexFile.path.split("/").slice(0, -1).join("/");
+  }
 
-  const notebook = indexFile.path.split("/").slice(0, -1).join("/");
   const isWritingNotebook = notebook.endsWith("/posts");
+  const isProjectPieceNotebook = Boolean(pieceProjectSlug);
   const separator = isWritingNotebook ? "_" : "-";
   const slug = ensureSlug(payload.slug || title, separator);
+  if (isProjectPieceNotebook && ["index", "_index"].includes(slug)) {
+    throw new Error("Choose a different slug for a project writing.");
+  }
   const date = ensureDate(payload.date);
   const [year, month] = date.split("-");
   const path = isWritingNotebook
@@ -426,7 +455,7 @@ export async function createPost(env, payload) {
   const coverAlt = explicitImageAlt || images[0]?.alt || "";
   const isPhotoNotebook = notebook.endsWith("/fotografia");
   const isProjectNotebook = notebook.endsWith("/proyectos-profesionales");
-  let body = String(payload.body || (image || isProjectNotebook ? "" : `# ${title}\n`));
+  let body = String(payload.body || (image || isProjectNotebook || isProjectPieceNotebook ? "" : `# ${title}\n`));
   if (book) body = createBookBody(book);
   const existing = await readGitHubFile(env, path);
 
@@ -470,6 +499,7 @@ export async function createPost(env, payload) {
   }
 
   if (isProjectNotebook) Object.assign(frontMatter, projectFields(payload));
+  if (isProjectPieceNotebook) Object.assign(frontMatter, projectPieceFields(payload));
 
   if (isPhotoNotebook && frontMatter.tags.length === 0) {
     frontMatter.tags = ["photography"];
@@ -616,8 +646,10 @@ export async function savePage(env, payload) {
   ) {
     return { path, url: contentPathToUrl(path), changed: false, frontMatter };
   }
-  if (/^content(?:_en|_es)?\/proyectos-profesionales\//.test(path) && !isNotebookIndex(path)) {
+  if (isProjectRootSourcePath(path)) {
     applyProjectFields(frontMatter);
+  } else if (isProjectPieceSourcePath(path)) {
+    applyProjectPieceFields(frontMatter);
   }
   normalizeBookFrontMatter(path, frontMatter, body);
   normalizePhotoFrontMatter(path, frontMatter);

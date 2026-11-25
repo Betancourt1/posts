@@ -651,3 +651,65 @@ test("project presentation fields round-trip, normalize and never block a save",
   await savePage(env, { path: stack.path, frontMatter: { technologies: [] }, body: "" });
   assert.equal("technologies" in splitMarkdown(files.get(stack.path)).frontMatter, false);
 });
+
+test("project dossier pieces can be created under flat or folder projects without project card fields", async (t) => {
+  const index = "content/proyectos-profesionales/_index.md";
+  const flatProject = "content/proyectos-profesionales/math_map.md";
+  const folderProject = "content/proyectos-profesionales/dagster_stack/index.md";
+  const files = new Map([
+    [index, formatMarkdown({ title: "Projects" }, "")],
+    [flatProject, formatMarkdown({ title: "Math Map" }, "Overview.")],
+    [folderProject, formatMarkdown({ title: "Dagster Stack" }, "Overview.")],
+  ]);
+  t.mock.method(globalThis, "fetch", async (url, options) => {
+    const path = decodeURIComponent(new URL(url).pathname.split("/contents/")[1]);
+    if (options.method === "PUT") {
+      files.set(path, Buffer.from(JSON.parse(options.body).content, "base64").toString());
+      return jsonResponse(200, { commit: { sha: "fixture" } });
+    }
+    return files.has(path)
+      ? jsonResponse(200, { type: "file", path, sha: "fixture", content: encoded(files.get(path)) })
+      : jsonResponse(404, { message: "Not Found" });
+  });
+
+  const flatPiece = await createPost(env, {
+    notebook: "content/proyectos-profesionales/math_map",
+    title: "3D Layout Architecture",
+    slug: "layout-architecture",
+    piece_type: "architecture",
+    order: 1,
+    body: "## Layout\n",
+  });
+  assert.equal(flatPiece.path, "content/proyectos-profesionales/math_map/layout-architecture.md");
+  assert.equal(flatPiece.url, "/proyectos-profesionales/math_map/layout-architecture/");
+  const flatPieceFm = splitMarkdown(files.get(flatPiece.path)).frontMatter;
+  assert.equal(flatPieceFm.piece_type, "architecture");
+  assert.equal("project_links" in flatPieceFm, false);
+  assert.equal("featured" in flatPieceFm, false);
+
+  await savePage(env, {
+    path: flatPiece.path,
+    frontMatter: { piece_type: "methodology", order: 2 },
+    body: "## Updated\n",
+  });
+  const savedPieceFm = splitMarkdown(files.get(flatPiece.path)).frontMatter;
+  assert.equal(savedPieceFm.piece_type, "methodology");
+  assert.equal(savedPieceFm.order, "2");
+  assert.equal("project_links" in savedPieceFm, false);
+
+  const folderPiece = await createPost(env, {
+    notebook: "content/proyectos-profesionales/dagster_stack",
+    title: "gRPC Isolation",
+    slug: "grpc-isolation",
+    piece_type: "devlog",
+    body: "Notes.",
+  });
+  assert.equal(folderPiece.path, "content/proyectos-profesionales/dagster_stack/grpc-isolation.md");
+
+  await assert.rejects(() => createPost(env, {
+    notebook: "content/proyectos-profesionales/math_map",
+    title: "Index",
+    slug: "index",
+    body: "No.",
+  }), /different slug/i);
+});
