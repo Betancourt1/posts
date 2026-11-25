@@ -109,6 +109,20 @@ const archivesPath = authorMode ? "/admin/archives/" : "/archives/";
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {page.isHome && !authorMode && (
+      <>
+        <link rel="me" href="https://portfolios.here/betancourt" />
+        <script is:inline type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Fernando Betancourt Moreno",
+            "description": "Professionally, I am a data engineer, and academically, I am a mathematician and a sociology student.",
+            "sameAs": ["https://www.linkedin.com/in/fernando-betancourt-moreno/", "https://github.com/Betancourt1"]
+          }
+        </script>
+      </>
+    )}
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content={siteTitle} />
     <meta property="og:title" content={pageTitle} />
