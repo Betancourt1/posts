@@ -397,3 +397,9 @@ test("renders selected writing before the graph and restores Recent below it", a
   assert.doesNotMatch(knowledgeGraph, /<h2>\{copy\.title\}<\/h2>/);
   assert.doesNotMatch(knowledgeGraph, /class:list=\{\["knowledge-graph-hint"/);
 });
+
+test("all tabs share the Books page column width and desktop track margins", async () => {
+  const css = await readFile(siteCssPath, "utf8");
+  assert.match(css, /\.content-inner\s*\{\s*width:\s*100%;\s*min-width:\s*0;\s*max-width:\s*none;\s*\}/);
+  assert.match(css, /\.public-site \.layout\s*\{\s*grid-template-columns:\s*minmax\(0,\s*1fr\)\s+minmax\(0,\s*840px\)\s+minmax\(260px,\s*1fr\);/);
+});
