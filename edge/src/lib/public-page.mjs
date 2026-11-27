@@ -40,6 +40,7 @@ export function publicPathForAdminRoute(path) {
 
 export function adminPathForPublicRoute(path) {
   const normalized = normalizeRoute(path);
+  if (normalized === "/admin/" || normalized.startsWith("/admin/")) return normalized;
   return normalized === "/" ? "/admin/" : `/admin${normalized}`;
 }
 

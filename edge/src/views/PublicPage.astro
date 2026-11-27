@@ -37,6 +37,19 @@ function contentHref(path: string) {
   return authorMode ? adminPathForPublicRoute(path) : path;
 }
 
+const ADMIN_SKIP_PREFIX = /^\/(?:admin(?:\/|[?#]|$)|uploads\/|api\/|css\/|js\/|fonts\/|visuals\/|vendor\/|sounds\/)/i;
+function renderBodyHtml(html?: string | null) {
+  const cleaned = removeLegacyLinkSpacing(html || "");
+  if (!authorMode || !cleaned) return cleaned;
+  return cleaned.replace(
+    /(<a\b[^>]*\bhref=")(\/(?!\/)[^"]*)(")/gi,
+    (match, prefix, href, suffix) => {
+      if (ADMIN_SKIP_PREFIX.test(href)) return match;
+      return `${prefix}${href === "/" ? "/admin/" : `/admin${href}`}${suffix}`;
+    },
+  );
+}
+
 function tagHref(slug: string) {
   return contentHref(`/tags/${slug}/`);
 }
@@ -193,7 +206,7 @@ const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").in
   {authorMode && model.layout === "cv-links" && <CvLinks />}
   {model.layout === "home" && (
     <>
-      {page.bodyHtml && <section class="post-body" set:html={removeLegacyLinkSpacing(page.bodyHtml)}></section>}
+      {page.bodyHtml && <section class="post-body" set:html={renderBodyHtml(page.bodyHtml)}></section>}
       {items.length > 0 && (
         <section class="home-section home-feed">
           <div class="home-section-head">
@@ -295,14 +308,14 @@ const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").in
         page={page}
         tags={tagsFor(page)}
         authorMode={authorMode}
-        bodyHtml={removeLegacyLinkSpacing(page.bodyHtml || "")}
+        bodyHtml={renderBodyHtml(page.bodyHtml)}
         projectContext={model.projectContext}
       />
     ) : (
       <ProjectOverview
         page={page}
         authorMode={authorMode}
-        bodyHtml={removeLegacyLinkSpacing(page.bodyHtml || "")}
+        bodyHtml={renderBodyHtml(page.bodyHtml)}
         projectDossier={model.projectDossier}
       />
     )
@@ -313,7 +326,7 @@ const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").in
       section={page.section}
       summary={page.summary}
       tags={tagsFor(page)}
-      bodyHtml={removeLegacyLinkSpacing(page.bodyHtml || "")}
+      bodyHtml={renderBodyHtml(page.bodyHtml)}
       bodyMarkdown={page.bodyMarkdown || ""}
       sourcePath={page.sourcePath}
       slug={frontMatter.slug}
@@ -357,7 +370,7 @@ const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").in
       section={page.section}
       summary={page.summary}
       tags={tagsFor(page)}
-      bodyHtml={removeLegacyLinkSpacing(page.bodyHtml || "")}
+      bodyHtml={renderBodyHtml(page.bodyHtml)}
       bodyMarkdown={page.bodyMarkdown || ""}
       sourcePath={page.sourcePath}
       slug={frontMatter.slug}

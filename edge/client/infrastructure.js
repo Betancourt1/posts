@@ -143,7 +143,17 @@
     var node = getNode(resolvePath(terminal.cwd, args[0]));
     if (!node) return "open: " + escapeHtml(args[0]) + ": No such file or directory";
     if (!node.url) return "open: no URL associated with " + escapeHtml(args[0]);
-    location.assign(node.url);
+    var targetUrl = node.url;
+    if (
+      (location.pathname === "/admin" || location.pathname.indexOf("/admin/") === 0)
+      && typeof targetUrl === "string"
+      && targetUrl.charAt(0) === "/"
+      && targetUrl.indexOf("//") !== 0
+      && !/^\/(?:admin(?:\/|[?#]|$)|uploads\/|api\/|visuals\/)/i.test(targetUrl)
+    ) {
+      targetUrl = targetUrl === "/" ? "/admin/" : "/admin" + targetUrl;
+    }
+    location.assign(targetUrl);
     return "Opening " + escapeHtml(node.url) + "…";
   }
 

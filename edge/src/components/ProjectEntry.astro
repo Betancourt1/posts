@@ -18,6 +18,11 @@ const Heading = headingLevel;
 const meta = projectMeta(project.frontMatter);
 const primary = meta.links[0];
 const href = (authorMode ? "/admin" : "") + project.path;
+const primaryHref = primary
+  ? (authorMode && primary.href.startsWith("/") && !/^\/(?:admin(?:\/|[?#]|$)|uploads\/|api\/|visuals\/)/i.test(primary.href)
+    ? (primary.href === "/" ? "/admin/" : "/admin" + primary.href)
+    : primary.href)
+  : "";
 const facts = [meta.role, meta.period, meta.org].filter(Boolean);
 const slotSize = meta.cardSize || defaultSize;
 const showHighlights = !compact && (slotSize === "hero" || slotSize === "wide");
@@ -79,7 +84,7 @@ const confirmPublish = published
         {missing.length > 0 && <p class="project-missing">Missing: {missing.join(", ")}</p>}
 
         <div class="project-actions">
-          {primary && <a class="project-action-primary" href={primary.href}>{primary.label} ↗</a>}
+          {primary && <a class="project-action-primary" href={primaryHref}>{primary.label} ↗</a>}
           <a class="project-action-dossier" href={href}>{isPrivate ? ("Read the case study") : ("View project")} →</a>
           {authorMode && <button type="button" class="project-control" data-author-action="edit-post" data-source-path={project.sourcePath}>Edit</button>}
           {authorMode && <button type="button" class="project-control" data-author-action="toggle-featured" data-source-path={project.sourcePath} data-featured-to={meta.featured ? "off" : "on"}>{meta.featured ? ("Remove featured") : ("Feature")}</button>}

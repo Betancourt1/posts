@@ -77,7 +77,11 @@
 
       var link = document.createElement("a");
       link.className = "search-ui__result-link";
-      link.href = url;
+      var inAdmin = location.pathname === "/admin" || location.pathname.indexOf("/admin/") === 0;
+      var targetUrl = inAdmin && url.charAt(0) === "/" && url.indexOf("//") !== 0 && !/^\/(?:admin(?:\/|[?#]|$)|uploads\/|api\/|visuals\/)/i.test(url)
+        ? (url === "/" ? "/admin/" : "/admin" + url)
+        : url;
+      link.href = targetUrl;
       link.textContent = title;
       heading.appendChild(link);
       var labels = { posts: "Post", essay: "Essay", technical: "Technical", books: "Book", libros: "Book", lit: "Quote", fotografia: "Photo", section: "Section", "proyectos-profesionales": "Projects", zettelkasten: "Note" };

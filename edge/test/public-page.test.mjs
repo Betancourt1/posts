@@ -30,8 +30,9 @@ const typesPath = new URL("../src/components/types.ts", import.meta.url);
 test("renders link punctuation without inserting spaces and preserves authored spacing", async () => {
   const publicPage = await readFile(publicPagePath, "utf8");
   assert.doesNotMatch(publicPage, /restoreLegacyLinkSpacing/);
-  assert.match(publicPage, /set:html=\{removeLegacyLinkSpacing\(page\.bodyHtml\)\}/);
-  assert.match(publicPage, /bodyHtml=\{removeLegacyLinkSpacing\(page\.bodyHtml \|\| ""\)\}/);
+  assert.match(publicPage, /const cleaned = removeLegacyLinkSpacing\(html \|\| ""\);/);
+  assert.match(publicPage, /set:html=\{renderBodyHtml\(page\.bodyHtml\)\}/);
+  assert.match(publicPage, /bodyHtml=\{renderBodyHtml\(page\.bodyHtml\)\}/);
 
   for (const punctuation of [",", ".", ";", ":", "!", "?"]) {
     const { bodyHtml } = renderMarkdown(`[Kimi](https://example.com)${punctuation} [Meta](https://example.com) y texto.`);
@@ -402,4 +403,23 @@ test("all tabs share the Books page column width and desktop track margins", asy
   const css = await readFile(siteCssPath, "utf8");
   assert.match(css, /\.content-inner\s*\{\s*width:\s*100%;\s*min-width:\s*0;\s*max-width:\s*none;\s*\}/);
   assert.match(css, /\.public-site \.layout\s*\{\s*grid-template-columns:\s*minmax\(0,\s*1fr\)\s+minmax\(0,\s*840px\)\s+minmax\(260px,\s*1fr\);/);
+});
+
+test("admin navigation preserves /admin prefix across routes, search, terminal, and internal links", async () => {
+  assert.equal(adminPathForPublicRoute("/admin/"), "/admin/");
+  assert.equal(adminPathForPublicRoute("/admin/books/"), "/admin/books/");
+  assert.equal(adminPathForPublicRoute("/books/"), "/admin/books/");
+
+  const [layout, search, infra, catalog, css] = await Promise.all([
+    readFile(siteLayoutPath, "utf8"),
+    readFile(searchPath, "utf8"),
+    readFile(infrastructurePath, "utf8"),
+    readFile(new URL("../src/components/ProjectCatalog.astro", import.meta.url), "utf8"),
+    readFile(siteCssPath, "utf8"),
+  ]);
+  assert.match(layout, /link\.setAttribute\("href", raw === "\/" \? "\/admin\/" : "\/admin" \+ raw\)/);
+  assert.match(search, /var inAdmin = location\.pathname === "\/admin"/);
+  assert.match(infra, /targetUrl = targetUrl === "\/" \? "\/admin\/" : "\/admin" \+ targetUrl/);
+  assert.doesNotMatch(catalog, /DOSSIER INDEX/);
+  assert.doesNotMatch(css, /\.project-poster-pattern\s*\{[^}]*radial-gradient/s);
 });

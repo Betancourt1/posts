@@ -74,7 +74,7 @@
 
   function authorUrl(url) {
     if (
-      location.pathname.indexOf("/admin/") !== 0 ||
+      (location.pathname !== "/admin" && location.pathname.indexOf("/admin/") !== 0) ||
       typeof url !== "string" ||
       url.indexOf("/") !== 0 ||
       url.indexOf("/admin/") === 0

@@ -47,6 +47,11 @@ const facts = [
   { label: "Organization", value: meta.org },
 ].filter((fact) => fact.value);
 const contentHref = (path: string) => (authorMode ? "/admin" : "") + path;
+const resourceHref = (href: string) => (
+  authorMode && href.startsWith("/") && !/^\/(?:admin(?:\/|[?#]|$)|uploads\/|api\/|visuals\/)/i.test(href)
+    ? (href === "/" ? "/admin/" : "/admin" + href)
+    : href
+);
 const parent = contentHref("/proyectos-profesionales/");
 const projectNotebook = projectFolderForSourcePath(page.sourcePath);
 const dossierSlug = projectDossier?.slug || projectSlugFromPath(page.path);
@@ -247,11 +252,11 @@ const sectionIndex = (id: string) => {
       <nav class="project-resources" aria-label="Project resources">
         <div class="project-primary">
           <span>{projectTypes[primary.type]}</span>
-          <a href={primary.href}>{primary.label} ↗</a>
+          <a href={resourceHref(primary.href)}>{primary.label} ↗</a>
         </div>
         {groups.map(group => <div>
           <span>{projectTypes[group[0].type]}</span>
-          {group.map(link => <a href={link.href}>{link.label} ↗</a>)}
+          {group.map(link => <a href={resourceHref(link.href)}>{link.label} ↗</a>)}
         </div>)}
       </nav>
     </section>
