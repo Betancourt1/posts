@@ -214,6 +214,7 @@ function collectUploadReferences(frontMatter, body) {
   };
 
   add(frontMatter.image);
+  add(frontMatter.cover);
   add(frontMatter.thumbnail);
 
   if (Array.isArray(frontMatter.images)) {

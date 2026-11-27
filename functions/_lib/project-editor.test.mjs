@@ -9,6 +9,7 @@ test("project panel keeps its ids and adds namespaced fields without duplicating
   for (const id of [
     "project-editor", "project-piece-editor", "project-piece-type", "project-piece-order",
     "project-status", "project-role", "project-period", "project-org", "project-order",
+    "project-card-size", "project-cover",
     "project-featured", "project-stack", "project-highlights", "project-highlight-add",
     "project-evidence-rows", "project-evidence-add", "project-evidence-row",
     "project-rows", "project-add", "writing-load", "writing-select", "writing-status",

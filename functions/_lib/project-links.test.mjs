@@ -31,13 +31,13 @@ test("projectMeta normalizes hand-written front matter", () => {
   assert.deepEqual(meta, {
     role: "Lead developer", period: "2026", org: "", status: "live",
     highlights: ["a", "b", "c", "d"], technologies: ["Python", "SQL"],
-    links: [link], evidence: [], order: 3, featured: true,
+    links: [link], evidence: [], cardSize: "", cover: "", order: 3, featured: true,
   });
 });
 
 test("projectMeta tolerates missing or malformed values", () => {
   assert.deepEqual(projectMeta(), {
-    role: "", period: "", org: "", status: "", highlights: [], technologies: [], links: [], evidence: [], order: null, featured: false,
+    role: "", period: "", org: "", status: "", highlights: [], technologies: [], links: [], evidence: [], cardSize: "", cover: "", order: null, featured: false,
   });
   const meta = projectMeta({ project_links: "https://example.org/", status: "<script>", order: "abc", highlights: 5 });
   assert.deepEqual([meta.links, meta.status, meta.order, meta.highlights], [[], "", null, []]);
@@ -156,4 +156,23 @@ test("project dossier path helpers and piece normalization work for flat and fol
     { title: "C", date: "2025-12-01", frontMatter: { order: 1 } },
   ]);
   assert.deepEqual(ordered.map((p) => p.title), ["C", "A", "B"]);
+});
+
+test("project card_size and cover normalize safely and fall back to image or visual evidence", () => {
+  assert.equal(projectMeta({ card_size: " Hero ", cover: "/uploads/c.png" }).cardSize, "hero");
+  assert.equal(projectMeta({ card_size: "invalid", cover: "javascript:alert(1)" }).cardSize, "");
+  assert.equal(projectMeta({ cover: "javascript:alert(1)" }).cover, "");
+  assert.equal(projectMeta({ image: "/uploads/fallback.png" }).cover, "/uploads/fallback.png");
+  assert.equal(
+    projectMeta({ evidence: [{ kind: "diagram", title: "Arch", src: "/uploads/arch.svg" }] }).cover,
+    "/uploads/arch.svg",
+  );
+  assert.deepEqual(
+    projectFields({ card_size: "Wide", cover: "/uploads/c.png" }),
+    { project_links: [], featured: false, card_size: "wide", cover: "/uploads/c.png" },
+  );
+  assert.deepEqual(
+    projectFields({ card_size: "huge", cover: "javascript:alert(1)" }),
+    { project_links: [], featured: false },
+  );
 });

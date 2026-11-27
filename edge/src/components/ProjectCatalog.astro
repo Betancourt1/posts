@@ -31,6 +31,11 @@ const ledgerParts = [
   totalWritings > 0 ? `${totalWritings} ${totalWritings === 1 ? "writing" : "writings"}` : "",
   totalArtifacts > 0 ? `${totalArtifacts} ${totalArtifacts === 1 ? "artifact" : "artifacts"}` : "",
 ].filter(Boolean);
+const autoSlotSize = (groupId: string, idx: number) => {
+  if (groupId === "featured") return idx === 0 ? "hero" : idx % 2 === 1 ? "wide" : "narrow";
+  const mod = idx % 4;
+  return mod === 0 ? "wide" : mod === 1 ? "narrow" : "half";
+};
 ---
 <header class="page-header project-catalog-header">
   <p class="project-catalog-eyebrow">DOSSIER INDEX // {ledgerParts.join(" · ")}</p>
@@ -43,13 +48,14 @@ const ledgerParts = [
   {groups.map((group) => (
     <div class={"project-group project-group-" + group.id}>
       {grouped && <h2 class="project-group-title">{group.heading}</h2>}
-      <div class={group.compact ? "project-grid-more" : "project-grid-featured"}>
+      <div class="project-bento-grid">
         {group.entries.map((project, idx) => (
           <ProjectEntry
             project={project}
             authorMode={authorMode}
             compact={group.compact}
             index={group.startIndex + idx}
+            defaultSize={autoSlotSize(group.id, idx)}
             headingLevel={grouped ? "h3" : "h2"}
           />
         ))}

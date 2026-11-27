@@ -34,6 +34,13 @@ export const projectPieceTypes = {
   note: "Note",
 };
 
+export const projectCardSizes = {
+  hero: "Full width (12 col)",
+  wide: "Wide (7 col)",
+  half: "Half (6 col)",
+  narrow: "Compact (5 col)",
+};
+
 // Optional presentation fields. They are normalized on save and never required.
 export const projectOptionalFields = [
   "role",
@@ -44,6 +51,8 @@ export const projectOptionalFields = [
   "order",
   "technologies",
   "evidence",
+  "card_size",
+  "cover",
 ];
 export const projectPieceOptionalFields = ["piece_type", "order"];
 const MAX_HIGHLIGHTS = 4;
@@ -108,6 +117,16 @@ function explicitStatus(value) {
 function explicitPieceType(value) {
   const type = cleanText(value).toLowerCase();
   return Object.hasOwn(projectPieceTypes, type) ? type : "";
+}
+
+function explicitCardSize(value) {
+  const size = cleanText(value).toLowerCase();
+  return Object.hasOwn(projectCardSizes, size) ? size : "";
+}
+
+function explicitCover(value) {
+  const src = typeof value === "string" ? value.trim() : "";
+  return src && validProjectUrl(src) ? src : "";
 }
 
 export function projectOrder(value) {
@@ -198,6 +217,9 @@ export function projectMeta(frontMatter) {
   frontMatter ??= {};
   const status = explicitStatus(frontMatter.status) ||
     (textList(frontMatter.tags).some((tag) => tag.toLowerCase() === "private") ? "private" : "");
+  const evidence = normalizeEvidenceList(frontMatter.evidence);
+  const firstVisual = evidence.find((item) => (item.kind === "image" || item.kind === "diagram") && item.src);
+  const cover = explicitCover(frontMatter.cover) || explicitCover(frontMatter.image) || firstVisual?.src || "";
   return {
     role: cleanText(frontMatter.role),
     period: cleanText(frontMatter.period),
@@ -206,7 +228,9 @@ export function projectMeta(frontMatter) {
     highlights: textList(frontMatter.highlights, { split: false }).slice(0, MAX_HIGHLIGHTS),
     technologies: uniqueText(frontMatter.technologies),
     links: Array.isArray(frontMatter.project_links) ? frontMatter.project_links.filter(validProjectLink) : [],
-    evidence: normalizeEvidenceList(frontMatter.evidence),
+    evidence,
+    cardSize: explicitCardSize(frontMatter.card_size),
+    cover,
     order: projectOrder(frontMatter.order),
     featured: frontMatter.featured === true,
   };
@@ -264,6 +288,10 @@ export function projectFields(payload) {
   if (technologies.length) fields.technologies = technologies;
   const evidence = normalizeEvidenceList(rawEvidence);
   if (evidence.length) fields.evidence = evidence;
+  const cardSize = explicitCardSize(payload.card_size);
+  if (cardSize) fields.card_size = cardSize;
+  const cover = explicitCover(payload.cover);
+  if (cover) fields.cover = cover;
   const order = projectOrder(payload.order);
   if (order !== null) fields.order = order;
   return fields;

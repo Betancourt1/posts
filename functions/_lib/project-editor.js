@@ -1,4 +1,4 @@
-import { projectEvidenceKinds, projectPieceTypes, projectStatuses, projectTypes } from "./project-links.js";
+import { projectCardSizes, projectEvidenceKinds, projectPieceTypes, projectStatuses, projectTypes } from "./project-links.js";
 
 // Section headings for a new case study. The page title is already the h1, so these start at h2.
 export const projectCaseSkeleton = "## Problem\n\n## What I built\n\n## Outcome\n\n## How it works\n";
@@ -33,8 +33,16 @@ export const projectEditorMarkup = `
       <label>Period <input id="project-period" placeholder="2025–2026" autocomplete="off"></label>
       <label>Organization <input id="project-org" placeholder="Company or context" autocomplete="off"></label>
       <label>Order <input id="project-order" type="number" step="1" placeholder="1" inputmode="numeric"></label>
+      <label>Card size
+        <select id="project-card-size">
+          <option value="">Auto</option>
+          ${Object.entries(projectCardSizes).map(([size, label]) => `<option value="${size}">${label}</option>`).join("")}
+        </select>
+      </label>
       <label class="project-check"><input type="checkbox" id="project-featured"> Feature in the catalog</label>
     </div>
+    <label>Cover image <input id="project-cover" placeholder="/uploads/cover.png or https://…" autocomplete="off"></label>
+    <small>Optional poster cover for the catalog card and dossier header. Falls back to the first visual evidence item.</small>
     <label>Stack <input id="project-stack" placeholder="Python, SQL, Dagster" autocomplete="off"></label>
     <small>Separate technologies with commas.</small>
     <div class="project-results">
@@ -154,6 +162,7 @@ export const projectEditorStyles = `
 // Uses string concatenation only: this source lives inside a String.raw template.
 export const projectEditorScript = "var PROJECT_STATUSES = " + JSON.stringify(projectStatuses) + ";\n" +
   "var PROJECT_TYPES = " + JSON.stringify(projectTypes) + ";\n" +
+  "var PROJECT_CARD_SIZES = " + JSON.stringify(projectCardSizes) + ";\n" +
   "var PROJECT_EVIDENCE_KINDS = " + JSON.stringify(projectEvidenceKinds) + ";\n" +
   "var PROJECT_PIECE_TYPES = " + JSON.stringify(projectPieceTypes) + ";\n" +
   "var PROJECT_CASE_SKELETON = " + JSON.stringify(projectCaseSkeleton) + ";\n" +
@@ -315,6 +324,8 @@ function bindProjectEditor(onEdit, request, hooks) {
       period: field("period").value.trim(),
       org: field("org").value.trim(),
       status: field("status").value,
+      card_size: field("card-size").value,
+      cover: field("cover").value.trim(),
       order: order(),
       highlights: Array.from(highlightList.querySelectorAll("input"), (input) => input.value.trim()).filter(Boolean),
       technologies: field("stack").value.split(",").map((item) => item.trim()).filter(Boolean),
@@ -485,6 +496,9 @@ function bindProjectEditor(onEdit, request, hooks) {
       featured.checked = fields.featured === true;
       const state = plain(fields.status).trim().toLowerCase();
       field("status").value = known(PROJECT_STATUSES, state) ? state : "";
+      const cardSize = plain(fields.card_size).trim().toLowerCase();
+      field("card-size").value = known(PROJECT_CARD_SIZES, cardSize) ? cardSize : "";
+      field("cover").value = plain(fields.cover);
       field("role").value = plain(fields.role);
       field("period").value = plain(fields.period);
       field("org").value = plain(fields.org);

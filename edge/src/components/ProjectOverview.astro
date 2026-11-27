@@ -67,42 +67,52 @@ const sectionIndex = (id: string) => {
 ---
 
 <article class="project-overview">
-  <header class="project-dossier-header">
-    <div class="project-top-bar">
-      <a class="project-parent" href={parent}>← Projects</a>
-      <div class="project-top-meta">
-        {dossierSlug && <span class="project-dossier-id">DOSSIER // {dossierSlug}</span>}
-        {authorMode && (
+  <div class="project-folder-tab project-folder-tab--dossier">
+    <a class="project-parent" href={parent}>← Projects</a>
+    {dossierSlug && <span class="project-dossier-id">FILE // {dossierSlug}</span>}
+    {meta.status && <span class={"project-badge project-badge-" + meta.status}>{projectStatusLabel(meta.status)}</span>}
+  </div>
+  <header class:list={["project-dossier-header", { "has-cover": Boolean(meta.cover) }]}>
+    <div class="project-poster-bg" aria-hidden="true">
+      {meta.cover ? (
+        <img src={meta.cover} alt={page.frontMatter?.image_alt || page.title} decoding="async" />
+      ) : (
+        <div class="project-poster-pattern"></div>
+      )}
+    </div>
+    <div class="project-poster-scrim" aria-hidden="true"></div>
+    <div class="project-dossier-header-inner">
+      {authorMode && (
+        <div class="project-top-bar">
           <div class="project-actions">
             <button type="button" class="project-control" data-author-action="edit-post" data-source-path={page.sourcePath}>Edit project</button>
             {projectNotebook && (
               <button type="button" class="project-control" data-author-action="add-post" data-notebook={projectNotebook}>+ Add writing</button>
             )}
           </div>
-        )}
-      </div>
+        </div>
+      )}
+      <h1>{page.title}</h1>
+      <p class="project-summary">{page.summary}</p>
+      {(facts.length > 0 || meta.technologies.length > 0) && <dl class="project-facts">
+        {facts.map((fact) => <div><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
+        {meta.technologies.length > 0 && <div><dt>Stack</dt><dd>
+          <ul class="project-stack">{meta.technologies.map((item) => <li>{item}</li>)}</ul>
+        </dd></div>}
+      </dl>}
+      {meta.highlights.length > 0 && <ul class="project-highlights">{meta.highlights.map((item) => <li>{item}</li>)}</ul>}
+      {meta.status === "private" && <p class="project-note">Private work: the code and data are confidential. This page describes the approach and results.</p>}
+      {jumpSections.length > 1 && (
+        <nav class="project-jump-nav" aria-label="Dossier sections">
+          {jumpSections.map((section, idx) => (
+            <a href={"#" + section.id}>
+              <span class="project-jump-num">{String(idx + 1).padStart(2, "0")}</span>
+              <span>{section.label}</span>
+            </a>
+          ))}
+        </nav>
+      )}
     </div>
-    {meta.status && <p class="project-status"><span class={"project-badge project-badge-" + meta.status}>{projectStatusLabel(meta.status)}</span></p>}
-    <h1>{page.title}</h1>
-    <p class="project-summary">{page.summary}</p>
-    {(facts.length > 0 || meta.technologies.length > 0) && <dl class="project-facts">
-      {facts.map((fact) => <div><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
-      {meta.technologies.length > 0 && <div><dt>Stack</dt><dd>
-        <ul class="project-stack">{meta.technologies.map((item) => <li>{item}</li>)}</ul>
-      </dd></div>}
-    </dl>}
-    {meta.highlights.length > 0 && <ul class="project-highlights">{meta.highlights.map((item) => <li>{item}</li>)}</ul>}
-    {meta.status === "private" && <p class="project-note">Private work: the code and data are confidential. This page describes the approach and results.</p>}
-    {jumpSections.length > 1 && (
-      <nav class="project-jump-nav" aria-label="Dossier sections">
-        {jumpSections.map((section, idx) => (
-          <a href={"#" + section.id}>
-            <span class="project-jump-num">{String(idx + 1).padStart(2, "0")}</span>
-            <span>{section.label}</span>
-          </a>
-        ))}
-      </nav>
-    )}
   </header>
 
   {bodyHtml && (
