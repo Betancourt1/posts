@@ -1,0 +1,35 @@
+---
+title: "Noviembre 1"
+date: 2026-11-28
+draft: false
+tags: ["photography"]
+summary: "6 images"
+image: "/uploads/2026/11/137991-1795912723533-wymnw-1795912725983.jpg"
+thumbnail: "/uploads/2026/11/137991-preview-1795912724823-7050m-1795912726709.webp"
+image_alt: "137991"
+images:
+  - src: "/uploads/2026/11/137991-1795912723533-wymnw-1795912725983.jpg"
+    thumb: "/uploads/2026/11/137991-preview-1795912724823-7050m-1795912726709.webp"
+    alt: "137991"
+    caption: ""
+  - src: "/uploads/2026/11/137995-1795912725355-ns8ta-1795912727401.jpg"
+    thumb: "/uploads/2026/11/137995-preview-1795912726287-9kvh8-1795912728180.webp"
+    alt: "137995"
+    caption: ""
+  - src: "/uploads/2026/11/138001-1795912726862-4tkdi-1795912728937.jpg"
+    thumb: "/uploads/2026/11/138001-preview-1795912727710-jzgvu-1795912729627.webp"
+    alt: "138001"
+    caption: ""
+  - src: "/uploads/2026/11/136983-1795912728364-970zs-1795912730484.jpg"
+    thumb: "/uploads/2026/11/136983-preview-1795912729262-ddqv1-1795912731177.webp"
+    alt: "136983"
+    caption: ""
+  - src: "/uploads/2026/11/137158-1795912729869-rcx0g-1795912731862.jpg"
+    thumb: "/uploads/2026/11/137158-preview-1795912730576-kzel0-1795912732484.webp"
+    alt: "137158"
+    caption: ""
+  - src: "/uploads/2026/11/137059-1795912731151-qmp4v-1795912733173.jpg"
+    thumb: "/uploads/2026/11/137059-preview-1795912731993-4w4vl-1795912733863.webp"
+    alt: "137059"
+    caption: ""
+---
