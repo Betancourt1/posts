@@ -3883,7 +3883,7 @@ sup, sub { line-height: 0; }
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 1800;
+  z-index: 2050;
   width: 100vw;
   height: 100vh;
   height: 100dvh;
@@ -5721,8 +5721,8 @@ body.map-mural-page .content-column {
 
 .map-mural-status {
   position: sticky;
-  top: 0;
-  z-index: 20;
+  top: var(--mural-header-offset, 72px);
+  z-index: 1500;
   display: flex;
   justify-content: space-between;
   align-items: center;

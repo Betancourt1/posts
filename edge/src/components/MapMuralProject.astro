@@ -104,10 +104,23 @@ const tilesJson = JSON.stringify(tiles).replace(/</g, "\\u003c");
 <script is:inline>
   (function () {
     var dataEl = document.getElementById("map-mural-data");
+    var rootEl = document.querySelector("[data-map-mural-root]");
     var wall = document.querySelector("[data-map-mural-wall]");
     var statusText = document.querySelector("[data-map-mural-status-text]");
     var statusHint = document.querySelector("[data-map-mural-status-hint]");
     if (!dataEl || !wall) return;
+
+    var siteHeader = document.querySelector(".site-header");
+    function syncHeaderOffset() {
+      if (!rootEl || !siteHeader) return;
+      var h = Math.floor(siteHeader.getBoundingClientRect().height);
+      if (h > 0) rootEl.style.setProperty("--mural-header-offset", h + "px");
+    }
+    syncHeaderOffset();
+    if (siteHeader && typeof ResizeObserver === "function") {
+      new ResizeObserver(syncHeaderOffset).observe(siteHeader);
+    }
+    window.addEventListener("resize", syncHeaderOffset, { passive: true });
 
     var rawTiles = [];
     try {
