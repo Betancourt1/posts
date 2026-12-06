@@ -22,9 +22,9 @@ export const MAP_MURAL_TILES = [
     "label": "Viajes de MiBici por hora (animación)",
     "scale": "Ciudad",
     "animated": true,
-    "src": "/uploads/30daymapchallenge/day02-mibici-viajes.webp",
-    "width": 560,
-    "height": 315,
+    "src": "/uploads/30daymapchallenge/day02-mibici-viajes-hd.webp",
+    "width": 1280,
+    "height": 720,
     "aspect": 1.7778,
     "dayCount": 1
   },

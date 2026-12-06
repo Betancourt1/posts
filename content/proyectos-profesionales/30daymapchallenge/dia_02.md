@@ -6,13 +6,13 @@ draft: false
 order: 2
 piece_type: note
 summary: "Flujos horarios del sistema de bicicleta pública de Guadalajara reconstruidos a partir de datos abiertos."
-image: "/uploads/30daymapchallenge/day02-mibici-viajes.webp"
+image: "/uploads/30daymapchallenge/day02-mibici-viajes-hd.webp"
 tags:
   - 30daymapchallenge
   - cartografia
 ---
 
-![Viajes de MiBici por hora (animación)](/uploads/30daymapchallenge/day02-mibici-viajes.webp)
+![Viajes de MiBici por hora (animación)](/uploads/30daymapchallenge/day02-mibici-viajes-hd.webp)
 
 ## Notas y metodología
 
