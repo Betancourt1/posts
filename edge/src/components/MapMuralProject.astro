@@ -1,0 +1,318 @@
+---
+import { MAP_MURAL_TILES } from "../lib/map-mural-tiles.mjs";
+import { projectFolderForSourcePath } from "../../../functions/_lib/project-links.js";
+
+interface Props {
+  page: any;
+  bodyHtml: string;
+  authorMode: boolean;
+  projectDossier?: {
+    slug: string;
+    pieces: any[];
+    linkedWritings: any[];
+  } | null;
+}
+
+const { page, bodyHtml, authorMode, projectDossier = null } = Astro.props;
+const contentHref = (path: string) => (authorMode ? "/admin" : "") + path;
+const parentHref = contentHref("/proyectos-profesionales/");
+const projectNotebook = projectFolderForSourcePath(page.sourcePath);
+const baseSlug = projectDossier?.slug || "30daymapchallenge";
+
+const tiles = MAP_MURAL_TILES.map((tile) => ({
+  ...tile,
+  href: contentHref(`/proyectos-profesionales/${baseSlug}/${tile.slug}/`),
+}));
+
+const uniqueDays = new Set(tiles.map((tile) => tile.day)).size;
+const tilesJson = JSON.stringify(tiles).replace(/</g, "\\u003c");
+---
+
+<article class="map-mural-project" data-map-mural-root>
+  <div class="map-mural-topbar">
+    <a class="project-parent" href={parentHref}>← Projects</a>
+    <span class="map-mural-counter">{tiles.length} mapas · {uniqueDays} días</span>
+    {authorMode && (
+      <div class="project-actions">
+        <button
+          type="button"
+          class="project-control"
+          data-author-action="edit-post"
+          data-source-path={page.sourcePath}
+        >
+          Edit project
+        </button>
+        {projectNotebook && (
+          <button
+            type="button"
+            class="project-control"
+            data-author-action="add-post"
+            data-notebook={projectNotebook}
+          >
+            + Add writing
+          </button>
+        )}
+      </div>
+    )}
+  </div>
+
+  <header class="map-mural-header">
+    <h1>{page.title}</h1>
+    {page.summary && <p class="map-mural-lead">{page.summary}</p>}
+  </header>
+
+  <section class="map-mural-stage" aria-label="Mural de mapas del 30DayMapChallenge">
+    <div class="map-mural-status" data-map-mural-status aria-live="polite">
+      <div class="map-mural-status-title">
+        <span class="map-mural-prompt" aria-hidden="true">&gt;</span>
+        <span data-map-mural-status-text>
+          Pasa el cursor por cualquier mapa · los del mismo día abren el mismo post
+        </span>
+      </div>
+      <span class="map-mural-status-hint" data-map-mural-status-hint>
+        {tiles.length} mapas · {uniqueDays} posts
+      </span>
+    </div>
+
+    <div class="map-mural-wall" data-map-mural-wall>
+      {tiles.map((tile) => (
+        <a
+          class="map-mural-tile"
+          href={tile.href}
+          data-day={tile.day}
+          aria-label={`Día ${String(tile.day).padStart(2, "0")} · ${tile.dayTitle} — ${tile.label}`}
+        >
+          <img
+            src={tile.src}
+            alt={tile.label}
+            width={tile.width}
+            height={tile.height}
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      ))}
+    </div>
+  </section>
+
+  {bodyHtml && (
+    <section class="map-mural-prose post-body" set:html={bodyHtml}></section>
+  )}
+</article>
+
+<script is:inline type="application/json" id="map-mural-data" set:html={tilesJson}></script>
+<script is:inline>
+  (function () {
+    var dataEl = document.getElementById("map-mural-data");
+    var wall = document.querySelector("[data-map-mural-wall]");
+    var statusText = document.querySelector("[data-map-mural-status-text]");
+    var statusHint = document.querySelector("[data-map-mural-status-hint]");
+    if (!dataEl || !wall) return;
+
+    var rawTiles = [];
+    try {
+      rawTiles = JSON.parse(dataEl.textContent || "[]");
+    } catch (e) {
+      return;
+    }
+    if (!rawTiles.length) return;
+
+    var uniqueDays = new Set(rawTiles.map(function (t) { return t.day; })).size;
+    var defaultText = "Pasa el cursor por cualquier mapa · los del mismo día abren el mismo post";
+    var defaultHint = rawTiles.length + " mapas · " + uniqueDays + " posts";
+
+    function interleaveTiles(tiles, seed) {
+      var byDay = new Map();
+      tiles.forEach(function (t) {
+        if (!byDay.has(t.day)) byDay.set(t.day, []);
+        byDay.get(t.day).push(t);
+      });
+      var s = seed >>> 0;
+      function rand() {
+        s = (s * 1664525 + 1013904223) >>> 0;
+        return s / 4294967296;
+      }
+      var buckets = Array.from(byDay.values()).map(function (arr) { return arr.slice(); });
+      for (var i = buckets.length - 1; i > 0; i--) {
+        var j = Math.floor(rand() * (i + 1));
+        var tmp = buckets[i]; buckets[i] = buckets[j]; buckets[j] = tmp;
+      }
+      var out = [];
+      var remaining = true;
+      while (remaining) {
+        remaining = false;
+        for (var k = buckets.length - 1; k > 0; k--) {
+          var m = Math.floor(rand() * (k + 1));
+          var t2 = buckets[k]; buckets[k] = buckets[m]; buckets[m] = t2;
+        }
+        buckets.forEach(function (b) {
+          if (b.length) {
+            out.push(b.shift());
+            if (b.length) remaining = true;
+          }
+        });
+      }
+      return out;
+    }
+
+    var orderedTiles = interleaveTiles(rawTiles, 91);
+    var GAP = 1;
+
+    function layoutMural() {
+      var W = Math.floor(wall.clientWidth);
+      if (!W) return;
+      wall.innerHTML = "";
+      wall.classList.add("is-packed");
+
+      var allEls = [];
+      var isNarrow = W < 560;
+
+      function createTileEl(t, w, h) {
+        var a = document.createElement("a");
+        a.className = "map-mural-tile";
+        a.href = t.href;
+        a.dataset.day = String(t.day);
+        a.style.width = w + "px";
+        a.style.height = h + "px";
+        var dayPad = String(t.day).padStart(2, "0");
+        a.setAttribute("aria-label", "Día " + dayPad + " · " + t.dayTitle + " — " + t.label);
+
+        var img = document.createElement("img");
+        img.src = t.src;
+        img.alt = t.label;
+        img.width = t.width;
+        img.height = t.height;
+        img.loading = "lazy";
+        img.decoding = "async";
+        a.appendChild(img);
+
+        function activate() {
+          wall.classList.add("has-active");
+          allEls.forEach(function (el) {
+            el.classList.toggle("same-day", el.dataset.day === String(t.day));
+            el.classList.toggle("is-hovered", el === a);
+          });
+          if (statusText) {
+            var series = t.dayCount > 1 ? " · (" + t.dayCount + " mapas en este post)" : "";
+            statusText.textContent = "[D" + dayPad + " · " + t.theme + "] " + t.dayTitle + " — " + t.label + series;
+          }
+          if (statusHint) {
+            statusHint.textContent = "abrir post del día " + dayPad + " →";
+          }
+        }
+
+        a.addEventListener("mouseenter", activate);
+        a.addEventListener("focus", activate);
+        allEls.push(a);
+        return a;
+      }
+
+      function makeRow(items, width, forcedH) {
+        var rowEl = document.createElement("div");
+        rowEl.className = "map-mural-row";
+        rowEl.style.width = width + "px";
+        var sumA = items.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
+        var availW = width - (items.length - 1) * GAP;
+        var h = forcedH != null ? forcedH : Math.max(68, availW / sumA);
+        items.forEach(function (t) {
+          var ar = t.aspect || 1.4;
+          var w = forcedH != null ? (availW * (ar / sumA)) : (h * ar);
+          rowEl.appendChild(createTileEl(t, w, h));
+        });
+        return rowEl;
+      }
+
+      function makeSplitBlock(bigTile, topItems, botItems, bigOnRight) {
+        var aBig = bigTile.aspect || 1.4;
+        var s1 = topItems.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
+        var s2 = botItems.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
+        var availW = W - GAP;
+        var k1g = (topItems.length - 1) * GAP;
+        var k2g = (botItems.length - 1) * GAP;
+        var invSum = (1 / s1) + (1 / s2);
+        var H = (availW * invSum - (k1g / s1) - (k2g / s2) + GAP) / (1 + aBig * invSum);
+        var bigW = H * aBig;
+        var stackW = availW - bigW;
+        var h1 = (stackW - k1g) / s1;
+        var h2 = (stackW - k2g) / s2;
+
+        var blockEl = document.createElement("div");
+        blockEl.className = "map-mural-row";
+        blockEl.style.width = W + "px";
+
+        var bigEl = createTileEl(bigTile, bigW, H);
+        var stackEl = document.createElement("div");
+        stackEl.className = "map-mural-stack";
+        stackEl.style.width = stackW + "px";
+        stackEl.appendChild(makeRow(topItems, stackW, h1));
+        stackEl.appendChild(makeRow(botItems, stackW, h2));
+
+        if (bigOnRight) {
+          blockEl.appendChild(stackEl);
+          blockEl.appendChild(bigEl);
+        } else {
+          blockEl.appendChild(bigEl);
+          blockEl.appendChild(stackEl);
+        }
+        return blockEl;
+      }
+
+      var idx = 0;
+      var step = 0;
+      var patterns = ["split-left", "dense", "split-right", "medium", "split-left", "dense", "split-right"];
+      while (idx < orderedTiles.length) {
+        var rem = orderedTiles.length - idx;
+        var pat = isNarrow ? "medium" : patterns[step % patterns.length];
+        step++;
+        if ((pat === "split-left" || pat === "split-right") && rem >= 5) {
+          var big = orderedTiles[idx++];
+          var topCount = rem >= 6 && step % 2 === 0 ? 3 : 2;
+          var botCount = rem >= 7 && topCount === 2 ? 3 : 2;
+          var topItems = orderedTiles.slice(idx, idx + topCount); idx += topCount;
+          var botItems = orderedTiles.slice(idx, idx + botCount); idx += botCount;
+          wall.appendChild(makeSplitBlock(big, topItems, botItems, pat === "split-right"));
+        } else {
+          var targetH = pat === "dense" ? (isNarrow ? 92 : 112) : (isNarrow ? 115 : 158);
+          var rowItems = [];
+          var sumA = 0;
+          while (idx < orderedTiles.length) {
+            var t = orderedTiles[idx];
+            rowItems.push(t);
+            sumA += (t.aspect || 1.4);
+            idx++;
+            if (sumA * targetH + (rowItems.length - 1) * GAP >= W * 0.9) break;
+          }
+          if (rowItems.length === 1 && idx < orderedTiles.length) {
+            rowItems.push(orderedTiles[idx++]);
+          }
+          wall.appendChild(makeRow(rowItems, W, null));
+        }
+      }
+
+      function clearActive() {
+        wall.classList.remove("has-active");
+        allEls.forEach(function (el) { el.classList.remove("same-day", "is-hovered"); });
+        if (statusText) statusText.textContent = defaultText;
+        if (statusHint) statusHint.textContent = defaultHint;
+      }
+
+      wall.onmouseleave = clearActive;
+      wall.onfocusout = function (ev) {
+        if (!wall.contains(ev.relatedTarget)) clearActive();
+      };
+    }
+
+    var lastW = 0;
+    if (typeof ResizeObserver === "function") {
+      new ResizeObserver(function () {
+        var nextW = Math.floor(wall.clientWidth);
+        if (nextW && nextW !== lastW) {
+          lastW = nextW;
+          layoutMural();
+        }
+      }).observe(wall);
+    }
+    lastW = Math.floor(wall.clientWidth);
+    layoutMural();
+  })();
+</script>

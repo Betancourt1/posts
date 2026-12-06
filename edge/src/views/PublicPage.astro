@@ -6,6 +6,7 @@ import CvLinks from "../components/CvLinks.astro";
 import Guestbook from "../components/Guestbook.astro";
 import KnowledgeGraph from "../components/KnowledgeGraph.astro";
 import List from "../components/List.astro";
+import MapMuralProject from "../components/MapMuralProject.astro";
 import NotFound from "../components/NotFound.astro";
 import Photography from "../components/Photography.astro";
 import ProjectCatalog from "../components/ProjectCatalog.astro";
@@ -310,6 +311,13 @@ const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").in
         authorMode={authorMode}
         bodyHtml={renderBodyHtml(page.bodyHtml)}
         projectContext={model.projectContext}
+      />
+    ) : frontMatter.project_layout === "map-mural" ? (
+      <MapMuralProject
+        page={page}
+        authorMode={authorMode}
+        bodyHtml={renderBodyHtml(page.bodyHtml)}
+        projectDossier={model.projectDossier}
       />
     ) : (
       <ProjectOverview

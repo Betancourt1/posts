@@ -5662,3 +5662,173 @@ html:has(.reading-form-dialog[open]) {
 .snail-quote { position: absolute; z-index: 2; top: 0; left: 0; box-sizing: border-box; width: min(240px, calc(100vw - 16px)); max-height: min(180px, 40vh); overflow-y: auto; padding: 10px 12px; border: 1px solid var(--line); background: var(--bg); color: var(--article-ink); font-size: 0.75rem; line-height: 1.45; white-space: pre-line; pointer-events: auto; }
 .snail-quote[hidden] { display: none; }
 .snail-quote-author { display: block; margin-top: 6px; color: var(--accent); }
+
+
+/* === Map Mural Project (30DayMapChallenge) === */
+.map-mural-project {
+  width: 100%;
+  min-width: 0;
+}
+
+.map-mural-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-bottom: 12px;
+  font-size: 0.78rem;
+}
+
+.map-mural-counter {
+  color: var(--ink-muted);
+  margin-left: auto;
+}
+
+.map-mural-header {
+  margin-bottom: 16px;
+}
+
+.map-mural-header h1 {
+  margin: 0 0 6px;
+  font-size: clamp(1.45rem, 2.6vw, 1.9rem);
+  color: var(--heading);
+}
+
+.map-mural-lead {
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+  max-width: 68ch;
+}
+
+.map-mural-stage {
+  width: 100%;
+  min-width: 0;
+}
+
+.map-mural-status {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-bottom: none;
+  font-size: 0.76rem;
+  color: var(--ink-dim);
+}
+
+.map-mural-status-title {
+  min-width: 0;
+  color: var(--heading);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.map-mural-prompt {
+  color: var(--accent);
+  margin-right: 6px;
+}
+
+.map-mural-status-hint {
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.map-mural-wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  width: 100%;
+  overflow: hidden;
+}
+
+.map-mural-wall.is-packed {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.map-mural-row {
+  display: flex;
+  gap: 1px;
+  max-width: 100%;
+}
+
+.map-mural-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  flex-shrink: 0;
+}
+
+.map-mural-tile {
+  position: relative;
+  display: block;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: var(--bg);
+  text-decoration: none;
+  overflow: hidden;
+  flex-shrink: 0;
+  transition: opacity 0.16s ease, filter 0.16s ease;
+}
+
+.map-mural-tile:hover,
+.map-mural-tile:focus-visible {
+  text-decoration: none;
+}
+
+.map-mural-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+  transition: transform 0.2s var(--ease-out), filter 0.16s ease;
+}
+
+.map-mural-wall.has-active .map-mural-tile {
+  opacity: 0.5;
+}
+
+.map-mural-wall.has-active .map-mural-tile.same-day {
+  opacity: 1;
+  z-index: 5;
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+
+.map-mural-wall.has-active .map-mural-tile.is-hovered {
+  opacity: 1;
+  z-index: 12;
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.map-mural-wall.has-active .map-mural-tile.is-hovered img {
+  transform: scale(1.025);
+  filter: brightness(1.06);
+}
+
+.map-mural-prose {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 640px) {
+  .map-mural-status-hint {
+    display: none;
+  }
+}
