@@ -2,11 +2,11 @@
 title: "30DayMapChallenge"
 date: 2026-11-30
 tags: ["cartografia", "mapas", "datos", "python"]
-summary: "18 días y 40 visualizaciones cartográficas entre mapas estáticos, simulaciones y aplicaciones interactivas."
+summary: "18 días y 42 visualizaciones cartográficas entre mapas estáticos, simulaciones y aplicaciones interactivas."
 card_size: "hero"
 cover: "/uploads/30daymapchallenge/day23-petricor.webp"
 featured: true
-highlights: ["18 días documentados con 40 visualizaciones individuales", "Pipelines reproducibles con verificación de procedencia", "Incluye apps interactivas (Topo Synth y La ciudad en alquiler)"]
+highlights: ["18 días documentados con 42 visualizaciones individuales", "Pipelines reproducibles con verificación de procedencia", "Incluye apps interactivas (Topo Synth y La ciudad en alquiler)"]
 period: "Noviembre 2026"
 project_layout: "map-mural"
 project_links:

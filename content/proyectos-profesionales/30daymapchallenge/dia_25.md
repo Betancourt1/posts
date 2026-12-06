@@ -12,7 +12,11 @@ tags:
   - cartografia
 ---
 
-![La ciudad en alquiler (simulación)](/uploads/30daymapchallenge/day25-ciudad-en-alquiler.webp)
+![La ciudad en alquiler (simulación 1)](/uploads/30daymapchallenge/day25-ciudad-en-alquiler.webp)
+
+![La ciudad en alquiler (simulación 2)](/uploads/30daymapchallenge/day25-ciudad-en-alquiler-2.webp)
+
+![La ciudad en alquiler (simulación 3)](/uploads/30daymapchallenge/day25-ciudad-en-alquiler-3.webp)
 
 **Aplicación interactiva:** [https://rentas.fbetancourt.work/](https://rentas.fbetancourt.work/)
 
