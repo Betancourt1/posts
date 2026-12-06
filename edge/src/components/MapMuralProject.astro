@@ -272,7 +272,7 @@ const tilesJson = JSON.stringify(tiles).replace(/</g, "\\u003c");
           var botItems = orderedTiles.slice(idx, idx + botCount); idx += botCount;
           wall.appendChild(makeSplitBlock(big, topItems, botItems, pat === "split-right"));
         } else {
-          var targetH = pat === "dense" ? (isNarrow ? 92 : 112) : (isNarrow ? 115 : 158);
+          var targetH = pat === "dense" ? (isNarrow ? 96 : 134) : (isNarrow ? 120 : 192);
           var rowItems = [];
           var sumA = 0;
           while (idx < orderedTiles.length) {

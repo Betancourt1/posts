@@ -188,6 +188,10 @@ const recentItems = (model.recentItems || []).map((document: any) => ({
 const title = model.title || ("Untitled");
 const description = model.description || undefined;
 const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").includes('class="sidenote-endnotes"');
+const isMapMural = model.layout === "single"
+  && page.section === "proyectos-profesionales"
+  && !model.projectContext
+  && frontMatter.project_layout === "map-mural";
 ---
 
 <SiteLayout
@@ -198,10 +202,11 @@ const hasSidenotes = model.layout === "single" && String(page.bodyHtml || "").in
   archiveMonths={model.archiveMonths || []}
   title={title}
   description={description}
+  pageClass={isMapMural ? "map-mural-page" : ""}
   hasSidenotes={hasSidenotes}
   authorMode={authorMode}
   canonical={canonical}
-  showSidebar={model.layout === "cv-links" ? false : undefined}
+  showSidebar={model.layout === "cv-links" || isMapMural ? false : undefined}
   showSearch
 >
   {authorMode && model.layout === "cv-links" && <CvLinks />}
