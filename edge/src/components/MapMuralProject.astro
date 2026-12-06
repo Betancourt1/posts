@@ -156,7 +156,7 @@ const tilesJson = JSON.stringify(tiles).replace(/</g, "\\u003c");
     }
 
     var orderedTiles = interleaveTiles(rawTiles, 91);
-    var GAP = 1;
+    var GAP = 2;
 
     function layoutMural() {
       var W = Math.floor(wall.clientWidth);
@@ -166,6 +166,8 @@ const tilesJson = JSON.stringify(tiles).replace(/</g, "\\u003c");
 
       var allEls = [];
       var isNarrow = W < 560;
+      var isTablet = W >= 560 && W < 960;
+      var minH = isNarrow ? 170 : isTablet ? 210 : 240;
 
       function createTileEl(t, w, h) {
         var a = document.createElement("a");
@@ -207,86 +209,112 @@ const tilesJson = JSON.stringify(tiles).replace(/</g, "\\u003c");
         return a;
       }
 
-      function makeRow(items, width, forcedH) {
+      function makeRow(items, maxWidth, forcedH, maxRowH) {
         var rowEl = document.createElement("div");
         rowEl.className = "map-mural-row";
-        rowEl.style.width = width + "px";
         var sumA = items.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
-        var availW = width - (items.length - 1) * GAP;
-        var h = forcedH != null ? forcedH : Math.max(68, availW / sumA);
+        var availW = maxWidth - (items.length - 1) * GAP;
+        var fitH = availW / sumA;
+        var h = forcedH != null ? forcedH : Math.min(fitH, maxRowH || fitH);
         items.forEach(function (t) {
           var ar = t.aspect || 1.4;
-          var w = forcedH != null ? (availW * (ar / sumA)) : (h * ar);
+          var w = h * ar;
           rowEl.appendChild(createTileEl(t, w, h));
         });
         return rowEl;
       }
 
-      function makeSplitBlock(bigTile, topItems, botItems, bigOnRight) {
+      function trySplitBlock(startIdx, bigOnRight) {
+        if (isNarrow || isTablet) return null;
+        var rem = orderedTiles.length - startIdx;
+        if (rem < 3) return null;
+        var bigTile = orderedTiles[startIdx];
         var aBig = bigTile.aspect || 1.4;
-        var s1 = topItems.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
-        var s2 = botItems.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
-        var availW = W - GAP;
-        var k1g = (topItems.length - 1) * GAP;
-        var k2g = (botItems.length - 1) * GAP;
-        var invSum = (1 / s1) + (1 / s2);
-        var H = (availW * invSum - (k1g / s1) - (k2g / s2) + GAP) / (1 + aBig * invSum);
-        var bigW = H * aBig;
-        var stackW = availW - bigW;
-        var h1 = (stackW - k1g) / s1;
-        var h2 = (stackW - k2g) / s2;
 
-        var blockEl = document.createElement("div");
-        blockEl.className = "map-mural-row";
-        blockEl.style.width = W + "px";
+        // Try (2+2), (2+1), (1+2), (1+1) sub-rows and pick the first where both sub-rows are >= minH
+        var configs = [[2, 2], [2, 1], [1, 2], [1, 1]];
+        for (var c = 0; c < configs.length; c++) {
+          var c1 = configs[c][0];
+          var c2 = configs[c][1];
+          if (1 + c1 + c2 > rem) continue;
+          var topItems = orderedTiles.slice(startIdx + 1, startIdx + 1 + c1);
+          var botItems = orderedTiles.slice(startIdx + 1 + c1, startIdx + 1 + c1 + c2);
+          var s1 = topItems.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
+          var s2 = botItems.reduce(function (acc, t) { return acc + (t.aspect || 1.4); }, 0);
+          var availW = W - GAP;
+          var k1g = (topItems.length - 1) * GAP;
+          var k2g = (botItems.length - 1) * GAP;
+          var invSum = (1 / s1) + (1 / s2);
+          var H = (availW * invSum - (k1g / s1) - (k2g / s2) + GAP) / (1 + aBig * invSum);
+          var bigW = H * aBig;
+          var stackW = availW - bigW;
+          var h1 = (stackW - k1g) / s1;
+          var h2 = (stackW - k2g) / s2;
 
-        var bigEl = createTileEl(bigTile, bigW, H);
-        var stackEl = document.createElement("div");
-        stackEl.className = "map-mural-stack";
-        stackEl.style.width = stackW + "px";
-        stackEl.appendChild(makeRow(topItems, stackW, h1));
-        stackEl.appendChild(makeRow(botItems, stackW, h2));
+          if (h1 >= minH && h2 >= minH && H <= 640 && bigW + GAP + stackW <= W + 0.5) {
+            var blockEl = document.createElement("div");
+            blockEl.className = "map-mural-row";
+            var bigEl = createTileEl(bigTile, bigW, H);
+            var stackEl = document.createElement("div");
+            stackEl.className = "map-mural-stack";
+            stackEl.style.width = stackW + "px";
+            stackEl.appendChild(makeRow(topItems, stackW, h1, null));
+            stackEl.appendChild(makeRow(botItems, stackW, h2, null));
 
-        if (bigOnRight) {
-          blockEl.appendChild(stackEl);
-          blockEl.appendChild(bigEl);
-        } else {
-          blockEl.appendChild(bigEl);
-          blockEl.appendChild(stackEl);
+            if (bigOnRight) {
+              blockEl.appendChild(stackEl);
+              blockEl.appendChild(bigEl);
+            } else {
+              blockEl.appendChild(bigEl);
+              blockEl.appendChild(stackEl);
+            }
+            return { el: blockEl, consumed: 1 + c1 + c2 };
+          }
         }
-        return blockEl;
+        return null;
       }
 
       var idx = 0;
       var step = 0;
       var patterns = ["split-left", "dense", "split-right", "medium", "split-left", "dense", "split-right"];
       while (idx < orderedTiles.length) {
-        var rem = orderedTiles.length - idx;
         var pat = isNarrow ? "medium" : patterns[step % patterns.length];
         step++;
-        if ((pat === "split-left" || pat === "split-right") && rem >= 5) {
-          var big = orderedTiles[idx++];
-          var topCount = rem >= 6 && step % 2 === 0 ? 3 : 2;
-          var botCount = rem >= 7 && topCount === 2 ? 3 : 2;
-          var topItems = orderedTiles.slice(idx, idx + topCount); idx += topCount;
-          var botItems = orderedTiles.slice(idx, idx + botCount); idx += botCount;
-          wall.appendChild(makeSplitBlock(big, topItems, botItems, pat === "split-right"));
-        } else {
-          var targetH = pat === "dense" ? (isNarrow ? 96 : 134) : (isNarrow ? 120 : 192);
-          var rowItems = [];
-          var sumA = 0;
-          while (idx < orderedTiles.length) {
-            var t = orderedTiles[idx];
-            rowItems.push(t);
-            sumA += (t.aspect || 1.4);
-            idx++;
-            if (sumA * targetH + (rowItems.length - 1) * GAP >= W * 0.9) break;
+
+        if (pat === "split-left" || pat === "split-right") {
+          var split = trySplitBlock(idx, pat === "split-right");
+          if (split) {
+            wall.appendChild(split.el);
+            idx += split.consumed;
+            continue;
           }
-          if (rowItems.length === 1 && idx < orderedTiles.length) {
-            rowItems.push(orderedTiles[idx++]);
-          }
-          wall.appendChild(makeRow(rowItems, W, null));
         }
+
+        var targetH = pat === "dense"
+          ? (isNarrow ? 200 : isTablet ? 235 : 265)
+          : (isNarrow ? 230 : isTablet ? 290 : 350);
+        var maxRowH = isNarrow ? 300 : targetH * 1.25;
+        var rowItems = [];
+        var sumA = 0;
+
+        while (idx < orderedTiles.length) {
+          var t = orderedTiles[idx];
+          var ar = t.aspect || 1.4;
+          var nextSum = sumA + ar;
+          var nextGaps = rowItems.length * GAP;
+          // Never add a tile if it would compress the row below minH
+          if (rowItems.length > 0 && (nextSum * minH + nextGaps) > W) {
+            break;
+          }
+          rowItems.push(t);
+          sumA = nextSum;
+          idx++;
+          if (sumA * targetH + (rowItems.length - 1) * GAP >= W * 0.92) {
+            break;
+          }
+        }
+
+        wall.appendChild(makeRow(rowItems, W, null, maxRowH));
       }
 
       function clearActive() {

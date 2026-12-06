@@ -5728,9 +5728,9 @@ body.map-mural-page .content-column {
   align-items: center;
   gap: 12px;
   padding: 8px 12px;
+  margin-bottom: 4px;
   background: var(--bg-soft);
   border: 1px solid var(--line);
-  border-bottom: none;
   font-size: 0.76rem;
   color: var(--ink-dim);
 }
@@ -5757,10 +5757,9 @@ body.map-mural-page .content-column {
 
 .map-mural-wall {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 2px;
+  background: transparent;
   width: 100%;
   overflow: hidden;
 }
@@ -5768,19 +5767,19 @@ body.map-mural-page .content-column {
 .map-mural-wall.is-packed {
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 2px;
 }
 
 .map-mural-row {
   display: flex;
-  gap: 1px;
+  gap: 2px;
   max-width: 100%;
 }
 
 .map-mural-stack {
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 2px;
   flex-shrink: 0;
 }
 
@@ -5791,6 +5790,8 @@ body.map-mural-page .content-column {
   margin: 0;
   border: 0;
   background: var(--bg);
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
   text-decoration: none;
   overflow: hidden;
   flex-shrink: 0;
