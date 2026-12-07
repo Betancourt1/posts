@@ -1,24 +1,23 @@
 ---
 title: "Día 01 · Points — Bibliotecas públicas de México"
-slug: "dia-01"
 date: 2026-11-01
-draft: false
-order: 1
-piece_type: note
+tags: ["30daymapchallenge", "cartografia"]
 summary: "Un punto por biblioteca registrada en la RNBP, sin contorno territorial ni mapa base."
 image: "/uploads/30daymapchallenge/day01-bibliotecas.webp"
-tags:
-  - 30daymapchallenge
-  - cartografia
+image_alt: "Día 01 · Points — Bibliotecas públicas de México"
+order: 1
+piece_type: "note"
+slug: "dia-01"
 ---
 
 ![Bibliotecas públicas de México](/uploads/30daymapchallenge/day01-bibliotecas.webp)
 
-## Notas y metodología
-
 **Fecha del reto:** 2026-11-01.  
 **Diseño elegido:** 05, sin contorno territorial.  
 **Título:** Bibliotecas públicas registradas en México.
+
+## Notas y metodología
+
 
 ## Código
 
