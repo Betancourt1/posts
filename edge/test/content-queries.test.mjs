@@ -295,7 +295,7 @@ test("one catalog shares the latest essay and pins across legacy source folders"
   const projects = await sectionItems(db, "proyectos-profesionales");
   const blog = await sectionItems(db, "posts");
   assert.ok(projects.some(item => item.path === "/posts/technical/"));
-  assert.ok(blog.every(item => item.frontMatter.technical !== true));
+  assert.ok(blog.some(item => item.path === "/posts/technical/"));
   assert.ok(blog.some(item => item.path === "/posts/spanish-latest/"));
 
   const paths = [
@@ -436,15 +436,16 @@ test("reads the projected public site through the real D1 API", async (t) => {
   await t.test("builds section, navigation, archive, and taxonomy lists", async () => {
     const section = await sectionItems(db, "posts");
     assert.deepEqual(section.map((document) => document.title), [
+      "Solo en español",
       "Ethical Data",
       "Destination",
     ]);
-    assert.equal(section[0].path, "/posts/ethical-data/");
-    assert.equal(section[0].frontMatter.translationKey, "ethical-data");
-    assert.equal(section[0].tags[0].slug, "ethics");
+    assert.equal(section[1].path, "/posts/ethical-data/");
+    assert.equal(section[1].frontMatter.translationKey, "ethical-data");
+    assert.equal(section[1].tags[0].slug, "ethics");
 
     const sectionWithBody = await sectionItems(db, "posts", { body: true });
-    assert.match(sectionWithBody[0].bodyMarkdown, /Ethical systems need care/);
+    assert.match(sectionWithBody[1].bodyMarkdown, /Ethical systems need care/);
 
     const navigation = await navSections(db);
     assert.deepEqual(navigation.map((document) => document.title), [
@@ -511,10 +512,12 @@ test("reads the projected public site through the real D1 API", async (t) => {
     assert.deepEqual(projects.map(item => item.path), ["/posts/solo-espanol/"]);
     const publicEnglishWriting = await loadPublicPage(db, "/posts/");
     assert.deepEqual(publicEnglishWriting.items.map((document) => document.title), [
+      "Solo en español",
       "Ethical Data",
       "Destination",
     ]);
     assert.deepEqual(publicEnglishWriting.items.map((document) => document.path), [
+      "/posts/solo-espanol/",
       "/posts/ethical-data/",
       "/posts/target/",
     ]);
@@ -528,6 +531,7 @@ test("reads the projected public site through the real D1 API", async (t) => {
     const adminEnglishWriting = await loadPublicPage(db, "/posts/", adminOptions);
     assert.deepEqual(adminEnglishWriting.items.map((document) => document.title), [
       "Borrador solo en español",
+      "Solo en español",
       "Draft link",
       "Hidden link",
       "Ethical Data",

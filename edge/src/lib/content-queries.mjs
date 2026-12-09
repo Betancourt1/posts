@@ -215,7 +215,7 @@ export async function sectionItems(db, section, options = {}) {
   const technical = "d.section = 'posts' AND COALESCE(json_extract(d.frontmatter_json, '$.technical'), 0) = 1";
   const filter = key === "proyectos-profesionales"
     ? `(d.section IN (?, ?) OR (${technical}))`
-    : key === "posts" ? `d.section IN (?, ?) AND NOT (${technical})` : "d.section IN (?, ?)";
+    : "d.section IN (?, ?)";
   const result = await db.prepare(`
     SELECT
       ${documentColumns("d", { body: options.body === true, tags: options.tags !== false })},
