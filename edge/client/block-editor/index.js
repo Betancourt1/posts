@@ -116,8 +116,20 @@ function readHintSession() {
   }
 }
 
+function clipboardImageFiles(clipboardData) {
+  if (!clipboardData) return [];
+  const fromItems = [];
+  for (const item of clipboardData.items || []) {
+    if (item.kind !== "file") continue;
+    const file = item.getAsFile();
+    if (file && (file.type || item.type || "").startsWith("image/")) fromItems.push(file);
+  }
+  if (fromItems.length) return fromItems;
+  return [...(clipboardData.files || [])].filter((file) => file && (file.type || "").startsWith("image/"));
+}
+
 export function createBlockEditor(options) {
-  const { parent, onChange, onUpload, onPreview } = options;
+  const { parent, onChange, onUpload, onPasteImage, onPreview } = options;
   const presentation = new Compartment();
   const hintSession = readHintSession();
   let raw = options.raw;
@@ -171,6 +183,20 @@ export function createBlockEditor(options) {
           { key: "Escape", run: () => { dismissSelection = selectionKey(); schedule(); return true; } },
           ...historyKeymap, ...defaultKeymap,
         ]),
+        EditorView.domEventHandlers({
+          paste(event) {
+            if (typeof onPasteImage !== "function") return false;
+            const files = clipboardImageFiles(event.clipboardData);
+            if (!files.length) return false;
+            event.preventDefault();
+            closeSlash();
+            closeMenu();
+            const selection = view.state.selection.main;
+            pendingUpload = { from: selection.from, to: selection.to };
+            onPasteImage(files);
+            return true;
+          },
+        }),
         EditorView.scrollMargins.of(() => ({
           top: (document.querySelector(".topbar")?.getBoundingClientRect().bottom || 0) + 20,
           bottom: 76 + Math.max(0, innerHeight - (visualViewport?.height || innerHeight) - (visualViewport?.offsetTop || 0)),

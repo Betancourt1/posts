@@ -303,3 +303,15 @@ test("explicit editor templates lock their content kind", () => {
   assert.doesNotMatch(notebookHtml, /params\.get\("kind"\)/);
   assert.doesNotMatch(postHtml, /params\.get\("kind"\)/);
 });
+
+test("writing editors support pasting clipboard images in both block and fallback modes", () => {
+  for (const html of [postEditorHtml(), notebookEditorHtml()]) {
+    const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+    assert.doesNotThrow(() => new Function(script));
+    assert.match(html, /onPasteImage: function \(files\) \{ uploadImageFiles\(files\); \}/);
+    assert.match(html, /function clipboardImageFiles\(clipboardData\)/);
+    assert.match(html, /function normalizeImageUploadName\(file, dataUrl\)/);
+    assert.match(html, /textarea\.addEventListener\("paste"/);
+    assert.match(html, /if \(blockEditor\) return;/);
+  }
+});

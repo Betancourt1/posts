@@ -295,6 +295,48 @@ try {
       await page.keyboard.press("ControlOrMeta+z");
       assert.equal((await inspect(page)).doc, "Before image after");
       await page.unroute('**/api/upload-image');
+      // Pasting an image via clipboard uploads with a normalized filename, inserts at selection, and is undoable.
+      const pastedPayloads = [];
+      await page.route('**/api/upload-image', async route => {
+        pastedPayloads.push(route.request().postDataJSON());
+        await route.fulfill({ contentType: 'application/json', body: JSON.stringify({ url: '/pasted.png', markdown: '![Pasted](/pasted.png)' }) });
+      });
+      await fill(page, "Before paste after"); await select(page, 7, 12);
+      await page.evaluate(() => {
+        const bytes = Uint8Array.from(atob("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="), c => c.charCodeAt(0));
+        const file = new File([bytes], "", { type: "image/png" });
+        const dt = new DataTransfer();
+        dt.items.add(file);
+        document.querySelector(".cm-content").dispatchEvent(new ClipboardEvent("paste", { clipboardData: dt, bubbles: true, cancelable: true }));
+      });
+      await page.waitForFunction(() => document.querySelector("#body").value.includes("![Pasted](/pasted.png)"));
+      assert.equal(pastedPayloads.length, 1, "pasting a clipboard image triggers one upload request");
+      assert.equal(pastedPayloads[0].name, "pasted-image.png", "nameless clipboard PNG gets normalized filename");
+      assert.match(pastedPayloads[0].data, /^data:image\/png;base64,/);
+      assert.match((await inspect(page)).doc, /^Before [\s\S]*!\[Pasted\]\(\/pasted\.png\)[\s\S]* after$/);
+      await page.keyboard.press("ControlOrMeta+z");
+      assert.equal((await inspect(page)).doc, "Before paste after", "pasted image is undoable in one step");
+      // Pasting an image also works in Markdown (raw) mode, and plain-text paste does not trigger upload.
+      await toggleRaw(page, width);
+      await select(page, (await inspect(page)).doc.length);
+      await page.evaluate(() => {
+        const dt = new DataTransfer();
+        dt.setData("text/plain", " plain");
+        document.querySelector(".cm-content").dispatchEvent(new ClipboardEvent("paste", { clipboardData: dt, bubbles: true, cancelable: true }));
+      });
+      assert.equal(pastedPayloads.length, 1, "plain-text paste does not call upload-image");
+      await page.evaluate(() => {
+        const bytes = Uint8Array.from(atob("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="), c => c.charCodeAt(0));
+        const file = new File([bytes], "スクリーンショット.webp", { type: "image/png" });
+        const dt = new DataTransfer();
+        dt.items.add(file);
+        document.querySelector(".cm-content").dispatchEvent(new ClipboardEvent("paste", { clipboardData: dt, bubbles: true, cancelable: true }));
+      });
+      await page.waitForFunction(() => document.querySelector("#body").value.includes("![Pasted](/pasted.png)"));
+      assert.equal(pastedPayloads.length, 2);
+      assert.equal(pastedPayloads[1].name, "pasted-image.png", "non-Latin stem and mismatched extension normalize to MIME");
+      await toggleRaw(page, width);
+      await page.unroute('**/api/upload-image');
       // Exercise the browser composition path rather than only synthetic input events.
       await fill(page, "IME: "); await select(page, 5);
       const cdp = await context.newCDPSession(page);

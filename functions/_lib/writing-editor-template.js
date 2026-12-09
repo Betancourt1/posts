@@ -2406,6 +2406,7 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
           raw: activeViewMode === "markdown",
           onChange: function (value) { els.body.value = value; markContentEdited(); },
           onUpload: function () { els.imageFile.click(); },
+          onPasteImage: function (files) { uploadImageFiles(files); },
           onPreview: function (value) { closeSettings(); previewTechnicalContent(value); },
         });
         document.body.classList.add("block-editor-ready");
@@ -2557,6 +2558,15 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
           });
         });
         els.imageFile.addEventListener("change", uploadImage);
+        [els.body, els.markdownCanvas].forEach(function (textarea) {
+          textarea.addEventListener("paste", function (event) {
+            if (blockEditor) return;
+            var files = clipboardImageFiles(event.clipboardData);
+            if (!files.length) return;
+            event.preventDefault();
+            uploadImageFiles(files);
+          });
+        });
         Array.from(document.querySelectorAll("[data-format]")).forEach(function (button) {
           button.addEventListener("click", function () {
             restoreInsertSelection();
@@ -3324,47 +3334,121 @@ export function writingEditorHtml({ siteOrigin = "", assetOrigin = "", apiBase =
         window.location.assign(editorCore.adminNotebookUrl(publicationRedirectNotebook));
       }
 
-      function uploadImage() {
-        var file = els.imageFile.files && els.imageFile.files[0];
-        if (!file) return;
-        var reader = new FileReader();
-        reader.onerror = function () {
-          if (blockEditor) blockEditor.cancelUpload();
-          els.imageFile.value = "";
-          setStatus("Unable to read the image. Try again.", true);
-        };
-        reader.onload = function () {
-          var alt = els.imageAlt.value || els.title.value || file.name.replace(/\\.[^.]+$/, "");
-          postJson("/api/upload-image", {
-            name: file.name,
-            alt: alt,
-            caption: els.caption.value,
-            data: reader.result,
-          }).then(function (result) {
-            if (isPhotoEditor()) {
-              els.image.value = result.url;
-              if (!els.imageAlt.value) {
-                els.imageAlt.value = alt;
+      var IMAGE_EXTENSION_BY_MIME = {
+        "image/jpeg": ".jpg",
+        "image/png": ".png",
+        "image/gif": ".gif",
+        "image/webp": ".webp",
+        "image/svg+xml": ".svg",
+      };
+      var IMAGE_MIME_BY_EXTENSION = {
+        ".jpg": "image/jpeg",
+        ".jpeg": "image/jpeg",
+        ".png": "image/png",
+        ".gif": "image/gif",
+        ".webp": "image/webp",
+        ".svg": "image/svg+xml",
+      };
+
+      function clipboardImageFiles(clipboardData) {
+        if (!clipboardData) return [];
+        var fromItems = [];
+        var items = clipboardData.items || [];
+        for (var i = 0; i < items.length; i += 1) {
+          var item = items[i];
+          if (!item || item.kind !== "file") continue;
+          var file = item.getAsFile && item.getAsFile();
+          var type = String((file && file.type) || item.type || "").toLowerCase();
+          if (file && type.indexOf("image/") === 0) fromItems.push(file);
+        }
+        if (fromItems.length) return fromItems;
+        var files = [];
+        var list = clipboardData.files || [];
+        for (var j = 0; j < list.length; j += 1) {
+          var candidate = list[j];
+          if (candidate && String(candidate.type || "").toLowerCase().indexOf("image/") === 0) {
+            files.push(candidate);
+          }
+        }
+        return files;
+      }
+
+      function normalizeImageUploadName(file, dataUrl) {
+        var dataMatch = String(dataUrl || "").match(/^data:([^;]+);base64,/i);
+        var mime = (dataMatch ? dataMatch[1] : String((file && file.type) || "")).toLowerCase();
+        var canonicalExt = IMAGE_EXTENSION_BY_MIME[mime] || "";
+        var rawName = String((file && file.name) || "").trim();
+        if (!canonicalExt) return rawName || "pasted-image";
+        var extMatch = rawName.toLowerCase().match(/\\.[a-z0-9]+$/);
+        var base = extMatch ? rawName.slice(0, -extMatch[0].length) : rawName;
+        var asciiBase = (base.normalize ? base.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "") : base).replace(/[^a-z0-9]+/gi, "");
+        if (!asciiBase) base = "pasted-image";
+        var ext = extMatch && IMAGE_MIME_BY_EXTENSION[extMatch[0]] === mime ? extMatch[0] : canonicalExt;
+        return base + ext;
+      }
+
+      function uploadImageFile(file) {
+        if (!file) return Promise.resolve();
+        return new Promise(function (resolve, reject) {
+          var reader = new FileReader();
+          reader.onerror = function () {
+            if (blockEditor) blockEditor.cancelUpload();
+            setStatus("Unable to read the image. Try again.", true);
+            reject(new Error("Unable to read the image. Try again."));
+          };
+          reader.onload = function () {
+            var dataUrl = String(reader.result || "");
+            var uploadName = normalizeImageUploadName(file, dataUrl);
+            var alt = els.imageAlt.value || els.title.value || uploadName.replace(/\\.[^.]+$/, "");
+            setStatus("Uploading image…");
+            postJson("/api/upload-image", {
+              name: uploadName,
+              alt: alt,
+              caption: els.caption.value,
+              data: dataUrl,
+            }).then(function (result) {
+              if (isPhotoEditor()) {
+                els.image.value = result.url;
+                if (!els.imageAlt.value) {
+                  els.imageAlt.value = alt;
+                }
+                if (!els.summary.value && els.caption.value) {
+                  els.summary.value = els.caption.value;
+                }
+                updatePhotoPreview();
+                markContentEdited();
+                setStatus("Cover image set to " + result.url);
+                resolve(result);
+                return;
               }
-              if (!els.summary.value && els.caption.value) {
-                els.summary.value = els.caption.value;
-              }
-              updatePhotoPreview();
-              markContentEdited();
-              setStatus("Cover image set to " + result.url);
-              return;
-            }
 
               insertAtCursor(activeTextArea(), result.markdown + "\\n");
               setStatus("Image added " + result.url);
-          }).catch(function (error) {
-            if (blockEditor) blockEditor.cancelUpload();
-            setStatus(error.message, true);
-          }).finally(function () {
-            els.imageFile.value = "";
+              resolve(result);
+            }).catch(function (error) {
+              if (blockEditor) blockEditor.cancelUpload();
+              setStatus(error.message, true);
+              reject(error);
+            });
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function uploadImageFiles(files) {
+        return Array.prototype.slice.call(files || []).reduce(function (chain, file) {
+          return chain.then(function () {
+            return uploadImageFile(file);
           });
-        };
-        reader.readAsDataURL(file);
+        }, Promise.resolve()).catch(function () {});
+      }
+
+      function uploadImage() {
+        var file = els.imageFile.files && els.imageFile.files[0];
+        if (!file) return;
+        uploadImageFile(file).catch(function () {}).finally(function () {
+          els.imageFile.value = "";
+        });
       }
 
       function nextSidenoteId(markdown) {
