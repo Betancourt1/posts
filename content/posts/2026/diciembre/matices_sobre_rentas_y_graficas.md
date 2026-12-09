@@ -7,7 +7,7 @@ summary: "¿Qué hace que un dato sea cierto?"
 hidden: true
 essay: false
 pinned: false
-technical: false
+technical: true
 ---
 
 ## Un tweet
