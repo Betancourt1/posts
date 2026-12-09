@@ -60,6 +60,7 @@ export interface ContentListItem {
   summary?: string | null;
   summaryHtml?: string | null;
   essay?: boolean;
+  technical?: boolean;
   featured?: boolean;
   tags?: TagItem[];
   section?: string;

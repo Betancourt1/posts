@@ -44,11 +44,14 @@ const writingCategories = projects ? [
   { id: "project-entries", title: "More projects and technical writing", groups: [] as YearGroup[] },
 ] : [
   { id: "essays", title: "Essays", groups: [] as YearGroup[] },
+  { id: "technical-posts", title: "Technical posts", groups: [] as YearGroup[] },
   { id: "personal-posts", title: "Short and personal posts", groups: [] as YearGroup[] },
 ];
 for (const item of displayItems) {
-  const firstCategory = projects ? item.featured : item.essay;
-  const editorialGroups = writingCategories[firstCategory ? 0 : 1].groups;
+  const categoryIndex = projects
+    ? (item.featured ? 0 : 1)
+    : item.technical ? 1 : item.essay ? 0 : 2;
+  const editorialGroups = writingCategories[categoryIndex].groups;
   const date = editorialDate(item.date);
   const year = date?.year ?? null;
   let group = editorialGroups[editorialGroups.length - 1];
