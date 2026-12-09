@@ -43,8 +43,42 @@ Resumiendo, el ENVI[^note-2]
 
 Así, **el ENVI nos dice cuánto paga de renta la gente que ya está rentando**. Dicho esto, ¿qué nos dice el ENVI?
 
+![Matices sobre rentas y gráficas](/uploads/2026/12/image-1796792351361.png)
+
+Si analizamos por rango de renta, vemos que la mayor concentración se encuentra debajo de los $7499 MXN. Esto quiere decir que, en general, la gente que ya renta una vivienda, lo hace con una mediana de ~$5500 MXN. Esta observación es importante. Pero veamos qué más podemos saber, porque nos interesaría también desagregar estos datos por metro cuadrados, algo que podemos llegar a aspirar porque la encuesta mide la superficie de construcción.
+
+![Matices sobre rentas y gráficas](/uploads/2026/12/image-1796792548557.png)
+
+Hemos perdido algo del tamaño de la muestra, pero podemos ver que la mediana se encuentra en torno a los $100 MXN por metro cuadrado al mes. No hemos demostrado que metros cuadrados se correlacione con precio de renta, pero podemos intentar hacerlo.
+
+![Matices sobre rentas y gráficas](/uploads/2026/12/image-1796792842909.png)
+
+Viendo esta gráfica[^note-3], hay una clara pista de que más metros cuadrados se correlacionan con renta más cara. Así que podemos saber que la muestra del ENVI se comporta justo como esperaríamos que se comportara el mercado en general. 
+
+¿Qué pasa con la antigüedad? Eso no lo pregunta la encuesta, aunque pregunta si hace cinco años todos los integrantes del hogar ya vivían en esa vivienda. Obviamente los que recién se mudaron pertenecen al conjunto de personas cuyos miembros no vivían ahí hace cinco años, así que vale la pena ver qué nos dice esa agregación.
+
+![Matices sobre rentas y gráficas](/uploads/2026/12/image-1796793193799.png)
+
+Parece ser que tener al menos un miembro en la familia recién llegado se correlaciona con una vivienda más cara en algún grado. Tampoco es extraño. 
+
+### Mecanismos
+La diferencia entre meramente observar datos y analizarlos es la de proveer un mecanismo que los explique. Así que me detendré aquí para decir algunas cosas. 
+
+1. Es razonable ver por qué más metros cuadrados se correlacionan, en lo general, con una mayor renta.
+2. Así mismo, una propiedad que está en el mercado no estará sujeta necesariamente a la misma subida de precios que una propiedad cuyo contrato es antigüo. Por lo que es razonable ver por qué una persona que vive en el mismo sitio desde hace más años puede llegar a ver una renta más barata en lo general.
+3. Lo anterior explica por qué las rentas de la muestra parecen estar tan desconctadas de lo que algunos experimentan como el mercado de la vivienda en Ciudad de México. Simplemente la encuesta no pregunta cuánto cuesta la renta de una vivienda en oferta, sino que pregunta cuánto se paga en viviendas que ya están en renta.
+
+Entonces, ¿la renta en CDMX es cara? 
+
+## Mercado Libre y sus sesgos
+Si estoy por rentar una vivienda, ¿es más razonable preguntar cuánto pagan de renta a quienes ya habitan una vivienda o a quienes ofertan una vivienda en renta? Ambas acciones me darán información del mercado que son importantes. La primera quizá me dirá cómo evolucionan las rentas, cómo de bien se vive en según qué zonas, etc. Lo segundo, por su parte, me dirá qué viviendas puedo considerar candidatas a rentar. Dicho eso, ¿dónde busco vivienda? Existe AirBnb, Mercado Libre, Inmuebles24, Facebook Marketplace, el boca a boca, amigos, la suerte[^note-4]. 
+
 
 
 [^note-1]: La encuesta original puede encontrarse por [acá](https://www.inegi.org.mx/programas/envi/2026/).
 
 [^note-2]: Hay más matices, en este texto no hablo del factor de expansión, por ejemplo. Tampoco lo pretendo y hablar sobre eso no creo que aporte a la discusión pero que sepas que no ignoro que existe.
+
+[^note-3]: WTF! ¿hay una persona con una vivienda de 700 metros cuadrados a menos de $15,000 MXN mensuales? Dios tiene sus favoritos. Claramente un outlier. También hay una persona con 100 metros cuadrados a $70,000; extrañamente eso no me escandaliza tanto. Supongo que nos es más fácil asumir lo caro que lo barato, idk.
+
+[^note-4]: Como la del kbron con una renta de $15,000 MXN en una propiedad de 700 metros cuadrados.
