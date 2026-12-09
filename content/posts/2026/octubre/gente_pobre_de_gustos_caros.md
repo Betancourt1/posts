@@ -5,9 +5,9 @@ draft: true
 tags: []
 summary: "O de por qué los jóvenes pueden tener viajes pero no pensión"
 hidden: true
-essay: true
+essay: false
 pinned: true
-technical: false
+technical: true
 ---
 
 > La mirada generacional desmoviliza. Si soy el recipiente vacío de un destino histórico, es más fácil que vea mi situación como inevitable. Si la pregunta es a quién le fue mejor, si a nuestros padres o a nosotros, es natural que nos sepamos derrotados. Si medimos nuestro bienestar basándonos en lo que se consideraba una vida buena hace treinta años, es más posible que nuestras conclusiones no puedan dejar de ser reaccionarias.
