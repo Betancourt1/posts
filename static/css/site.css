@@ -2462,6 +2462,10 @@ body:has(.graph-ambient) {
   mask-composite: intersect;
 }
 
+.graph-exterior {
+  display: none !important;
+}
+
 .graph-ambient .graph-rendering canvas {
   position: absolute;
   inset: 0;
@@ -2469,6 +2473,17 @@ body:has(.graph-ambient) {
     linear-gradient(to right, transparent calc(var(--graph-left) - var(--graph-sharp-inset)), #000 calc(var(--graph-left) + var(--graph-sharp-inset)), #000 calc(var(--graph-right) - var(--graph-sharp-inset)), transparent calc(var(--graph-right) + var(--graph-sharp-inset))),
     linear-gradient(to bottom, transparent calc(var(--graph-top) - var(--graph-sharp-inset)), #000 calc(var(--graph-top) + var(--graph-sharp-inset)), #000 calc(var(--graph-bottom) - var(--graph-sharp-inset)), transparent calc(var(--graph-bottom) + var(--graph-sharp-inset)));
   mask-composite: intersect;
+}
+
+.graph-ambient .graph-rendering .graph-exterior {
+  display: block !important;
+  filter: blur(5px);
+  opacity: 0.896;
+  mask-image:
+    linear-gradient(#000, #000),
+    linear-gradient(to right, transparent calc(var(--graph-left) - var(--graph-sharp-inset)), #000 calc(var(--graph-left) + var(--graph-sharp-inset)), #000 calc(var(--graph-right) - var(--graph-sharp-inset)), transparent calc(var(--graph-right) + var(--graph-sharp-inset))),
+    linear-gradient(to bottom, transparent calc(var(--graph-top) - var(--graph-sharp-inset)), #000 calc(var(--graph-top) + var(--graph-sharp-inset)), #000 calc(var(--graph-bottom) - var(--graph-sharp-inset)), transparent calc(var(--graph-bottom) + var(--graph-sharp-inset)));
+  mask-composite: subtract, intersect;
 }
 
 :root[data-theme="light"] .graph-ambient {

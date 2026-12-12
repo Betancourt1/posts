@@ -97,5 +97,5 @@ test("the pixel graph reserves mint and slate highlights for the homepage", asyn
   assert.match(dark, /--graph-indirect: #42586c #738ea3 #99b1c2;/);
   assert.match(light, /--graph-direct: #2a846a #08765a #004834;/);
   assert.match(light, /--graph-indirect: #b5c7d4 #819bad #5b7c93;/);
-  assert.doesNotMatch(css, /\.graph-exterior/);
+  assert.match(css, /\.graph-ambient \.graph-rendering \.graph-exterior\s*\{[^}]*filter: blur\(5px\);[^}]*opacity: 0\.896;/);
 });

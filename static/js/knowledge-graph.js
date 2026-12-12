@@ -298,16 +298,18 @@
     }
 
     var rendering = null;
-    var ambient = !homeGraphSection.classList.contains("sidebar-graph");
-    var sprites = new Map();
-    var secondHop = new Map();
-    var lastFocus;
+    var exteriorCanvas = null;
+    var exteriorCtx = null;
     var interactionSurface = container;
-    if (ambient) {
+    if (!homeGraphSection.classList.contains("sidebar-graph")) {
       rendering = document.createElement("div");
       rendering.className = "graph-rendering";
+      exteriorCanvas = document.createElement("canvas");
+      exteriorCanvas.className = "graph-exterior";
+      exteriorCanvas.setAttribute("aria-hidden", "true");
+      exteriorCtx = exteriorCanvas.getContext("2d");
       container.appendChild(rendering);
-      rendering.append(canvas);
+      rendering.append(canvas, exteriorCanvas);
       interactionSurface = document.createElement("div");
       interactionSurface.className = "graph-interaction";
       container.appendChild(interactionSurface);
@@ -318,8 +320,13 @@
     var height = 0;
     var bleedX = 0;
     var bleedY = 0;
+    var ambient = false;
     var theme = {};
     var hasPositioned = false;
+
+    var sprites = new Map();
+    var secondHop = new Map();
+    var lastFocus;
 
     var state = {
       zoom: 1,
@@ -405,6 +412,7 @@
       var rect = container.getBoundingClientRect();
       width = Math.max(260, rect.width);
       height = Math.max(240, rect.height);
+      ambient = !homeGraphSection.classList.contains("sidebar-graph");
       container.classList.toggle("graph-ambient", ambient);
       bleedX = ambient ? rect.left : 0;
       bleedY = ambient ? Math.min(window.innerHeight * 0.6, rect.top + window.scrollY) : 0;
@@ -419,6 +427,9 @@
         rendering.style.top = -bleedY + "px";
         rendering.style.width = canvasWidth + "px";
         rendering.style.height = canvasHeight + "px";
+        // The blurred copy only needs CSS-pixel resolution.
+        exteriorCanvas.width = ambient ? Math.round(canvasWidth) : 0;
+        exteriorCanvas.height = ambient ? Math.round(canvasHeight) : 0;
       }
       container.style.setProperty("--graph-canvas-width", canvasWidth + "px");
       container.style.setProperty("--graph-canvas-height", canvasHeight + "px");
@@ -841,6 +852,10 @@
         ctx.fillText(node.label, node.x, node.y - node.radius - 6);
       });
       ctx.globalAlpha = 1;
+      if (ambient && exteriorCtx) {
+        exteriorCtx.clearRect(0, 0, exteriorCanvas.width, exteriorCanvas.height);
+        exteriorCtx.drawImage(canvas, 0, 0, exteriorCanvas.width, exteriorCanvas.height);
+      }
     }
 
     function tick() {
