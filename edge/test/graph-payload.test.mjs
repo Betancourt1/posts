@@ -45,7 +45,7 @@ test("the edge build ships the mature graph client as its source of truth", asyn
   assert.match(graphClient, /return url === "\/" \? "\/admin\/" : "\/admin" \+ url/);
 });
 
-test("the graph keeps its monochrome palette in both site themes", async () => {
+test("the sidebar stays monochrome and the home graph reads colors from its theme", async () => {
   const [stylesheet, graphClient] = await Promise.all([
     readFile(new URL("../../static/css/site.css", import.meta.url), "utf8"),
     readFile(new URL("../../static/js/knowledge-graph.js", import.meta.url), "utf8"),
@@ -80,11 +80,22 @@ test("the graph keeps its monochrome palette in both site themes", async () => {
   assert.doesNotMatch(graphClient, /#[0-9a-f]{3,8}/i);
 });
 
-test("the graph still renders weighted edges", async () => {
+test("the sidebar still renders weighted edges", async () => {
   const graphClient = await readFile(new URL("../../static/js/knowledge-graph.js", import.meta.url), "utf8");
 
   assert.match(graphClient, /link\.weight \+= 1/);
   assert.match(graphClient, /Math\.pow\(Math\.max\(0, count - 1\), 0\.8\) \* 1\.7/);
   assert.match(graphClient, /Math\.log2\(link\.weight \+ 1\)/);
   assert.match(graphClient, /ctx\.lineWidth = 0\.35 \+ Math\.min\(1\.65, weightScale \* 0\.32\)/);
+});
+
+test("the pixel graph reserves mint and slate highlights for the homepage", async () => {
+  const css = await readFile(new URL("../../static/css/site.css", import.meta.url), "utf8");
+  const dark = css.match(/\.knowledge-graph\.graph-ambient\s*\{([^}]*)\}/)[1];
+  const light = css.match(/:root\[data-theme="light"\] \.graph-ambient\s*\{([^}]*)\}/)[1];
+  assert.match(dark, /--graph-direct: #2bbe91 #50efc0 #c1fff1;/);
+  assert.match(dark, /--graph-indirect: #42586c #738ea3 #99b1c2;/);
+  assert.match(light, /--graph-direct: #2a846a #08765a #004834;/);
+  assert.match(light, /--graph-indirect: #b5c7d4 #819bad #5b7c93;/);
+  assert.doesNotMatch(css, /\.graph-exterior/);
 });

@@ -2424,6 +2424,13 @@ body:has(.graph-ambient) {
 
 .knowledge-graph.graph-ambient {
   --graph-sharp-inset: 40px;
+  --graph-idle: #28594e #c4ccca #ffffff;
+  --graph-focus: #35c9a5 #9fffe0 #ffffff;
+  --graph-direct: #2bbe91 #50efc0 #c1fff1;
+  --graph-indirect: #42586c #738ea3 #99b1c2;
+  --graph-muted: #202529 #41484c #626b70;
+  --graph-outline: #35c9a5;
+  --graph-indirect-link: #91aabc;
   border: 0;
   border-radius: 0;
   overflow: visible;
@@ -2455,10 +2462,6 @@ body:has(.graph-ambient) {
   mask-composite: intersect;
 }
 
-.graph-exterior {
-  display: none !important;
-}
-
 .graph-ambient .graph-rendering canvas {
   position: absolute;
   inset: 0;
@@ -2468,18 +2471,14 @@ body:has(.graph-ambient) {
   mask-composite: intersect;
 }
 
-.graph-ambient .graph-rendering .graph-exterior {
-  display: block !important;
-  filter: blur(5px);
-  opacity: 0.896;
-  mask-image:
-    linear-gradient(#000, #000),
-    linear-gradient(to right, transparent calc(var(--graph-left) - var(--graph-sharp-inset)), #000 calc(var(--graph-left) + var(--graph-sharp-inset)), #000 calc(var(--graph-right) - var(--graph-sharp-inset)), transparent calc(var(--graph-right) + var(--graph-sharp-inset))),
-    linear-gradient(to bottom, transparent calc(var(--graph-top) - var(--graph-sharp-inset)), #000 calc(var(--graph-top) + var(--graph-sharp-inset)), #000 calc(var(--graph-bottom) - var(--graph-sharp-inset)), transparent calc(var(--graph-bottom) + var(--graph-sharp-inset)));
-  mask-composite: subtract, intersect;
-}
-
 :root[data-theme="light"] .graph-ambient {
+  --graph-idle: #86b2a7 #606c70 #16202b;
+  --graph-focus: #43a88b #05644f #032f24;
+  --graph-direct: #2a846a #08765a #004834;
+  --graph-indirect: #b5c7d4 #819bad #5b7c93;
+  --graph-muted: #e1e6eb #c4cbd0 #9fa8af;
+  --graph-outline: #16735d;
+  --graph-indirect-link: #496b80;
   --graph-node: #495562;
   --graph-node-hover: #16202b;
   --graph-link: #495562;
