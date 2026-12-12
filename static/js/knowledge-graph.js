@@ -389,22 +389,22 @@
 
     function refreshTheme() {
       theme = {
-        link: readVar("--graph-link"),
         linkActive: readVar("--graph-link-active"),
-        node: readVar("--graph-node"),
-        nodeHover: readVar("--graph-node-hover"),
         label: readVar("--graph-label"),
         labelDim: readVar("--graph-label-dim"),
         bg: readVar("--graph-bg")
       };
+      sprites.clear();
       if (ambient) {
-        sprites.clear();
         theme.outline = readVar("--graph-outline");
         theme.indirectLink = readVar("--graph-indirect-link");
         theme.pixels = {};
         for (const tier of ["idle", "focus", "direct", "indirect", "muted"]) {
           theme.pixels[tier] = readVar("--graph-" + tier).split(/\s+/);
         }
+      } else {
+        theme.outline = readVar("--graph-node-hover");
+        theme.pixels = { idle: [readVar("--graph-node")], focus: [theme.outline] };
       }
     }
 
@@ -667,7 +667,8 @@
       }
     }
 
-    function homeTier(node, focus) {
+    function nodeTier(node, focus) {
+      if (!ambient) return node === state.hoverNode || node === state.searchNode ? "focus" : "idle";
       if (!focus) return "idle";
       if (node === focus) return "focus";
       if (focus.neighbors.has(node)) return "direct";
@@ -688,7 +689,7 @@
           const v = (2 * y + 1) / diameter - 1;
           if (u * u + v * v > 1) continue;
           const light = 1 - 0.65 * Math.hypot(u + 0.38, v + 0.38);
-          pen.fillStyle = palette[Math.max(0, Math.round(light * 3) - 1)];
+          pen.fillStyle = palette[Math.max(0, Math.round(light * palette.length) - 1)];
           pen.fillRect(x, y, 1, 1);
         }
       }
@@ -703,9 +704,9 @@
       ctx.stroke();
     }
 
-    function drawHomeGraph(focus) {
-      updateSecondHop(focus);
-      if (focus) {
+    function drawPixelGraph(focus) {
+      if (ambient && focus) {
+        updateSecondHop(focus);
         ctx.setLineDash([1.5, 4]);
         ctx.lineWidth = 1;
         ctx.globalAlpha = 0.52;
@@ -715,6 +716,8 @@
         }
 
         ctx.setLineDash([]);
+      }
+      if (focus) {
         ctx.lineWidth = 1.25;
         ctx.globalAlpha = 0.65;
         ctx.strokeStyle = theme.linkActive;
@@ -724,71 +727,21 @@
         ctx.globalAlpha = 1;
       }
 
+      const pitch = ambient ? 4 : 6;
       ctx.imageSmoothingEnabled = false;
       for (const node of nodes) {
-        const diameter = Math.max(1, Math.round(1.6 * node.radius / 4));
-        const size = diameter * 4;
+        const tier = nodeTier(node, focus);
+        const diameter = Math.max(1, Math.round(1.6 * node.radius / pitch));
+        const size = diameter * pitch;
         const left = node.x - size / 2;
         const top = node.y - size / 2;
-        ctx.drawImage(pixelSprite(diameter, homeTier(node, focus)), left, top, size, size);
-        if (node === focus) {
+        ctx.drawImage(pixelSprite(diameter, tier), left, top, size, size);
+        if (tier === "focus") {
           ctx.strokeStyle = theme.outline;
           ctx.lineWidth = 1;
           ctx.strokeRect(left - 3, top - 3, size + 6, size + 6);
         }
       }
-    }
-
-    function drawSidebarGraph(activeNode) {
-      var hasActiveNode = !!activeNode;
-      function isAdjacentLink(link) {
-        return !!activeNode && (link.source === activeNode || link.target === activeNode);
-      }
-
-      function drawLink(link, active) {
-        var weightScale = Math.log2(link.weight + 1);
-        if (active) {
-          ctx.globalAlpha = 0.92;
-          ctx.strokeStyle = theme.linkActive;
-          ctx.lineWidth = 0.75 + Math.min(1.8, weightScale * 0.38);
-        } else {
-          ctx.globalAlpha = hasActiveNode
-            ? Math.min(0.34, 0.09 + weightScale * 0.06)
-            : Math.min(0.88, 0.58 + weightScale * 0.07);
-          ctx.strokeStyle = theme.link;
-          ctx.lineWidth = 0.35 + Math.min(1.65, weightScale * 0.32);
-        }
-        strokeLink(link);
-      }
-
-      links.forEach(function (link) {
-        if (isAdjacentLink(link)) {
-          return;
-        }
-        drawLink(link, false);
-      });
-      links.forEach(function (link) {
-        if (!isAdjacentLink(link)) {
-          return;
-        }
-        drawLink(link, true);
-      });
-      ctx.globalAlpha = 1;
-
-      nodes.forEach(function (node) {
-        var hovered = state.hoverNode === node;
-        var selected = state.searchNode === node;
-        ctx.fillStyle = hovered || selected ? theme.nodeHover : theme.node;
-        ctx.strokeStyle = theme.bg;
-        ctx.lineWidth = selected ? 2.2 : 1.5;
-
-        ctx.beginPath();
-        ctx.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
-        ctx.fill();
-        if (hovered || selected) {
-          ctx.stroke();
-        }
-      });
     }
 
     function draw() {
@@ -805,8 +758,7 @@
       var activeNode = state.draggingNode || state.hoverNode || state.searchNode;
       var hasActiveNode = !!activeNode;
 
-      if (ambient) drawHomeGraph(activeNode);
-      else drawSidebarGraph(activeNode);
+      drawPixelGraph(activeNode);
 
       ctx.textAlign = "center";
       ctx.textBaseline = "bottom";
@@ -817,16 +769,7 @@
         var isMainActive = hovered || selected;
         var isNeighbor = hasActiveNode && (activeNode.neighbors && activeNode.neighbors.has(node));
 
-        var showLabel = false;
-        if (state.forceLabels) {
-          showLabel = true;
-        } else if (hasActiveNode) {
-          showLabel = ambient ? node === activeNode : isMainActive || isNeighbor;
-        }
-
-        if (!showLabel) {
-          return;
-        }
+        if (!state.forceLabels && node !== activeNode) return;
 
         // Jerarquía visual y tipografía
         if (isMainActive) {
@@ -1120,7 +1063,6 @@
       else onPointerUp(event);
     });
     interactionSurface.addEventListener("pointerleave", function () {
-      if (!ambient) return;
       // Touch taps also emit pointerleave when the finger lifts inside the window.
       state.hoverNode = null;
       drawIfIdle();

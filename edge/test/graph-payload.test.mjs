@@ -80,13 +80,12 @@ test("the sidebar stays monochrome and the home graph reads colors from its them
   assert.doesNotMatch(graphClient, /#[0-9a-f]{3,8}/i);
 });
 
-test("the sidebar still renders weighted edges", async () => {
+test("the graph keeps weighted relationships for layout and node sizing", async () => {
   const graphClient = await readFile(new URL("../../static/js/knowledge-graph.js", import.meta.url), "utf8");
 
   assert.match(graphClient, /link\.weight \+= 1/);
   assert.match(graphClient, /Math\.pow\(Math\.max\(0, count - 1\), 0\.8\) \* 1\.7/);
-  assert.match(graphClient, /Math\.log2\(link\.weight \+ 1\)/);
-  assert.match(graphClient, /ctx\.lineWidth = 0\.35 \+ Math\.min\(1\.65, weightScale \* 0\.32\)/);
+  assert.match(graphClient, /springStrength .*link\.weight/);
 });
 
 test("the pixel graph reserves mint and slate highlights for the homepage", async () => {
