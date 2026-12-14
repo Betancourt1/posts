@@ -6,7 +6,7 @@ import YAML from "yaml";
 import { isNotebookIndex, projectionSourcePath } from "../../functions/_lib/content-storage.js";
 
 const edgeRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
-const quotesRoot = join(edgeRoot, "..", "content", "lit");
+const quotesRoot = process.env.QUOTE_NORMALIZER_ROOT || join(edgeRoot, "..", "content", "lit");
 const write = process.argv.includes("--write");
 
 const authorOverrides = {
@@ -48,7 +48,10 @@ function cleanInlineMarkdown(value) {
 function cleanQuoteMarkdown(value) {
   return String(value || "")
     .split("\n")
-    .map((line) => cleanInlineMarkdown(line))
+    .map((line) => String(line)
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+      .replace(/[*_~`]/g, "")
+      .trim())
     .filter(Boolean)
     .join("\n")
     .trim();
