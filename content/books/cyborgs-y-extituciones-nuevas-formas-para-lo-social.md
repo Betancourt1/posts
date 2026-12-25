@@ -1,0 +1,17 @@
+---
+title: "Cyborgs y extituciones: Nuevas formas para lo social"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-cyborgs-y-extituciones-nuevas-formas-para-lo-social"
+summary: "By Francisco Tirado & Martín Mora · Want to read"
+tags: ["book","to-read"]
+book_author: "Francisco Tirado & Martín Mora"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Francisco Tirado & Martín Mora
+**Progress:** 0%
+**Added:** 2026-12-25

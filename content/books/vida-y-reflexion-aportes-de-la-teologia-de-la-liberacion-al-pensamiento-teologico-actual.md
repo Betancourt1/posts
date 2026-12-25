@@ -1,0 +1,17 @@
+---
+title: "Vida y reflexión: Aportes de la teología de la liberación al pensamiento teológico actual"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-vida-y-reflexion-aportes-de-la-teologia-de-la-liberacion-al-pensamiento-teologico-actual"
+summary: "By Varios autores · Want to read"
+tags: ["book","to-read"]
+book_author: "Varios autores"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Varios autores
+**Progress:** 0%
+**Added:** 2026-12-25

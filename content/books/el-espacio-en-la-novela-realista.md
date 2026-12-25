@@ -1,0 +1,17 @@
+---
+title: "El espacio en la novela realista"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-el-espacio-en-la-novela-realista"
+summary: "By María Teresa Zubiaurre · Want to read"
+tags: ["book","to-read"]
+book_author: "María Teresa Zubiaurre"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** María Teresa Zubiaurre
+**Progress:** 0%
+**Added:** 2026-12-25
