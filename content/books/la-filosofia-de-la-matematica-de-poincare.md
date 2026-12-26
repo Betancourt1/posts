@@ -2,6 +2,8 @@
 title: "La filosofía de la matemática de Poincaré"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-filosofia-de-la-matematica-de-poincare.jpg"
+image_alt: "La filosofía de la matemática de Poincaré — Javier de Lorenzo"
 search: true
 translationKey: "book-la-filosofia-de-la-matematica-de-poincare"
 summary: "By Javier de Lorenzo · Want to read"

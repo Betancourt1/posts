@@ -2,6 +2,8 @@
 title: "Reflexiones sobre religión y psicoanálisis"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/31718533073.jpg"
+image_alt: "Reflexiones sobre religión y psicoanálisis — Carlos Domínguez Morano"
 search: true
 translationKey: "book-reflexiones-sobre-religion-y-psicoanalisis"
 summary: "By Carlos Domínguez Morano · Want to read"

@@ -2,6 +2,8 @@
 title: "Los teólogos de la liberación en Puebla"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/isbn/9788428804806-es.jpg"
+image_alt: "Los teólogos de la liberación en Puebla — Varios autores"
 search: true
 translationKey: "book-los-teologos-de-la-liberacion-en-puebla"
 summary: "By Varios autores · Want to read"

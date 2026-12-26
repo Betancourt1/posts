@@ -2,6 +2,8 @@
 title: "Ecología y religión"
 date: 2026-12-25
 draft: false
+image: "https://archive.org/download/ecologyreligiont0000carm/page/cover_w500.jpg"
+image_alt: "Ecología y religión — John Carmody"
 search: true
 translationKey: "book-ecologia-y-religion"
 summary: "By John Carmody · Want to read"

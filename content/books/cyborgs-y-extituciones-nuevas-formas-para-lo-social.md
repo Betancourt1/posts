@@ -2,6 +2,8 @@
 title: "Cyborgs y extituciones: Nuevas formas para lo social"
 date: 2026-12-25
 draft: false
+image: "https://www.uoc.edu/uocpapers/2/esp/img/llibre4.gif"
+image_alt: "Cyborgs y extituciones: Nuevas formas para lo social — Francisco Tirado & Martín Mora"
 search: true
 translationKey: "book-cyborgs-y-extituciones-nuevas-formas-para-lo-social"
 summary: "By Francisco Tirado & Martín Mora · Want to read"

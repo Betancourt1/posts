@@ -2,6 +2,8 @@
 title: "Vida y reflexión: Aportes de la teología de la liberación al pensamiento teológico actual"
 date: 2026-12-25
 draft: false
+image: "https://archive.org/download/vidayreflexinapo0000unse/page/cover_w500.jpg"
+image_alt: "Vida y reflexión: Aportes de la teología de la liberación al pensamiento teológico actual — Varios autores"
 search: true
 translationKey: "book-vida-y-reflexion-aportes-de-la-teologia-de-la-liberacion-al-pensamiento-teologico-actual"
 summary: "By Varios autores · Want to read"

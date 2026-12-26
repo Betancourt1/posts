@@ -2,6 +2,8 @@
 title: "Hombre y técnica en el mundo contemporáneo: Una mirada desde la ética"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/hombre-y-tecnica-en-el-mundo-contemporaneo-una-mirada-desde-la-etica.jpg"
+image_alt: "Hombre y técnica en el mundo contemporáneo: Una mirada desde la ética — Célida Godina Herrera (tesis, 2005)"
 search: true
 translationKey: "book-hombre-y-tecnica-en-el-mundo-contemporaneo-una-mirada-desde-la-etica"
 summary: "By Célida Godina Herrera · Want to read"

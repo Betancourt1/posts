@@ -2,6 +2,8 @@
 title: "Huérfano bajo el sol"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/12996939766.jpg"
+image_alt: "Huérfano bajo el sol — T. F. Vandenberg"
 search: true
 translationKey: "book-huerfano-bajo-el-sol"
 summary: "By T. F. Vandenberg · Want to read"

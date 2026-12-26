@@ -2,6 +2,8 @@
 title: "Poeta Christianus"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/30134055067.jpg"
+image_alt: "Poeta Christianus — Isidoro Rodríguez Herrera"
 search: true
 translationKey: "book-poeta-christianus"
 summary: "By Isidoro Rodríguez Herrera · Want to read"
