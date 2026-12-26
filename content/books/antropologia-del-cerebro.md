@@ -2,6 +2,8 @@
 title: "Antropología del cerebro"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/antropologia-del-cerebro.jpg"
+image_alt: "Antropología del cerebro — Roger Bartra"
 search: true
 translationKey: "book-antropologia-del-cerebro"
 summary: "By Roger Bartra · Want to read"

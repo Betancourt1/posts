@@ -2,6 +2,8 @@
 title: "La venganza de las punks"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-venganza-de-las-punks.jpg"
+image_alt: "La venganza de las punks — Vivien Goldman"
 search: true
 translationKey: "book-la-venganza-de-las-punks"
 summary: "By Vivien Goldman · Want to read"

@@ -2,6 +2,8 @@
 title: "Análisis numérico"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/analisis-numerico.jpg"
+image_alt: "Análisis numérico — Timothy Sauer"
 search: true
 translationKey: "book-analisis-numerico"
 summary: "By Timothy Sauer · Want to read"

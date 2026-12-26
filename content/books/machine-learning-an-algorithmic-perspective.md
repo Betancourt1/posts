@@ -2,6 +2,8 @@
 title: "Machine Learning: An Algorithmic Perspective"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/machine-learning-an-algorithmic-perspective.jpg"
+image_alt: "Machine Learning: An Algorithmic Perspective — Stephen Marsland"
 search: true
 translationKey: "book-machine-learning-an-algorithmic-perspective"
 summary: "By Stephen Marsland · Want to read"

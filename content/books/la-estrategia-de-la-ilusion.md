@@ -2,6 +2,8 @@
 title: "La estrategia de la ilusión"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-estrategia-de-la-ilusion.jpg"
+image_alt: "La estrategia de la ilusión — Umberto Eco"
 search: true
 translationKey: "book-la-estrategia-de-la-ilusion"
 summary: "By Umberto Eco · Want to read"

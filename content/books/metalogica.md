@@ -2,6 +2,8 @@
 title: "Metalógica"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/metalogica.jpg"
+image_alt: "Metalógica — Geoffrey Hunter"
 search: true
 translationKey: "book-metalogica"
 summary: "By Geoffrey Hunter · Want to read"

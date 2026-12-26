@@ -2,6 +2,8 @@
 title: "El hombre humanizado"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-hombre-humanizado.jpg"
+image_alt: "El hombre humanizado — Heinrich Rombach"
 search: true
 translationKey: "book-el-hombre-humanizado"
 summary: "By Heinrich Rombach · Want to read"

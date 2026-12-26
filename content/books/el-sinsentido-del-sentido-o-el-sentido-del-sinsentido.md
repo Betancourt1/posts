@@ -2,6 +2,8 @@
 title: "El sinsentido del sentido o el sentido del sinsentido"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-sinsentido-del-sentido-o-el-sentido-del-sinsentido.jpg"
+image_alt: "El sinsentido del sentido o el sentido del sinsentido — Paul Watzlawick"
 search: true
 translationKey: "book-el-sinsentido-del-sentido-o-el-sentido-del-sinsentido"
 summary: "By Paul Watzlawick · Want to read"

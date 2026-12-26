@@ -2,6 +2,8 @@
 title: "Administrative Behavior"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/administrative-behavior.jpg"
+image_alt: "Administrative Behavior — Herbert A. Simon"
 search: true
 translationKey: "book-administrative-behavior"
 summary: "By Herbert A. Simon · Want to read"

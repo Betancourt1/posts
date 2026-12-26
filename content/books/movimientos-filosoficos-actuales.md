@@ -2,6 +2,8 @@
 title: "Movimientos filosóficos actuales"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/movimientos-filosoficos-actuales.jpg"
+image_alt: "Movimientos filosóficos actuales — Luis Sáez Rueda"
 search: true
 translationKey: "book-movimientos-filosoficos-actuales"
 summary: "By Luis Sáez Rueda · Want to read"

@@ -2,6 +2,8 @@
 title: "Mathematics Is (Mostly) Analytic"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/mathematics-is-mostly-analytic.jpg"
+image_alt: "Mathematics Is (Mostly) Analytic — Gregory Lavers"
 search: true
 translationKey: "book-mathematics-is-mostly-analytic"
 summary: "By Gregory Lavers · Want to read"

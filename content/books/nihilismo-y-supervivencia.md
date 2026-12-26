@@ -2,6 +2,8 @@
 title: "Nihilismo y supervivencia"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/nihilismo-y-supervivencia.jpg"
+image_alt: "Nihilismo y supervivencia — Carlos Castrodeza"
 search: true
 translationKey: "book-nihilismo-y-supervivencia"
 summary: "By Carlos Castrodeza · Want to read"

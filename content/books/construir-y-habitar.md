@@ -2,6 +2,8 @@
 title: "Construir y habitar"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/construir-y-habitar.jpg"
+image_alt: "Construir y habitar — Richard Sennett"
 search: true
 translationKey: "book-construir-y-habitar"
 summary: "By Richard Sennett · Want to read"

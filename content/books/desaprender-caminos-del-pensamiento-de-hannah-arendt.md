@@ -2,6 +2,8 @@
 title: "Desaprender: Caminos del pensamiento de Hannah Arendt"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/desaprender-caminos-del-pensamiento-de-hannah-arendt.jpg"
+image_alt: "Desaprender: Caminos del pensamiento de Hannah Arendt — Marie Luise Knott"
 search: true
 translationKey: "book-desaprender-caminos-del-pensamiento-de-hannah-arendt"
 summary: "By Marie Luise Knott · Want to read"

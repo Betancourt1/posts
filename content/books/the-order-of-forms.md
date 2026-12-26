@@ -2,6 +2,8 @@
 title: "The Order of Forms"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-order-of-forms.jpg"
+image_alt: "The Order of Forms — Anna Kornbluh"
 search: true
 translationKey: "book-the-order-of-forms"
 summary: "By Anna Kornbluh · Want to read"

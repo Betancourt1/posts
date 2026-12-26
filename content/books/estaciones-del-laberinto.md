@@ -2,6 +2,8 @@
 title: "Estaciones del laberinto"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/estaciones-del-laberinto.jpg"
+image_alt: "Estaciones del laberinto — Lluís Duch"
 search: true
 translationKey: "book-estaciones-del-laberinto"
 summary: "By Lluís Duch · Want to read"

@@ -2,6 +2,8 @@
 title: "Correspondencia 1925–1975"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/correspondencia-19251975-bultmann-heidegger.jpg"
+image_alt: "Correspondencia 1925–1975 — Rudolf Bultmann & Martin Heidegger"
 search: true
 translationKey: "book-correspondencia-19251975-bultmann-heidegger"
 summary: "By Rudolf Bultmann & Martin Heidegger · Want to read"

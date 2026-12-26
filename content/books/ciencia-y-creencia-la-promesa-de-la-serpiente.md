@@ -2,6 +2,8 @@
 title: "Ciencia y creencia: La promesa de la serpiente"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/ciencia-y-creencia-la-promesa-de-la-serpiente.jpg"
+image_alt: "Ciencia y creencia: La promesa de la serpiente — Steve Jones"
 search: true
 translationKey: "book-ciencia-y-creencia-la-promesa-de-la-serpiente"
 summary: "By Steve Jones · Want to read"

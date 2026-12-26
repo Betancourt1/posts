@@ -2,6 +2,8 @@
 title: "La geometría del universo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-geometria-del-universo.jpg"
+image_alt: "La geometría del universo — Roberto Torretti"
 search: true
 translationKey: "book-la-geometria-del-universo"
 summary: "By Roberto Torretti · Want to read"

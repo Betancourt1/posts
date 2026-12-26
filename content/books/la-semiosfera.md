@@ -2,6 +2,8 @@
 title: "La semiosfera"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-semiosfera.jpg"
+image_alt: "La semiosfera — Iuri M. Lotman"
 search: true
 translationKey: "book-la-semiosfera"
 summary: "By Iuri M. Lotman · Want to read"

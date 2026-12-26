@@ -2,6 +2,8 @@
 title: "Dietrich Bonhoeffer’s Letters and Papers from Prison: A Biography"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/dietrich-bonhoeffers-letters-and-papers-from-prison-a-biography.jpg"
+image_alt: "Dietrich Bonhoeffer’s Letters and Papers from Prison: A Biography — Martin E. Marty"
 search: true
 translationKey: "book-dietrich-bonhoeffers-letters-and-papers-from-prison-a-biography"
 summary: "By Martin E. Marty · Want to read"

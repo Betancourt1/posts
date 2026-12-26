@@ -2,6 +2,8 @@
 title: "Mathematical Notations"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/mathematical-notations.jpg"
+image_alt: "Mathematical Notations — Dirk Schlimm"
 search: true
 translationKey: "book-mathematical-notations"
 summary: "By Dirk Schlimm · Want to read"

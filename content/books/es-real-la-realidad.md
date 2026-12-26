@@ -2,6 +2,8 @@
 title: "¿Es real la realidad?"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/es-real-la-realidad.jpg"
+image_alt: "¿Es real la realidad? — Paul Watzlawick"
 search: true
 translationKey: "book-es-real-la-realidad"
 summary: "By Paul Watzlawick · Want to read"

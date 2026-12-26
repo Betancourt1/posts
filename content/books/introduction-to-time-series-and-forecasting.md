@@ -2,6 +2,8 @@
 title: "Introduction to Time Series and Forecasting"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/introduction-to-time-series-and-forecasting.jpg"
+image_alt: "Introduction to Time Series and Forecasting — Peter J. Brockwell & Richard A. Davis"
 search: true
 translationKey: "book-introduction-to-time-series-and-forecasting"
 summary: "By Peter J. Brockwell & Richard A. Davis · Want to read"

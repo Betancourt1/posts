@@ -2,6 +2,8 @@
 title: "Abstractionism"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/abstractionism.jpg"
+image_alt: "Abstractionism — Francesca Boccuni & Luca Zanetti"
 search: true
 translationKey: "book-abstractionism"
 summary: "By Francesca Boccuni & Luca Zanetti · Want to read"

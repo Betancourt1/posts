@@ -2,6 +2,8 @@
 title: "Survival of the Richest"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/survival-of-the-richest.jpg"
+image_alt: "Survival of the Richest — Douglas Rushkoff"
 search: true
 translationKey: "book-survival-of-the-richest"
 summary: "By Douglas Rushkoff · Want to read"

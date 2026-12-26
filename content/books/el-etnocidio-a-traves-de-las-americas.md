@@ -2,6 +2,8 @@
 title: "El etnocidio a través de las Américas"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-etnocidio-a-traves-de-las-americas.jpg"
+image_alt: "El etnocidio a través de las Américas — Robert Jaulin"
 search: true
 translationKey: "book-el-etnocidio-a-traves-de-las-americas"
 summary: "By Robert Jaulin · Want to read"

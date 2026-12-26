@@ -2,6 +2,8 @@
 title: "Elogio del anarquismo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/elogio-del-anarquismo.jpg"
+image_alt: "Elogio del anarquismo — James C. Scott"
 search: true
 translationKey: "book-elogio-del-anarquismo"
 summary: "By James C. Scott · Want to read"

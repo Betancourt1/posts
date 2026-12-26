@@ -2,6 +2,8 @@
 title: "Lenguaje y sistemas sociales"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/lenguaje-y-sistemas-sociales.jpg"
+image_alt: "Lenguaje y sistemas sociales — José Luis López de Lizaga"
 search: true
 translationKey: "book-lenguaje-y-sistemas-sociales"
 summary: "By José Luis López de Lizaga · Want to read"

@@ -2,6 +2,8 @@
 title: "Evangelización y violencia"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/evangelizacion-y-violencia.jpg"
+image_alt: "Evangelización y violencia — Luis N. Rivera Pagán"
 search: true
 translationKey: "book-evangelizacion-y-violencia"
 summary: "By Luis N. Rivera Pagán · Want to read"

@@ -2,6 +2,8 @@
 title: "Las mujeres y el desarrollo humano"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/las-mujeres-y-el-desarrollo-humano.jpg"
+image_alt: "Las mujeres y el desarrollo humano — Martha C. Nussbaum"
 search: true
 translationKey: "book-las-mujeres-y-el-desarrollo-humano"
 summary: "By Martha C. Nussbaum · Want to read"

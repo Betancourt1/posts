@@ -2,6 +2,8 @@
 title: "Growth: From Microorganisms to Megacities"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/growth-from-microorganisms-to-megacities.jpg"
+image_alt: "Growth: From Microorganisms to Megacities — Vaclav Smil"
 search: true
 translationKey: "book-growth-from-microorganisms-to-megacities"
 summary: "By Vaclav Smil · Want to read"

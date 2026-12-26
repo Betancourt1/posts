@@ -2,6 +2,8 @@
 title: "The Great Mental Models: General Thinking Concepts"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-great-mental-models-general-thinking-concepts.jpg"
+image_alt: "The Great Mental Models: General Thinking Concepts — Shane Parrish & Rhiannon Beaubien"
 search: true
 translationKey: "book-the-great-mental-models-general-thinking-concepts"
 summary: "By Shane Parrish & Rhiannon Beaubien · Want to read"

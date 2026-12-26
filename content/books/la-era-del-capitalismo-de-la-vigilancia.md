@@ -2,6 +2,8 @@
 title: "La era del capitalismo de la vigilancia"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-era-del-capitalismo-de-la-vigilancia.jpg"
+image_alt: "La era del capitalismo de la vigilancia — Shoshana Zuboff"
 search: true
 translationKey: "book-la-era-del-capitalismo-de-la-vigilancia"
 summary: "By Shoshana Zuboff · Want to read"

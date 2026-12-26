@@ -2,6 +2,8 @@
 title: "Bit by Bit: Social Research in the Digital Age"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/bit-by-bit-social-research-in-the-digital-age.jpg"
+image_alt: "Bit by Bit: Social Research in the Digital Age — Matthew J. Salganik"
 search: true
 translationKey: "book-bit-by-bit-social-research-in-the-digital-age"
 summary: "By Matthew J. Salganik · Want to read"

@@ -2,6 +2,8 @@
 title: "El gobierno de las emociones"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-gobierno-de-las-emociones.jpg"
+image_alt: "El gobierno de las emociones — Victoria Camps"
 search: true
 translationKey: "book-el-gobierno-de-las-emociones"
 summary: "By Victoria Camps · Want to read"

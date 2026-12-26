@@ -2,6 +2,8 @@
 title: "Antropología de la ciudad"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/antropologia-de-la-ciudad.jpg"
+image_alt: "Antropología de la ciudad — Lluís Duch"
 search: true
 translationKey: "book-antropologia-de-la-ciudad"
 summary: "By Lluís Duch · Want to read"

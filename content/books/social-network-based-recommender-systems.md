@@ -2,6 +2,8 @@
 title: "Social Network-Based Recommender Systems"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/social-network-based-recommender-systems.jpg"
+image_alt: "Social Network-Based Recommender Systems — Daniel Schall"
 search: true
 translationKey: "book-social-network-based-recommender-systems"
 summary: "By Daniel Schall · Want to read"

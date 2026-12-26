@@ -2,6 +2,8 @@
 title: "La sociedad del miedo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-sociedad-del-miedo.jpg"
+image_alt: "La sociedad del miedo — Heinz Bude"
 search: true
 translationKey: "book-la-sociedad-del-miedo"
 summary: "By Heinz Bude · Want to read"

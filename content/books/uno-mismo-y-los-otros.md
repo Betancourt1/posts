@@ -2,6 +2,8 @@
 title: "Uno mismo y los otros"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/uno-mismo-y-los-otros.jpg"
+image_alt: "Uno mismo y los otros — Josep M. Esquirol"
 search: true
 translationKey: "book-uno-mismo-y-los-otros"
 summary: "By Josep M. Esquirol · Want to read"

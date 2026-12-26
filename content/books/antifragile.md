@@ -2,6 +2,8 @@
 title: "Antifragile"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/antifragile.jpg"
+image_alt: "Antifragile — Nassim Nicholas Taleb"
 search: true
 translationKey: "book-antifragile"
 summary: "By Nassim Nicholas Taleb · Want to read"

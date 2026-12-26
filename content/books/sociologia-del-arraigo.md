@@ -2,6 +2,8 @@
 title: "Sociología del arraigo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/sociologia-del-arraigo.jpg"
+image_alt: "Sociología del arraigo — Enrique del Acebo Ibáñez"
 search: true
 translationKey: "book-sociologia-del-arraigo"
 summary: "By Enrique del Acebo Ibáñez · Want to read"

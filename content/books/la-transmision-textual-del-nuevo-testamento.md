@@ -2,6 +2,8 @@
 title: "La transmisión textual del Nuevo Testamento"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-transmision-textual-del-nuevo-testamento.jpg"
+image_alt: "La transmisión textual del Nuevo Testamento — Juan Chapa"
 search: true
 translationKey: "book-la-transmision-textual-del-nuevo-testamento"
 summary: "By Juan Chapa · Want to read"

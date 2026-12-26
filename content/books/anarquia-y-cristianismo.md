@@ -2,6 +2,8 @@
 title: "Anarquía y cristianismo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/anarquia-y-cristianismo.jpg"
+image_alt: "Anarquía y cristianismo — Jacques Ellul"
 search: true
 translationKey: "book-anarquia-y-cristianismo"
 summary: "By Jacques Ellul · Want to read"

@@ -2,6 +2,8 @@
 title: "The Secret Life of Data"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-secret-life-of-data.jpg"
+image_alt: "The Secret Life of Data — Aram Sinnreich & Jesse Gilbert"
 search: true
 translationKey: "book-the-secret-life-of-data"
 summary: "By Aram Sinnreich & Jesse Gilbert · Want to read"

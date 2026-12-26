@@ -2,6 +2,8 @@
 title: "La sociedad del cansancio"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-sociedad-del-cansancio.jpg"
+image_alt: "La sociedad del cansancio — Byung-Chul Han"
 search: true
 translationKey: "book-la-sociedad-del-cansancio"
 summary: "By Byung-Chul Han · Want to read"

@@ -2,6 +2,8 @@
 title: "Social Network Analysis: Methods and Applications"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/social-network-analysis-methods-and-applications.jpg"
+image_alt: "Social Network Analysis: Methods and Applications — Stanley Wasserman & Katherine Faust"
 search: true
 translationKey: "book-social-network-analysis-methods-and-applications"
 summary: "By Stanley Wasserman & Katherine Faust · Want to read"

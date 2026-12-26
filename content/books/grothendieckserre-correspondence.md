@@ -2,6 +2,8 @@
 title: "Grothendieck–Serre Correspondence"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/grothendieckserre-correspondence.jpg"
+image_alt: "Grothendieck–Serre Correspondence — Alexander Grothendieck & Jean-Pierre Serre"
 search: true
 translationKey: "book-grothendieckserre-correspondence"
 summary: "By Alexander Grothendieck & Jean-Pierre Serre · Want to read"

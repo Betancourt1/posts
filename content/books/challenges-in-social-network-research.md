@@ -2,6 +2,8 @@
 title: "Challenges in Social Network Research"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/challenges-in-social-network-research.jpg"
+image_alt: "Challenges in Social Network Research — Giancarlo Ragozini & Maria Prosperina Vitale"
 search: true
 translationKey: "book-challenges-in-social-network-research"
 summary: "By Giancarlo Ragozini & Maria Prosperina Vitale · Want to read"

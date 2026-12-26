@@ -2,6 +2,8 @@
 title: "Letters to Sartre"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/letters-to-sartre.jpg"
+image_alt: "Letters to Sartre — Simone de Beauvoir"
 search: true
 translationKey: "book-letters-to-sartre"
 summary: "By Simone de Beauvoir · Want to read"

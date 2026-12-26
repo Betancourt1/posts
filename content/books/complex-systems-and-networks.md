@@ -2,6 +2,8 @@
 title: "Complex Systems and Networks"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/complex-systems-and-networks.jpg"
+image_alt: "Complex Systems and Networks — Jinhu Lü, Xinghuo Yu, Guanrong Chen & Wenwu Yu"
 search: true
 translationKey: "book-complex-systems-and-networks"
 summary: "By Jinhu Lü, Xinghuo Yu, Guanrong Chen & Wenwu Yu · Want to read"

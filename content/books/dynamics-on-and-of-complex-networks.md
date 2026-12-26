@@ -2,6 +2,8 @@
 title: "Dynamics On and Of Complex Networks"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/dynamics-on-and-of-complex-networks.jpg"
+image_alt: "Dynamics On and Of Complex Networks — Niloy Ganguly, Andreas Deutsch & Animesh Mukherjee"
 search: true
 translationKey: "book-dynamics-on-and-of-complex-networks"
 summary: "By Niloy Ganguly, Andreas Deutsch & Animesh Mukherjee · Want to read"

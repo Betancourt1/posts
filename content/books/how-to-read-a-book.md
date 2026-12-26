@@ -2,6 +2,8 @@
 title: "How to Read a Book"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/how-to-read-a-book.jpg"
+image_alt: "How to Read a Book — Mortimer J. Adler & Charles Van Doren"
 search: true
 translationKey: "book-how-to-read-a-book"
 summary: "By Mortimer J. Adler & Charles Van Doren · Want to read"

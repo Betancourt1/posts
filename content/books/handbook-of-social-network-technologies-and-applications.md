@@ -2,6 +2,8 @@
 title: "Handbook of Social Network Technologies and Applications"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/handbook-of-social-network-technologies-and-applications.jpg"
+image_alt: "Handbook of Social Network Technologies and Applications — Borko Furht"
 search: true
 translationKey: "book-handbook-of-social-network-technologies-and-applications"
 summary: "By Borko Furht · Want to read"

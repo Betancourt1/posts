@@ -2,6 +2,8 @@
 title: "Yo y tú"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/yo-y-tu.jpg"
+image_alt: "Yo y tú — Martin Buber"
 search: true
 translationKey: "book-yo-y-tu"
 summary: "By Martin Buber · Want to read"

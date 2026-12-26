@@ -2,6 +2,8 @@
 title: "Aprender a vivir con niños"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/aprender-a-vivir-con-ninos.jpg"
+image_alt: "Aprender a vivir con niños — Rebeca Wild"
 search: true
 translationKey: "book-aprender-a-vivir-con-ninos"
 summary: "By Rebeca Wild · Want to read"

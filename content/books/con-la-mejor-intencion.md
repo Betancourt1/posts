@@ -2,6 +2,8 @@
 title: "Con la mejor intención"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/con-la-mejor-intencion.jpg"
+image_alt: "Con la mejor intención — Marisol Ampudia"
 search: true
 translationKey: "book-con-la-mejor-intencion"
 summary: "By Marisol Ampudia · Want to read"

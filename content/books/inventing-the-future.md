@@ -2,6 +2,8 @@
 title: "Inventing the Future"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/inventing-the-future.jpg"
+image_alt: "Inventing the Future — Nick Srnicek & Alex Williams"
 search: true
 translationKey: "book-inventing-the-future"
 summary: "By Nick Srnicek & Alex Williams · Want to read"

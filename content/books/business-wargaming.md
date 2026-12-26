@@ -2,6 +2,8 @@
 title: "Business Wargaming"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/business-wargaming.jpg"
+image_alt: "Business Wargaming — Daniel F. Oriesek & Jan Oliver Schwarz"
 search: true
 translationKey: "book-business-wargaming"
 summary: "By Daniel F. Oriesek & Jan Oliver Schwarz · Want to read"

@@ -2,6 +2,8 @@
 title: "Filosofía radical: Conversaciones con Marcuse"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/filosofia-radical-conversaciones-con-marcuse.jpg"
+image_alt: "Filosofía radical: Conversaciones con Marcuse — Jürgen Habermas, Karl Popper & Ralf Dahrendorf"
 search: true
 translationKey: "book-filosofia-radical-conversaciones-con-marcuse"
 summary: "By Jürgen Habermas, Karl Popper & Ralf Dahrendorf · Want to read"

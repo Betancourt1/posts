@@ -2,6 +2,8 @@
 title: "Applied Predictive Modeling"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/applied-predictive-modeling.jpg"
+image_alt: "Applied Predictive Modeling — Max Kuhn & Kjell Johnson"
 search: true
 translationKey: "book-applied-predictive-modeling"
 summary: "By Max Kuhn & Kjell Johnson · Want to read"

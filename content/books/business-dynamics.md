@@ -2,6 +2,8 @@
 title: "Business Dynamics"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/business-dynamics.jpg"
+image_alt: "Business Dynamics — John D. Sterman"
 search: true
 translationKey: "book-business-dynamics"
 summary: "By John D. Sterman · Want to read"

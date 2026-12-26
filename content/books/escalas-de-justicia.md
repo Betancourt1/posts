@@ -2,6 +2,8 @@
 title: "Escalas de justicia"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/escalas-de-justicia.jpg"
+image_alt: "Escalas de justicia — Nancy Fraser"
 search: true
 translationKey: "book-escalas-de-justicia"
 summary: "By Nancy Fraser · Want to read"

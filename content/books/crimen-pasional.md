@@ -2,6 +2,8 @@
 title: "Crimen pasional"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/crimen-pasional.jpg"
+image_alt: "Crimen pasional — Myriam Jimeno"
 search: true
 translationKey: "book-crimen-pasional"
 summary: "By Myriam Jimeno · Want to read"

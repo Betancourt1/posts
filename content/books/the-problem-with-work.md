@@ -2,6 +2,8 @@
 title: "The Problem with Work"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-problem-with-work.jpg"
+image_alt: "The Problem with Work — Kathi Weeks"
 search: true
 translationKey: "book-the-problem-with-work"
 summary: "By Kathi Weeks · Want to read"

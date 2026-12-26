@@ -2,6 +2,8 @@
 title: "The Information: A History, a Theory, a Flood"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-information-a-history-a-theory-a-flood.jpg"
+image_alt: "The Information: A History, a Theory, a Flood — James Gleick"
 search: true
 translationKey: "book-the-information-a-history-a-theory-a-flood"
 summary: "By James Gleick · Want to read"

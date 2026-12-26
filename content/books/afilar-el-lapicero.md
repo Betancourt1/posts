@@ -2,6 +2,8 @@
 title: "Afilar el lapicero"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/afilar-el-lapicero.jpg"
+image_alt: "Afilar el lapicero — Daniel Cassany"
 search: true
 translationKey: "book-afilar-el-lapicero"
 summary: "By Daniel Cassany · Want to read"

@@ -2,6 +2,8 @@
 title: "Otras mentes"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/otras-mentes.jpg"
+image_alt: "Otras mentes — Thomas Nagel"
 search: true
 translationKey: "book-otras-mentes"
 summary: "By Thomas Nagel · Want to read"

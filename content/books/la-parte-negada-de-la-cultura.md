@@ -2,6 +2,8 @@
 title: "La parte negada de la cultura"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-parte-negada-de-la-cultura.jpg"
+image_alt: "La parte negada de la cultura — Eduardo L. Menéndez"
 search: true
 translationKey: "book-la-parte-negada-de-la-cultura"
 summary: "By Eduardo L. Menéndez · Want to read"

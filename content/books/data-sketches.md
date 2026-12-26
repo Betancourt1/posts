@@ -2,6 +2,8 @@
 title: "Data Sketches"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/data-sketches.jpg"
+image_alt: "Data Sketches — Nadieh Bremer & Shirley Wu"
 search: true
 translationKey: "book-data-sketches"
 summary: "By Nadieh Bremer & Shirley Wu · Want to read"

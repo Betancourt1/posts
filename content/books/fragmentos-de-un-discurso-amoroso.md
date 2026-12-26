@@ -2,6 +2,8 @@
 title: "Fragmentos de un discurso amoroso"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/fragmentos-de-un-discurso-amoroso.jpg"
+image_alt: "Fragmentos de un discurso amoroso — Roland Barthes"
 search: true
 translationKey: "book-fragmentos-de-un-discurso-amoroso"
 summary: "By Roland Barthes · Want to read"

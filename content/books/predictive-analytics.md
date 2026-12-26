@@ -2,6 +2,8 @@
 title: "Predictive Analytics"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/predictive-analytics.jpg"
+image_alt: "Predictive Analytics — Eric Siegel"
 search: true
 translationKey: "book-predictive-analytics"
 summary: "By Eric Siegel · Want to read"

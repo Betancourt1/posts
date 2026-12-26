@@ -2,6 +2,8 @@
 title: "Una historia de los usos del miedo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/una-historia-de-los-usos-del-miedo.jpg"
+image_alt: "Una historia de los usos del miedo — Pilar Gonzalbo Aizpuru, Anne Staples & Valentina Torres Septién"
 search: true
 translationKey: "book-una-historia-de-los-usos-del-miedo"
 summary: "By Pilar Gonzalbo Aizpuru, Anne Staples & Valentina Torres Septién · Want to read"

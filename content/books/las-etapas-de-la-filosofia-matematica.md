@@ -2,6 +2,8 @@
 title: "Las etapas de la filosofía matemática"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/las-etapas-de-la-filosofia-matematica.jpg"
+image_alt: "Las etapas de la filosofía matemática — Léon Brunschvicg"
 search: true
 translationKey: "book-las-etapas-de-la-filosofia-matematica"
 summary: "By Léon Brunschvicg · Want to read"

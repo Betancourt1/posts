@@ -2,6 +2,8 @@
 title: "Rest Is Resistance"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/rest-is-resistance.jpg"
+image_alt: "Rest Is Resistance — Tricia Hersey"
 search: true
 translationKey: "book-rest-is-resistance"
 summary: "By Tricia Hersey · Want to read"

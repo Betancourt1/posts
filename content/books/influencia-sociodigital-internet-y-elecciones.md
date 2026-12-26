@@ -2,6 +2,8 @@
 title: "Influencia sociodigital: Internet y elecciones"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/influencia-sociodigital-internet-y-elecciones.jpg"
+image_alt: "Influencia sociodigital: Internet y elecciones — Julián Atilano Morales"
 search: true
 translationKey: "book-influencia-sociodigital-internet-y-elecciones"
 summary: "By Julián Atilano Morales · Want to read"

@@ -2,6 +2,8 @@
 title: "States of Injury"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/states-of-injury.jpg"
+image_alt: "States of Injury — Wendy Brown"
 search: true
 translationKey: "book-states-of-injury"
 summary: "By Wendy Brown · Want to read"

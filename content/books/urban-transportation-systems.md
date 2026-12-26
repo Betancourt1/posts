@@ -2,6 +2,8 @@
 title: "Urban Transportation Systems"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/urban-transportation-systems.jpg"
+image_alt: "Urban Transportation Systems — Sigurd Grava"
 search: true
 translationKey: "book-urban-transportation-systems"
 summary: "By Sigurd Grava · Want to read"

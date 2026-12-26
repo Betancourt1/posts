@@ -2,6 +2,8 @@
 title: "The Trouble with Diversity"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-trouble-with-diversity.jpg"
+image_alt: "The Trouble with Diversity — Walter Benn Michaels"
 search: true
 translationKey: "book-the-trouble-with-diversity"
 summary: "By Walter Benn Michaels · Want to read"

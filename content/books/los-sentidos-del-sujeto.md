@@ -2,6 +2,8 @@
 title: "Los sentidos del sujeto"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/los-sentidos-del-sujeto.jpg"
+image_alt: "Los sentidos del sujeto — Judith Butler"
 search: true
 translationKey: "book-los-sentidos-del-sujeto"
 summary: "By Judith Butler · Want to read"

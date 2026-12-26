@@ -2,6 +2,8 @@
 title: "Nietzsche"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/nietzsche.jpg"
+image_alt: "Nietzsche — Friedrich Georg Jünger"
 search: true
 translationKey: "book-nietzsche"
 summary: "By Friedrich Georg Jünger · Want to read"

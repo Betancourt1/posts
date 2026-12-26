@@ -2,6 +2,8 @@
 title: "Inventory Optimization"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/inventory-optimization.jpg"
+image_alt: "Inventory Optimization — Nicolas Vandeput"
 search: true
 translationKey: "book-inventory-optimization"
 summary: "By Nicolas Vandeput · Want to read"

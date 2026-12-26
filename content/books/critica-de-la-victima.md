@@ -2,6 +2,8 @@
 title: "Crítica de la víctima"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/critica-de-la-victima.jpg"
+image_alt: "Crítica de la víctima — Daniele Giglioli"
 search: true
 translationKey: "book-critica-de-la-victima"
 summary: "By Daniele Giglioli · Want to read"

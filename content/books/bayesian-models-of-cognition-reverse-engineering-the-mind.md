@@ -2,6 +2,8 @@
 title: "Bayesian Models of Cognition: Reverse Engineering the Mind"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/bayesian-models-of-cognition-reverse-engineering-the-mind.jpg"
+image_alt: "Bayesian Models of Cognition: Reverse Engineering the Mind — Thomas L. Griffiths, Nick Chater & Joshua B. Tenenbaum"
 search: true
 translationKey: "book-bayesian-models-of-cognition-reverse-engineering-the-mind"
 summary: "By Thomas L. Griffiths, Nick Chater & Joshua B. Tenenbaum · Want to read"

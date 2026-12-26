@@ -2,6 +2,8 @@
 title: "Lessons Learned in Software Testing"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/lessons-learned-in-software-testing.jpg"
+image_alt: "Lessons Learned in Software Testing — Cem Kaner, James Bach & Bret Pettichord"
 search: true
 translationKey: "book-lessons-learned-in-software-testing"
 summary: "By Cem Kaner, James Bach & Bret Pettichord · Want to read"

@@ -2,6 +2,8 @@
 title: "La última palabra"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-ultima-palabra.jpg"
+image_alt: "La última palabra — Thomas Nagel"
 search: true
 translationKey: "book-la-ultima-palabra"
 summary: "By Thomas Nagel · Want to read"

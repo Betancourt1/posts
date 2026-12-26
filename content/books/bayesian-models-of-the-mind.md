@@ -2,6 +2,8 @@
 title: "Bayesian Models of the Mind"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/bayesian-models-of-the-mind.jpg"
+image_alt: "Bayesian Models of the Mind — Michael Rescorla"
 search: true
 translationKey: "book-bayesian-models-of-the-mind"
 summary: "By Michael Rescorla · Want to read"

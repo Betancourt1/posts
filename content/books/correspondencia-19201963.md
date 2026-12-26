@@ -2,6 +2,8 @@
 title: "Correspondencia 1920–1963"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/correspondencia-19201963.jpg"
+image_alt: "Correspondencia 1920–1963 — Martin Heidegger & Karl Jaspers"
 search: true
 translationKey: "book-correspondencia-19201963"
 summary: "By Martin Heidegger & Karl Jaspers · Want to read"

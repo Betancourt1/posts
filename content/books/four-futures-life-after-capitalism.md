@@ -2,6 +2,8 @@
 title: "Four Futures: Life After Capitalism"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/four-futures-life-after-capitalism.jpg"
+image_alt: "Four Futures: Life After Capitalism — Peter Frase"
 search: true
 translationKey: "book-four-futures-life-after-capitalism"
 summary: "By Peter Frase · Want to read"

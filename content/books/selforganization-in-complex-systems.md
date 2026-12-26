@@ -2,6 +2,8 @@
 title: "Selforganization in Complex Systems"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/selforganization-in-complex-systems.jpg"
+image_alt: "Selforganization in Complex Systems — Axel Pelster & Günter Wunner"
 search: true
 translationKey: "book-selforganization-in-complex-systems"
 summary: "By Axel Pelster & Günter Wunner · Want to read"

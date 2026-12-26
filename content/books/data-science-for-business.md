@@ -2,6 +2,8 @@
 title: "Data Science for Business"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/data-science-for-business.jpg"
+image_alt: "Data Science for Business — Foster Provost & Tom Fawcett"
 search: true
 translationKey: "book-data-science-for-business"
 summary: "By Foster Provost & Tom Fawcett · Want to read"

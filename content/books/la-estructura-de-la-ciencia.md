@@ -2,6 +2,8 @@
 title: "La estructura de la ciencia"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-estructura-de-la-ciencia.jpg"
+image_alt: "La estructura de la ciencia — Ernest Nagel"
 search: true
 translationKey: "book-la-estructura-de-la-ciencia"
 summary: "By Ernest Nagel · Want to read"

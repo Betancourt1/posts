@@ -2,6 +2,8 @@
 title: "English Grammar in Use"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/english-grammar-in-use.jpg"
+image_alt: "English Grammar in Use — Raymond Murphy"
 search: true
 translationKey: "book-english-grammar-in-use"
 summary: "By Raymond Murphy · Want to read"

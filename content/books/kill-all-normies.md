@@ -2,6 +2,8 @@
 title: "Kill All Normies"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/kill-all-normies.jpg"
+image_alt: "Kill All Normies — Angela Nagle"
 search: true
 translationKey: "book-kill-all-normies"
 summary: "By Angela Nagle · Want to read"

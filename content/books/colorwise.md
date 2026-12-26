@@ -2,6 +2,8 @@
 title: "ColorWise"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/colorwise.jpg"
+image_alt: "ColorWise — Kate Strachnyi"
 search: true
 translationKey: "book-colorwise"
 summary: "By Kate Strachnyi · Want to read"

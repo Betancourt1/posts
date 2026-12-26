@@ -2,6 +2,8 @@
 title: "Confines lógicos de la matemática"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/confines-logicos-de-la-matematica.jpg"
+image_alt: "Confines lógicos de la matemática — Giuseppe Raguni"
 search: true
 translationKey: "book-confines-logicos-de-la-matematica"
 summary: "By Giuseppe Raguni · Want to read"

@@ -2,6 +2,8 @@
 title: "Resistencia y sumisión"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/resistencia-y-sumision.jpg"
+image_alt: "Resistencia y sumisión — Dietrich Bonhoeffer"
 search: true
 translationKey: "book-resistencia-y-sumision"
 summary: "By Dietrich Bonhoeffer · Want to read"

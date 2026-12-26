@@ -2,6 +2,8 @@
 title: "Immediacy, or The Style of Too Late Capitalism"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/immediacy-or-the-style-of-too-late-capitalism.jpg"
+image_alt: "Immediacy, or The Style of Too Late Capitalism — Anna Kornbluh"
 search: true
 translationKey: "book-immediacy-or-the-style-of-too-late-capitalism"
 summary: "By Anna Kornbluh · Want to read"

@@ -2,6 +2,8 @@
 title: "Data Engineering Design Patterns"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/data-engineering-design-patterns.jpg"
+image_alt: "Data Engineering Design Patterns — Bartosz Konieczny"
 search: true
 translationKey: "book-data-engineering-design-patterns"
 summary: "By Bartosz Konieczny · Want to read"

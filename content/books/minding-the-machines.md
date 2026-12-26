@@ -2,6 +2,8 @@
 title: "Minding the Machines"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/minding-the-machines.jpg"
+image_alt: "Minding the Machines — Jeremy Adamson"
 search: true
 translationKey: "book-minding-the-machines"
 summary: "By Jeremy Adamson · Want to read"

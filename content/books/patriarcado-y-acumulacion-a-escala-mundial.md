@@ -2,6 +2,8 @@
 title: "Patriarcado y acumulación a escala mundial"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/patriarcado-y-acumulacion-a-escala-mundial.jpg"
+image_alt: "Patriarcado y acumulación a escala mundial — Maria Mies"
 search: true
 translationKey: "book-patriarcado-y-acumulacion-a-escala-mundial"
 summary: "By Maria Mies · Want to read"

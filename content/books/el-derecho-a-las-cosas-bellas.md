@@ -2,6 +2,8 @@
 title: "El derecho a las cosas bellas"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-derecho-a-las-cosas-bellas.jpg"
+image_alt: "El derecho a las cosas bellas — Juan Evaristo Valls Boix"
 search: true
 translationKey: "book-el-derecho-a-las-cosas-bellas"
 summary: "By Juan Evaristo Valls Boix · Want to read"

@@ -2,6 +2,8 @@
 title: "Fundamentos matemáticos de la mecánica cuántica"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/fundamentos-matematicos-de-la-mecanica-cuantica.jpg"
+image_alt: "Fundamentos matemáticos de la mecánica cuántica — John von Neumann"
 search: true
 translationKey: "book-fundamentos-matematicos-de-la-mecanica-cuantica"
 summary: "By John von Neumann · Want to read"

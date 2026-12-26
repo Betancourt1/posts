@@ -2,6 +2,8 @@
 title: "The Evolution of Cooperation"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-evolution-of-cooperation.jpg"
+image_alt: "The Evolution of Cooperation — Robert Axelrod"
 search: true
 translationKey: "book-the-evolution-of-cooperation"
 summary: "By Robert Axelrod · Want to read"

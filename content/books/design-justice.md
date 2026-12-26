@@ -2,6 +2,8 @@
 title: "Design Justice"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/design-justice.jpg"
+image_alt: "Design Justice — Sasha Costanza-Chock"
 search: true
 translationKey: "book-design-justice"
 summary: "By Sasha Costanza-Chock · Want to read"

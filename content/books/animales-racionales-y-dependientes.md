@@ -2,6 +2,8 @@
 title: "Animales racionales y dependientes"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/animales-racionales-y-dependientes.jpg"
+image_alt: "Animales racionales y dependientes — Alasdair MacIntyre"
 search: true
 translationKey: "book-animales-racionales-y-dependientes"
 summary: "By Alasdair MacIntyre · Want to read"

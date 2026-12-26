@@ -2,6 +2,8 @@
 title: "La imagen científica"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-imagen-cientifica.jpg"
+image_alt: "La imagen científica — Bas C. van Fraassen"
 search: true
 translationKey: "book-la-imagen-cientifica"
 summary: "By Bas C. van Fraassen · Want to read"

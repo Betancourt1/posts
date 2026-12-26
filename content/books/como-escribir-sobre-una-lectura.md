@@ -2,6 +2,8 @@
 title: "Cómo escribir sobre una lectura"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/como-escribir-sobre-una-lectura.jpg"
+image_alt: "Cómo escribir sobre una lectura — Carme Font"
 search: true
 translationKey: "book-como-escribir-sobre-una-lectura"
 summary: "By Carme Font · Want to read"

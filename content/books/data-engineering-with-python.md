@@ -2,6 +2,8 @@
 title: "Data Engineering with Python"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/data-engineering-with-python.jpg"
+image_alt: "Data Engineering with Python — Paul Crickard"
 search: true
 translationKey: "book-data-engineering-with-python"
 summary: "By Paul Crickard · Want to read"

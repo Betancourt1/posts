@@ -2,6 +2,8 @@
 title: "Los gestos"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/los-gestos.jpg"
+image_alt: "Los gestos — Vilém Flusser"
 search: true
 translationKey: "book-los-gestos"
 summary: "By Vilém Flusser · Want to read"

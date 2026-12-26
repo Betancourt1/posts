@@ -2,6 +2,8 @@
 title: "The Refusal of Work"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-refusal-of-work.jpg"
+image_alt: "The Refusal of Work — David Frayne"
 search: true
 translationKey: "book-the-refusal-of-work"
 summary: "By David Frayne · Want to read"

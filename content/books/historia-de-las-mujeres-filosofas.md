@@ -2,6 +2,8 @@
 title: "Historia de las mujeres filósofas"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/historia-de-las-mujeres-filosofas.jpg"
+image_alt: "Historia de las mujeres filósofas — Gilles Ménage"
 search: true
 translationKey: "book-historia-de-las-mujeres-filosofas"
 summary: "By Gilles Ménage · Want to read"

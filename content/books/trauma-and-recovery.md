@@ -2,6 +2,8 @@
 title: "Trauma and Recovery"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/trauma-and-recovery.jpg"
+image_alt: "Trauma and Recovery — Judith Lewis Herman"
 search: true
 translationKey: "book-trauma-and-recovery"
 summary: "By Judith Lewis Herman · Want to read"

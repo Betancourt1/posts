@@ -2,6 +2,8 @@
 title: "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow.jpg"
+image_alt: "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow — Aurélien Géron"
 search: true
 translationKey: "book-hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow"
 summary: "By Aurélien Géron · Want to read"

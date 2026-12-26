@@ -2,6 +2,8 @@
 title: "Revolution at Point Zero"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/revolution-at-point-zero.jpg"
+image_alt: "Revolution at Point Zero — Silvia Federici"
 search: true
 translationKey: "book-revolution-at-point-zero"
 summary: "By Silvia Federici · Want to read"

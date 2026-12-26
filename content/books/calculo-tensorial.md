@@ -2,6 +2,8 @@
 title: "Cálculo tensorial"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/calculo-tensorial.jpg"
+image_alt: "Cálculo tensorial — David C. Kay"
 search: true
 translationKey: "book-calculo-tensorial"
 summary: "By David C. Kay · Want to read"

@@ -2,6 +2,8 @@
 title: "Pornoterrorismo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/pornoterrorismo.jpg"
+image_alt: "Pornoterrorismo — Diana J. Torres"
 search: true
 translationKey: "book-pornoterrorismo"
 summary: "By Diana J. Torres · Want to read"

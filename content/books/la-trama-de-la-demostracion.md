@@ -2,6 +2,8 @@
 title: "La trama de la demostración"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-trama-de-la-demostracion.jpg"
+image_alt: "La trama de la demostración — Luis Vega Reñón"
 search: true
 translationKey: "book-la-trama-de-la-demostracion"
 summary: "By Luis Vega Reñón · Want to read"

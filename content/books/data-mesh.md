@@ -2,6 +2,8 @@
 title: "Data Mesh"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/data-mesh.jpg"
+image_alt: "Data Mesh — Zhamak Dehghani"
 search: true
 translationKey: "book-data-mesh"
 summary: "By Zhamak Dehghani · Want to read"

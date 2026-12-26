@@ -2,6 +2,8 @@
 title: "Claves feministas para la negociación en el amor"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/claves-feministas-para-la-negociacion-en-el-amor.jpg"
+image_alt: "Claves feministas para la negociación en el amor — Marcela Lagarde"
 search: true
 translationKey: "book-claves-feministas-para-la-negociacion-en-el-amor"
 summary: "By Marcela Lagarde · Want to read"

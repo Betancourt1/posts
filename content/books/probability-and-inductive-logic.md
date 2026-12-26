@@ -2,6 +2,8 @@
 title: "Probability and Inductive Logic"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/probability-and-inductive-logic.jpg"
+image_alt: "Probability and Inductive Logic — Antony Eagle"
 search: true
 translationKey: "book-probability-and-inductive-logic"
 summary: "By Antony Eagle · Want to read"

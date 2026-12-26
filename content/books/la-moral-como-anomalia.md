@@ -2,6 +2,8 @@
 title: "La moral como anomalía"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/la-moral-como-anomalia.jpg"
+image_alt: "La moral como anomalía — Antonio Valdecantos"
 search: true
 translationKey: "book-la-moral-como-anomalia"
 summary: "By Antonio Valdecantos · Want to read"

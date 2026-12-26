@@ -2,6 +2,8 @@
 title: "Mortal Questions"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/mortal-questions.jpg"
+image_alt: "Mortal Questions — Thomas Nagel"
 search: true
 translationKey: "book-mortal-questions"
 summary: "By Thomas Nagel · Want to read"

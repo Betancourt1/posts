@@ -2,6 +2,8 @@
 title: "El paraíso de Cantor"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-paraiso-de-cantor.jpg"
+image_alt: "El paraíso de Cantor — Roberto Torretti"
 search: true
 translationKey: "book-el-paraiso-de-cantor"
 summary: "By Roberto Torretti · Want to read"

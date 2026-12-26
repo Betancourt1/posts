@@ -2,6 +2,8 @@
 title: "From Urbanization to Cities"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/from-urbanization-to-cities.jpg"
+image_alt: "From Urbanization to Cities — Murray Bookchin"
 search: true
 translationKey: "book-from-urbanization-to-cities"
 summary: "By Murray Bookchin · Want to read"

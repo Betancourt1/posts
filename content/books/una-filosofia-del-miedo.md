@@ -2,6 +2,8 @@
 title: "Una filosofía del miedo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/una-filosofia-del-miedo.jpg"
+image_alt: "Una filosofía del miedo — Bernat Castany Prado"
 search: true
 translationKey: "book-una-filosofia-del-miedo"
 summary: "By Bernat Castany Prado · Want to read"

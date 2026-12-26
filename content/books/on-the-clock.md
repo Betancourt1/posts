@@ -2,6 +2,8 @@
 title: "On the Clock"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/on-the-clock.jpg"
+image_alt: "On the Clock — Emily Guendelsberger"
 search: true
 translationKey: "book-on-the-clock"
 summary: "By Emily Guendelsberger · Want to read"

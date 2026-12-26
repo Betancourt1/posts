@@ -2,6 +2,8 @@
 title: "Advanced Statistics Using R"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/advanced-statistics-using-r.jpg"
+image_alt: "Advanced Statistics Using R — Zhiyong Zhang & Lijuan Wang"
 search: true
 translationKey: "book-advanced-statistics-using-r"
 summary: "By Zhiyong Zhang & Lijuan Wang · Want to read"

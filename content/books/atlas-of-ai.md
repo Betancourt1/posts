@@ -2,6 +2,8 @@
 title: "Atlas of AI"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/atlas-of-ai.jpg"
+image_alt: "Atlas of AI — Kate Crawford"
 search: true
 translationKey: "book-atlas-of-ai"
 summary: "By Kate Crawford · Want to read"

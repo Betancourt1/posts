@@ -2,6 +2,8 @@
 title: "Social Network Analysis"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/social-network-analysis.jpg"
+image_alt: "Social Network Analysis — John Scott"
 search: true
 translationKey: "book-social-network-analysis"
 summary: "By John Scott · Want to read"

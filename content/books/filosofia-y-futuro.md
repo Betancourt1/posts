@@ -2,6 +2,8 @@
 title: "Filosofía y futuro"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/filosofia-y-futuro.jpg"
+image_alt: "Filosofía y futuro — Richard Rorty"
 search: true
 translationKey: "book-filosofia-y-futuro"
 summary: "By Richard Rorty · Want to read"

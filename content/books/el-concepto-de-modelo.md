@@ -2,6 +2,8 @@
 title: "El concepto de modelo"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-concepto-de-modelo.jpg"
+image_alt: "El concepto de modelo — Alain Badiou"
 search: true
 translationKey: "book-el-concepto-de-modelo"
 summary: "By Alain Badiou · Want to read"

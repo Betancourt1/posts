@@ -2,6 +2,8 @@
 title: "Free Logic"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/free-logic.jpg"
+image_alt: "Free Logic — Greg Frost-Arnold"
 search: true
 translationKey: "book-free-logic"
 summary: "By Greg Frost-Arnold · Want to read"

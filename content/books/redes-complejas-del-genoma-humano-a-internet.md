@@ -2,6 +2,8 @@
 title: "Redes complejas: Del genoma humano a Internet"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/redes-complejas-del-genoma-humano-a-internet.jpg"
+image_alt: "Redes complejas: Del genoma humano a Internet — Ricard Solé"
 search: true
 translationKey: "book-redes-complejas-del-genoma-humano-a-internet"
 summary: "By Ricard Solé · Want to read"

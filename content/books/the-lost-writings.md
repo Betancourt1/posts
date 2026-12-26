@@ -2,6 +2,8 @@
 title: "The Lost Writings"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-lost-writings.jpg"
+image_alt: "The Lost Writings — Franz Kafka"
 search: true
 translationKey: "book-the-lost-writings"
 summary: "By Franz Kafka · Want to read"

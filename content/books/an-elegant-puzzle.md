@@ -2,6 +2,8 @@
 title: "An Elegant Puzzle"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/an-elegant-puzzle.jpg"
+image_alt: "An Elegant Puzzle — Will Larson"
 search: true
 translationKey: "book-an-elegant-puzzle"
 summary: "By Will Larson · Want to read"

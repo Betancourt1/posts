@@ -2,6 +2,8 @@
 title: "The Collapse of Complex Societies"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-collapse-of-complex-societies.jpg"
+image_alt: "The Collapse of Complex Societies — Joseph A. Tainter"
 search: true
 translationKey: "book-the-collapse-of-complex-societies"
 summary: "By Joseph A. Tainter · Want to read"

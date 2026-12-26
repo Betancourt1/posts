@@ -2,6 +2,8 @@
 title: "Preference Change"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/preference-change.jpg"
+image_alt: "Preference Change — David Strohmaier & Michael Messerli"
 search: true
 translationKey: "book-preference-change"
 summary: "By David Strohmaier & Michael Messerli · Want to read"

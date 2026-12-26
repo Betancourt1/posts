@@ -2,6 +2,8 @@
 title: "Meinongianism"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/meinongianism.jpg"
+image_alt: "Meinongianism — Maria Elisabeth Reicher"
 search: true
 translationKey: "book-meinongianism"
 summary: "By Maria Elisabeth Reicher · Want to read"

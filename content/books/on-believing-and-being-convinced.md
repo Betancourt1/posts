@@ -2,6 +2,8 @@
 title: "On Believing and Being Convinced"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/on-believing-and-being-convinced.jpg"
+image_alt: "On Believing and Being Convinced — Paul Silva Jr."
 search: true
 translationKey: "book-on-believing-and-being-convinced"
 summary: "By Paul Silva Jr. · Want to read"

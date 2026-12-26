@@ -2,6 +2,8 @@
 title: "Los filósofos contemporáneos y la técnica"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/los-filosofos-contemporaneos-y-la-tecnica.jpg"
+image_alt: "Los filósofos contemporáneos y la técnica — Josep M. Esquirol"
 search: true
 translationKey: "book-los-filosofos-contemporaneos-y-la-tecnica"
 summary: "By Josep M. Esquirol · Want to read"

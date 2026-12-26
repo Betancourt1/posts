@@ -2,6 +2,8 @@
 title: "Introduction to Real Analysis"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/introduction-to-real-analysis.jpg"
+image_alt: "Introduction to Real Analysis — Robert G. Bartle & Donald R. Sherbert"
 search: true
 translationKey: "book-introduction-to-real-analysis"
 summary: "By Robert G. Bartle & Donald R. Sherbert · Want to read"

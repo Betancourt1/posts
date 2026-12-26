@@ -2,6 +2,8 @@
 title: "The Design of Everyday Things"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-design-of-everyday-things.jpg"
+image_alt: "The Design of Everyday Things — Don Norman"
 search: true
 translationKey: "book-the-design-of-everyday-things"
 summary: "By Don Norman · Want to read"

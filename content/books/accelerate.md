@@ -2,6 +2,8 @@
 title: "Accelerate"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/accelerate.jpg"
+image_alt: "Accelerate — Nicole Forsgren, Jez Humble & Gene Kim"
 search: true
 translationKey: "book-accelerate"
 summary: "By Nicole Forsgren, Jez Humble & Gene Kim · Want to read"

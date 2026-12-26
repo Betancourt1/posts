@@ -2,6 +2,8 @@
 title: "Strangers to Ourselves: Discovering the Adaptive Unconscious"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/strangers-to-ourselves-discovering-the-adaptive-unconscious.jpg"
+image_alt: "Strangers to Ourselves: Discovering the Adaptive Unconscious — Timothy D. Wilson"
 search: true
 translationKey: "book-strangers-to-ourselves-discovering-the-adaptive-unconscious"
 summary: "By Timothy D. Wilson · Want to read"

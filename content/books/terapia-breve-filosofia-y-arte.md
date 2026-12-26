@@ -2,6 +2,8 @@
 title: "Terapia breve: Filosofía y arte"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/terapia-breve-filosofia-y-arte.jpg"
+image_alt: "Terapia breve: Filosofía y arte — Giorgio Nardone & Paul Watzlawick"
 search: true
 translationKey: "book-terapia-breve-filosofia-y-arte"
 summary: "By Giorgio Nardone & Paul Watzlawick · Want to read"

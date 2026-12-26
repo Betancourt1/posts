@@ -2,6 +2,8 @@
 title: "Misticismo y lógica"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/misticismo-y-logica.jpg"
+image_alt: "Misticismo y lógica — Bertrand Russell"
 search: true
 translationKey: "book-misticismo-y-logica"
 summary: "By Bertrand Russell · Want to read"

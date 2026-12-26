@@ -2,6 +2,8 @@
 title: "Statistical Analysis of Network Data with R"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/statistical-analysis-of-network-data-with-r.jpg"
+image_alt: "Statistical Analysis of Network Data with R — Eric D. Kolaczyk & Gábor Csárdi"
 search: true
 translationKey: "book-statistical-analysis-of-network-data-with-r"
 summary: "By Eric D. Kolaczyk & Gábor Csárdi · Want to read"

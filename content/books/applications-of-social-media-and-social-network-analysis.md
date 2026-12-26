@@ -2,6 +2,8 @@
 title: "Applications of Social Media and Social Network Analysis"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/applications-of-social-media-and-social-network-analysis.jpg"
+image_alt: "Applications of Social Media and Social Network Analysis — Przemysław Kazienko & Nitesh Chawla"
 search: true
 translationKey: "book-applications-of-social-media-and-social-network-analysis"
 summary: "By Przemysław Kazienko & Nitesh Chawla · Want to read"

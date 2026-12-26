@@ -2,6 +2,8 @@
 title: "Cuéntame tu vida"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/cuentame-tu-vida.jpg"
+image_alt: "Cuéntame tu vida — Graciela de Garay"
 search: true
 translationKey: "book-cuentame-tu-vida"
 summary: "By Graciela de Garay · Want to read"

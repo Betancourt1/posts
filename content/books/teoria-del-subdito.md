@@ -2,6 +2,8 @@
 title: "Teoría del súbdito"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/teoria-del-subdito.jpg"
+image_alt: "Teoría del súbdito — Antonio Valdecantos"
 search: true
 translationKey: "book-teoria-del-subdito"
 summary: "By Antonio Valdecantos · Want to read"

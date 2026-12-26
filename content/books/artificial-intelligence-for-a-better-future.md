@@ -2,6 +2,8 @@
 title: "Artificial Intelligence for a Better Future"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/artificial-intelligence-for-a-better-future.jpg"
+image_alt: "Artificial Intelligence for a Better Future — Bernd Carsten Stahl"
 search: true
 translationKey: "book-artificial-intelligence-for-a-better-future"
 summary: "By Bernd Carsten Stahl · Want to read"

@@ -2,6 +2,8 @@
 title: "Algebraic Graph Theory"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/algebraic-graph-theory.jpg"
+image_alt: "Algebraic Graph Theory — Norman Biggs"
 search: true
 translationKey: "book-algebraic-graph-theory"
 summary: "By Norman Biggs · Want to read"

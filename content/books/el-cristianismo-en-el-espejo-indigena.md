@@ -2,6 +2,8 @@
 title: "El cristianismo en el espejo indígena"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/el-cristianismo-en-el-espejo-indigena.jpg"
+image_alt: "El cristianismo en el espejo indígena — Gerardo Lara Cisneros"
 search: true
 translationKey: "book-el-cristianismo-en-el-espejo-indigena"
 summary: "By Gerardo Lara Cisneros · Want to read"

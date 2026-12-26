@@ -2,6 +2,8 @@
 title: "México racista: Una denuncia"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/mexico-racista-una-denuncia.jpg"
+image_alt: "México racista: Una denuncia — Federico Navarrete"
 search: true
 translationKey: "book-mexico-racista-una-denuncia"
 summary: "By Federico Navarrete · Want to read"

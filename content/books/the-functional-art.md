@@ -2,6 +2,8 @@
 title: "The Functional Art"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/the-functional-art.jpg"
+image_alt: "The Functional Art — Alberto Cairo"
 search: true
 translationKey: "book-the-functional-art"
 summary: "By Alberto Cairo · Want to read"

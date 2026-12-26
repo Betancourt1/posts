@@ -2,6 +2,8 @@
 title: "Exploratory Social Network Analysis with Pajek"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/exploratory-social-network-analysis-with-pajek.jpg"
+image_alt: "Exploratory Social Network Analysis with Pajek — Wouter de Nooy, Andrej Mrvar & Vladimir Batagelj"
 search: true
 translationKey: "book-exploratory-social-network-analysis-with-pajek"
 summary: "By Wouter de Nooy, Andrej Mrvar & Vladimir Batagelj · Want to read"

@@ -2,6 +2,8 @@
 title: "Otra ciencia es posible"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/otra-ciencia-es-posible.jpg"
+image_alt: "Otra ciencia es posible — Isabelle Stengers"
 search: true
 translationKey: "book-otra-ciencia-es-posible"
 summary: "By Isabelle Stengers · Want to read"

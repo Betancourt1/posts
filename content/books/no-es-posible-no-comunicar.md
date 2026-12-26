@@ -2,6 +2,8 @@
 title: "No es posible no comunicar"
 date: 2026-12-25
 draft: false
+image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-covers/no-es-posible-no-comunicar.jpg"
+image_alt: "No es posible no comunicar — Paul Watzlawick"
 search: true
 translationKey: "book-no-es-posible-no-comunicar"
 summary: "By Paul Watzlawick · Want to read"
