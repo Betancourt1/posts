@@ -211,6 +211,7 @@ export async function documentTags(db, id) {
 export async function sectionItems(db, section, options = {}) {
   const { includeDrafts, includeHidden } = visibilityOptions(options);
   const key = String(section || "").trim();
+  const limit = options.fullCatalog && options.limit == null ? -1 : positiveLimit(options.limit, 500);
   const alternate = key === "books" ? "libros" : key;
   const technical = "d.section = 'posts' AND COALESCE(json_extract(d.frontmatter_json, '$.technical'), 0) = 1";
   const filter = key === "proyectos-profesionales"
@@ -235,7 +236,7 @@ export async function sectionItems(db, section, options = {}) {
       d.title COLLATE NOCASE DESC,
       canonical.path DESC
     LIMIT ?
-  `).bind(key, alternate, includeDrafts, includeHidden, positiveLimit(options.limit, 500)).all();
+  `).bind(key, alternate, includeDrafts, includeHidden, limit).all();
 
   return hydrateDocuments(result);
 }

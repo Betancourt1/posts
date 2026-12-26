@@ -847,3 +847,23 @@ Essay body.`],
   assert.equal(secondPiece.projectContext.prev.title, "Rendering Architecture");
   assert.equal(secondPiece.projectContext.next, null);
 });
+
+test("the books shelf includes every book while explicit limits still apply", async t => {
+  const { db, miniflare } = await testDatabase();
+  t.after(() => miniflare.dispose());
+
+  const titles = Array.from({ length: 1001 }, (_, i) => 'Book ' + i);
+  await db.prepare(`
+    INSERT INTO documents (document_key, source_path, lang, kind, section, title, frontmatter_json)
+    SELECT value, 'content_en/books/_index.md', 'en', 'page', 'books', value, '{}'
+    FROM json_each(?)
+  `).bind(JSON.stringify(titles)).run();
+  await db.prepare(`
+    INSERT INTO routes (path, document_id, kind)
+    SELECT '/books/' || id || '/', id, 'canonical' FROM documents
+    WHERE section = 'books' AND kind = 'page'
+  `).run();
+
+  assert.equal((await loadPublicPage(db, "/books/")).items.length, titles.length);
+  assert.equal((await loadPublicPage(db, "/books/", { limit: 10 })).items.length, 10);
+});

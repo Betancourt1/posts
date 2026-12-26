@@ -167,6 +167,7 @@ export async function loadPublicPage(db, requestedPath, options = {}) {
     : ["list", "books", "photography", "quotes"].includes(layout)
       ? sectionItems(db, document.section, {
           ...(layout === "list" ? listItemOptions : options),
+          fullCatalog: layout === "books",
           body: ["list", "books"].includes(layout) && document.section !== "proyectos-profesionales",
         })
       : Promise.resolve([]);
