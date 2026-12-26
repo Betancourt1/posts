@@ -1417,7 +1417,7 @@ button.quotes-order-option:focus-visible {
 
 /* Shared book row / card primitives */
 .book-shelf-row[hidden] {
-  display: none;
+  display: none !important;
 }
 
 .book-row-main,

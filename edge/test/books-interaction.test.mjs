@@ -137,7 +137,7 @@ test("renders hidden rows, filter controls, covers default view, and BookDetail"
   assert.match(bookDetail, /book-detail-hero/);
   assert.match(bookDetail, /stripBookMetadataHtml/);
   assert.match(layout, /isBooks[\s\S]*type="module" src="\/js\/books\.js"/);
-  assert.match(css, /\.book-shelf-row\[hidden\]\s*\{\s*display:\s*none;/);
+  assert.match(css, /\.book-shelf-row\[hidden\]\s*\{\s*display:\s*none !important;/);
   assert.match(css, /\.book-shelf-more-button:focus-visible/);
   assert.match(css, /\.book-cover img/);
   assert.doesNotMatch(css, /\.book-shelf-more summary|\.book-shelf-more:not\(\[open\]\)/);
