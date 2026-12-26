@@ -6,14 +6,16 @@ image: "https://www.correosclic.gob.mx/images/thumbs/0045386_el-positivismo-logi
 image_alt: "El positivismo lógico — A. J. Ayer"
 search: true
 translationKey: "book-el-positivismo-logico"
-summary: "By A. J. Ayer · Want to read"
-tags: ["book","to-read"]
+summary: "By A. J. Ayer · Read"
+tags: ["book","read"]
 book_author: "A. J. Ayer"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2018-03"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** A. J. Ayer
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2018-03
 **Added:** 2026-12-25

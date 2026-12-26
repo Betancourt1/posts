@@ -6,14 +6,16 @@ image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-cov
 image_alt: "Anarquía y cristianismo — Jacques Ellul"
 search: true
 translationKey: "book-anarquia-y-cristianismo"
-summary: "By Jacques Ellul · Want to read"
-tags: ["book","to-read"]
+summary: "By Jacques Ellul · Read"
+tags: ["book","read"]
 book_author: "Jacques Ellul"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2016-11"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Jacques Ellul
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2016-11
 **Added:** 2026-12-25

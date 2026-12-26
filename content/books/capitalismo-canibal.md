@@ -6,14 +6,13 @@ image: "https://www.sigloxxieditores.com/media/sigloxxi/images/cover-53059.jpg"
 image_alt: "Capitalismo caníbal — Nancy Fraser"
 search: true
 translationKey: "book-capitalismo-canibal"
-summary: "By Nancy Fraser · Want to read"
-tags: ["book","to-read"]
+summary: "By Nancy Fraser · Reading"
+tags: ["book","currently-reading"]
 book_author: "Nancy Fraser"
-book_status: "to-read"
-book_progress: 0
+book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["currently-reading"]
 ---
 **Author:** Nancy Fraser
-**Progress:** 0%
+**Progress:** not set
 **Added:** 2026-12-25

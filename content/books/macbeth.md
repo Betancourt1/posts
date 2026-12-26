@@ -6,14 +6,16 @@ image: "https://a.allegroimg.com/original/11d5b2/f037823a4d538b2053b7e6b990bc/Ma
 image_alt: "Macbeth — William Shakespeare"
 search: true
 translationKey: "book-macbeth"
-summary: "By William Shakespeare · Want to read"
-tags: ["book","to-read"]
+summary: "By William Shakespeare · Read"
+tags: ["book","read"]
 book_author: "William Shakespeare"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2015-04"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** William Shakespeare
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2015-04
 **Added:** 2026-12-25

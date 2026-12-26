@@ -6,14 +6,16 @@ image: "https://static.dc.com/dc/files/default_images/SNDv10_WAKE_193-001_HD_5d2
 image_alt: "The Sandman: The Wake — Neil Gaiman"
 search: true
 translationKey: "book-the-sandman-the-wake"
-summary: "By Neil Gaiman · Want to read"
-tags: ["book","to-read"]
+summary: "By Neil Gaiman · Read"
+tags: ["book","read"]
 book_author: "Neil Gaiman"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2015-12"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Neil Gaiman
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2015-12
 **Added:** 2026-12-25

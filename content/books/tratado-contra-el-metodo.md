@@ -6,14 +6,16 @@ image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-cov
 image_alt: "Tratado contra el método — Paul Feyerabend"
 search: true
 translationKey: "book-tratado-contra-el-metodo"
-summary: "By Paul Feyerabend · Want to read"
-tags: ["book","to-read"]
+summary: "By Paul Feyerabend · Read"
+tags: ["book","read"]
 book_author: "Paul Feyerabend"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2017-12"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Paul Feyerabend
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2017-12
 **Added:** 2026-12-25

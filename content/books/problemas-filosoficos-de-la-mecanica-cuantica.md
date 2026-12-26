@@ -6,14 +6,16 @@ image: "https://urss.ru/covers500/24664.jpg"
 image_alt: "Problemas filosóficos de la mecánica cuántica — M. E. Omelianovski"
 search: true
 translationKey: "book-problemas-filosoficos-de-la-mecanica-cuantica"
-summary: "By M. E. Omelianovski · Want to read"
-tags: ["book","to-read"]
+summary: "By M. E. Omelianovski · Read"
+tags: ["book","read"]
 book_author: "M. E. Omelianovski"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2016-09"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** M. E. Omelianovski
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2016-09
 **Added:** 2026-12-25

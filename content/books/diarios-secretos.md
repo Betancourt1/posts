@@ -6,14 +6,16 @@ image: "https://m.media-amazon.com/images/I/51pW5tG9n5L._SY445_SX342_ML2_.jpg"
 image_alt: "Diarios secretos — Ludwig Wittgenstein"
 search: true
 translationKey: "book-diarios-secretos"
-summary: "By Ludwig Wittgenstein · Want to read"
-tags: ["book","to-read"]
+summary: "By Ludwig Wittgenstein · Read"
+tags: ["book","read"]
 book_author: "Ludwig Wittgenstein"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2023-07"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Ludwig Wittgenstein
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2023-07
 **Added:** 2026-12-25

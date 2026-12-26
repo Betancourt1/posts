@@ -6,14 +6,16 @@ image: "https://imgv2-1-f.scribdassets.com/img/document/433870094/original/1a398
 image_alt: "Gaia y Dios — Rosemary Radford Ruether"
 search: true
 translationKey: "book-gaia-y-dios"
-summary: "By Rosemary Radford Ruether · Want to read"
-tags: ["book","to-read"]
+summary: "By Rosemary Radford Ruether · Read"
+tags: ["book","read"]
 book_author: "Rosemary Radford Ruether"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2017-02"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Rosemary Radford Ruether
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2017-02
 **Added:** 2026-12-25

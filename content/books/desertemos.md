@@ -6,14 +6,13 @@ image: "https://imagenesal.bros.me/9789878267777.jpg"
 image_alt: "Desertemos — Franco Berardi"
 search: true
 translationKey: "book-desertemos"
-summary: "By Franco Berardi · Want to read"
-tags: ["book","to-read"]
+summary: "By Franco Berardi · Reading"
+tags: ["book","currently-reading"]
 book_author: "Franco Berardi"
-book_status: "to-read"
-book_progress: 0
+book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["currently-reading"]
 ---
 **Author:** Franco Berardi
-**Progress:** 0%
+**Progress:** not set
 **Added:** 2026-12-25

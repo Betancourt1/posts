@@ -6,14 +6,16 @@ image: "https://immagini.libroco.it/copertine/IMMAGINI/6854/3427055.jpg"
 image_alt: "Los sentimientos del príncipe Carlos — Liv Strömquist"
 search: true
 translationKey: "book-los-sentimientos-del-principe-carlos"
-summary: "By Liv Strömquist · Want to read"
-tags: ["book","to-read"]
+summary: "By Liv Strömquist · Read"
+tags: ["book","read"]
 book_author: "Liv Strömquist"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2026-02"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Liv Strömquist
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2026-02
 **Added:** 2026-12-25

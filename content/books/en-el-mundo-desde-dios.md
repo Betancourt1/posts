@@ -6,14 +6,16 @@ image: "https://cdn.agapea.com/Editorial-Sal-Terrae/En-el-mundo-desde-Dios-i1n20
 image_alt: "En el mundo desde Dios — José Antonio García"
 search: true
 translationKey: "book-en-el-mundo-desde-dios"
-summary: "By José Antonio García · Want to read"
-tags: ["book","to-read"]
+summary: "By José Antonio García · Read"
+tags: ["book","read"]
 book_author: "José Antonio García"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2018-03"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** José Antonio García
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2018-03
 **Added:** 2026-12-25

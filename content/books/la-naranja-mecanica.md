@@ -6,14 +6,16 @@ image: "https://tienda.hueders.cl/cdn/shop/products/Planeta-lanaranjamecanica-1_
 image_alt: "La naranja mecánica — Anthony Burgess"
 search: true
 translationKey: "book-la-naranja-mecanica"
-summary: "By Anthony Burgess · Want to read"
-tags: ["book","to-read"]
+summary: "By Anthony Burgess · Read"
+tags: ["book","read"]
 book_author: "Anthony Burgess"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2014-11"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Anthony Burgess
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2014-11
 **Added:** 2026-12-25

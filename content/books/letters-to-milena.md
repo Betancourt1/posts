@@ -6,14 +6,16 @@ image: "https://pictures.abebooks.com/inventory/32104259192.jpg"
 image_alt: "Letters to Milena — Franz Kafka"
 search: true
 translationKey: "book-letters-to-milena"
-summary: "By Franz Kafka · Want to read"
-tags: ["book","to-read"]
+summary: "By Franz Kafka · Read"
+tags: ["book","read"]
 book_author: "Franz Kafka"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2026-02"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Franz Kafka
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2026-02
 **Added:** 2026-12-25

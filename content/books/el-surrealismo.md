@@ -6,14 +6,16 @@ image: "https://static.fnac-static.com/multimedia/Images/FR/NR/50/f5/12/1242448/
 image_alt: "El surrealismo — Gérard Durozoi & Bernard Lecherbonnier"
 search: true
 translationKey: "book-el-surrealismo"
-summary: "By Gérard Durozoi & Bernard Lecherbonnier · Want to read"
-tags: ["book","to-read"]
+summary: "By Gérard Durozoi & Bernard Lecherbonnier · Read"
+tags: ["book","read"]
 book_author: "Gérard Durozoi & Bernard Lecherbonnier"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2020-05"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Gérard Durozoi & Bernard Lecherbonnier
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2020-05
 **Added:** 2026-12-25

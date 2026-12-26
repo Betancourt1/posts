@@ -6,14 +6,16 @@ image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-cov
 image_alt: "Introduction to Real Analysis — Robert G. Bartle & Donald R. Sherbert"
 search: true
 translationKey: "book-introduction-to-real-analysis"
-summary: "By Robert G. Bartle & Donald R. Sherbert · Want to read"
-tags: ["book","to-read"]
+summary: "By Robert G. Bartle & Donald R. Sherbert · Read"
+tags: ["book","read"]
 book_author: "Robert G. Bartle & Donald R. Sherbert"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2024-03"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Robert G. Bartle & Donald R. Sherbert
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2024-03
 **Added:** 2026-12-25

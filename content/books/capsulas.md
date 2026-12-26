@@ -6,14 +6,16 @@ image: "https://www.gedisa-mexico.com/backend/vistas/img/libros/isbn/97884743295
 image_alt: "Cápsulas — Mario Bunge"
 search: true
 translationKey: "book-capsulas"
-summary: "By Mario Bunge · Want to read"
-tags: ["book","to-read"]
+summary: "By Mario Bunge · Read"
+tags: ["book","read"]
 book_author: "Mario Bunge"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2022-07"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Mario Bunge
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2022-07
 **Added:** 2026-12-25

@@ -6,14 +6,16 @@ image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-cov
 image_alt: "Dietrich Bonhoeffer’s Letters and Papers from Prison: A Biography — Martin E. Marty"
 search: true
 translationKey: "book-dietrich-bonhoeffers-letters-and-papers-from-prison-a-biography"
-summary: "By Martin E. Marty · Want to read"
-tags: ["book","to-read"]
+summary: "By Martin E. Marty · Read"
+tags: ["book","read"]
 book_author: "Martin E. Marty"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2016-09"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Martin E. Marty
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2016-09
 **Added:** 2026-12-25

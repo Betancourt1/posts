@@ -6,14 +6,16 @@ image: "https://cms.anagrama-ed.es/uploads/media/portadas/0001/19/thumb_18030_po
 image_alt: "Diario — Hélène Berr"
 search: true
 translationKey: "book-diario"
-summary: "By Hélène Berr · Want to read"
-tags: ["book","to-read"]
+summary: "By Hélène Berr · Read"
+tags: ["book","read"]
 book_author: "Hélène Berr"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2022-04"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Hélène Berr
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2022-04
 **Added:** 2026-12-25

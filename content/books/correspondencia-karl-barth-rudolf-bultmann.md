@@ -6,14 +6,16 @@ image: "https://www.tvz-verlag.ch/_cover_media/400b/9783290109165.jpg"
 image_alt: "Correspondencia — Karl Barth & Rudolf Bultmann"
 search: true
 translationKey: "book-correspondencia-karl-barth-rudolf-bultmann"
-summary: "By Karl Barth & Rudolf Bultmann · Want to read"
-tags: ["book","to-read"]
+summary: "By Karl Barth & Rudolf Bultmann · Read"
+tags: ["book","read"]
 book_author: "Karl Barth & Rudolf Bultmann"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2020-05"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Karl Barth & Rudolf Bultmann
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2020-05
 **Added:** 2026-12-25

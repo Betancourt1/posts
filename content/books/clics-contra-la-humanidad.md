@@ -6,14 +6,16 @@ image: "https://gatopardoediciones.es/wp-content/uploads/2020/12/01_ClicsContraH
 image_alt: "Clics contra la humanidad — James Williams"
 search: true
 translationKey: "book-clics-contra-la-humanidad"
-summary: "By James Williams · Want to read"
-tags: ["book","to-read"]
+summary: "By James Williams · Read"
+tags: ["book","read"]
 book_author: "James Williams"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2023-02"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** James Williams
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2023-02
 **Added:** 2026-12-25

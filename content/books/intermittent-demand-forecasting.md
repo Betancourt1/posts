@@ -6,14 +6,16 @@ image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-cov
 image_alt: "Intermittent Demand Forecasting — John E. Boylan & Aris A. Syntetos"
 search: true
 translationKey: "book-intermittent-demand-forecasting"
-summary: "By John E. Boylan & Aris A. Syntetos · Want to read"
-tags: ["book","to-read"]
+summary: "By John E. Boylan & Aris A. Syntetos · Read"
+tags: ["book","read"]
 book_author: "John E. Boylan & Aris A. Syntetos"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2023-12"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** John E. Boylan & Aris A. Syntetos
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2023-12
 **Added:** 2026-12-25

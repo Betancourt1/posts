@@ -6,14 +6,16 @@ image: "https://books.google.com.mx/books/content?id=yVcTmVeE3j0C&printsec=front
 image_alt: "Understanding Social Networks — Charles Kadushin"
 search: true
 translationKey: "book-understanding-social-networks"
-summary: "By Charles Kadushin · Want to read"
-tags: ["book","to-read"]
+summary: "By Charles Kadushin · Read"
+tags: ["book","read"]
 book_author: "Charles Kadushin"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2026-09"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Charles Kadushin
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2026-09
 **Added:** 2026-12-25

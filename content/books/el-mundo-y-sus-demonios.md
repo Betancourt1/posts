@@ -6,14 +6,16 @@ image: "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/74/06/f6/7406
 image_alt: "El mundo y sus demonios — Carl Sagan"
 search: true
 translationKey: "book-el-mundo-y-sus-demonios"
-summary: "By Carl Sagan · Want to read"
-tags: ["book","to-read"]
+summary: "By Carl Sagan · Read"
+tags: ["book","read"]
 book_author: "Carl Sagan"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2013-03"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Carl Sagan
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2013-03
 **Added:** 2026-12-25

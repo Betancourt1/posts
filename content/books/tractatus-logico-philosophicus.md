@@ -6,14 +6,16 @@ image: "https://www.tecnos.es/imagenes/libros/grande/9788430972722-tractatus-log
 image_alt: "Tractatus Logico-Philosophicus — Ludwig Wittgenstein"
 search: true
 translationKey: "book-tractatus-logico-philosophicus"
-summary: "By Ludwig Wittgenstein · Want to read"
-tags: ["book","to-read"]
+summary: "By Ludwig Wittgenstein · Read"
+tags: ["book","read"]
 book_author: "Ludwig Wittgenstein"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2017-08"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Ludwig Wittgenstein
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2017-08
 **Added:** 2026-12-25

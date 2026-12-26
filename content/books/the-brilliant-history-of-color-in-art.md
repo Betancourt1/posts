@@ -6,14 +6,16 @@ image: "https://shop.getty.edu/cdn/shop/products/Brilliant_History_of_Color_in_A
 image_alt: "The Brilliant History of Color in Art — Victoria Finlay"
 search: true
 translationKey: "book-the-brilliant-history-of-color-in-art"
-summary: "By Victoria Finlay · Want to read"
-tags: ["book","to-read"]
+summary: "By Victoria Finlay · Read"
+tags: ["book","read"]
 book_author: "Victoria Finlay"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2023-01"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Victoria Finlay
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2023-01
 **Added:** 2026-12-25

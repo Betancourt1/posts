@@ -6,14 +6,16 @@ image: "https://www.alianzaeditorial.es/imagenes/libros/grande/9788420691404-cue
 image_alt: "Cuentos de la Alhambra — Washington Irving"
 search: true
 translationKey: "book-cuentos-de-la-alhambra"
-summary: "By Washington Irving · Want to read"
-tags: ["book","to-read"]
+summary: "By Washington Irving · Read"
+tags: ["book","read"]
 book_author: "Washington Irving"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2016-01"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Washington Irving
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2016-01
 **Added:** 2026-12-25

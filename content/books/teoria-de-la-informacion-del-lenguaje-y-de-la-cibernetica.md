@@ -6,14 +6,16 @@ image: "https://retrocomputingforum.com/uploads/default/original/2X/0/0cd3f8fe1b
 image_alt: "Teoría de la información, del lenguaje y de la cibernética — Jagjit Singh"
 search: true
 translationKey: "book-teoria-de-la-informacion-del-lenguaje-y-de-la-cibernetica"
-summary: "By Jagjit Singh · Want to read"
-tags: ["book","to-read"]
+summary: "By Jagjit Singh · Read"
+tags: ["book","read"]
 book_author: "Jagjit Singh"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2018-03"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Jagjit Singh
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2018-03
 **Added:** 2026-12-25

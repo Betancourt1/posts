@@ -6,14 +6,16 @@ image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-cov
 image_alt: "Demand Forecasting Best Practices — Nicolas Vandeput"
 search: true
 translationKey: "book-demand-forecasting-best-practices"
-summary: "By Nicolas Vandeput · Want to read"
-tags: ["book","to-read"]
+summary: "By Nicolas Vandeput · Read"
+tags: ["book","read"]
 book_author: "Nicolas Vandeput"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2023-11"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Nicolas Vandeput
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2023-11
 **Added:** 2026-12-25

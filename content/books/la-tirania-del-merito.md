@@ -6,14 +6,16 @@ image: "https://raw.githubusercontent.com/Betancourt1/posts/main/static/book-cov
 image_alt: "La tiranía del mérito — Michael J. Sandel"
 search: true
 translationKey: "book-la-tirania-del-merito"
-summary: "By Michael J. Sandel · Want to read"
-tags: ["book","to-read"]
+summary: "By Michael J. Sandel · Read"
+tags: ["book","read"]
 book_author: "Michael J. Sandel"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2020-07"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Michael J. Sandel
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2020-07
 **Added:** 2026-12-25

@@ -6,14 +6,16 @@ image: "https://i5.walmartimages.com/seo/God-Golem-Inc-A-Comment-on-Certain-Poin
 image_alt: "Dios y Golem, S. A. — Norbert Wiener"
 search: true
 translationKey: "book-dios-y-golem-s-a"
-summary: "By Norbert Wiener · Want to read"
-tags: ["book","to-read"]
+summary: "By Norbert Wiener · Read"
+tags: ["book","read"]
 book_author: "Norbert Wiener"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2016-08"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Norbert Wiener
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2016-08
 **Added:** 2026-12-25

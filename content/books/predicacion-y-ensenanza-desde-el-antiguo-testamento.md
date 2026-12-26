@@ -6,14 +6,16 @@ image: "https://static.clccolombia.com/_CLCColombia/images/products/original/455
 image_alt: "Predicación y enseñanza desde el Antiguo Testamento — Walter C. Kaiser Jr."
 search: true
 translationKey: "book-predicacion-y-ensenanza-desde-el-antiguo-testamento"
-summary: "By Walter C. Kaiser Jr. · Want to read"
-tags: ["book","to-read"]
+summary: "By Walter C. Kaiser Jr. · Read"
+tags: ["book","read"]
 book_author: "Walter C. Kaiser Jr."
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2016-01"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Walter C. Kaiser Jr.
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2016-01
 **Added:** 2026-12-25

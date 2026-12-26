@@ -6,14 +6,16 @@ image: "https://www.fcede.es/site/images/tapas/9789681661991.jpg"
 image_alt: "Física cuántica para filo-sofos — Alberto Clemente de la Torre"
 search: true
 translationKey: "book-fisica-cuantica-para-filo-sofos"
-summary: "By Alberto Clemente de la Torre · Want to read"
-tags: ["book","to-read"]
+summary: "By Alberto Clemente de la Torre · Read"
+tags: ["book","read"]
 book_author: "Alberto Clemente de la Torre"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2018-02"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Alberto Clemente de la Torre
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2018-02
 **Added:** 2026-12-25

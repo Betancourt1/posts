@@ -6,14 +6,16 @@ image: "https://imagessl7.casadellibro.com/a/l/t1/57/9788449419157.jpg"
 image_alt: "Colores — Victoria Finlay"
 search: true
 translationKey: "book-colores"
-summary: "By Victoria Finlay · Want to read"
-tags: ["book","to-read"]
+summary: "By Victoria Finlay · Read"
+tags: ["book","read"]
 book_author: "Victoria Finlay"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2020-08"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Victoria Finlay
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2020-08
 **Added:** 2026-12-25

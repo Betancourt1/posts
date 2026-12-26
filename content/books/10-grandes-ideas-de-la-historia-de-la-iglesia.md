@@ -6,14 +6,16 @@ image: "https://pictures.abebooks.com/isbn/9788482672762-us.jpg"
 image_alt: "10 grandes ideas de la historia de la iglesia — Mark Shaw"
 search: true
 translationKey: "book-10-grandes-ideas-de-la-historia-de-la-iglesia"
-summary: "By Mark Shaw · Want to read"
-tags: ["book","to-read"]
+summary: "By Mark Shaw · Read"
+tags: ["book","read"]
 book_author: "Mark Shaw"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2016-10"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Mark Shaw
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2016-10
 **Added:** 2026-12-25

@@ -6,14 +6,16 @@ image: "https://acdn-us.mitiendanube.com/stores/001/029/689/products/la-intelige
 image_alt: "La inteligencia artificial o el desafío del siglo — Éric Sadin"
 search: true
 translationKey: "book-la-inteligencia-artificial-o-el-desafio-del-siglo"
-summary: "By Éric Sadin · Want to read"
-tags: ["book","to-read"]
+summary: "By Éric Sadin · Read"
+tags: ["book","read"]
 book_author: "Éric Sadin"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2024-12"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Éric Sadin
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2024-12
 **Added:** 2026-12-25

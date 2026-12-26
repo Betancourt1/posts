@@ -6,14 +6,16 @@ image: "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9ac09057-804a-481
 image_alt: "Discusión sobre teología de la esperanza — Wolf-Dieter Marsch & Jürgen Moltmann"
 search: true
 translationKey: "book-discusion-sobre-teologia-de-la-esperanza"
-summary: "By Wolf-Dieter Marsch & Jürgen Moltmann · Want to read"
-tags: ["book","to-read"]
+summary: "By Wolf-Dieter Marsch & Jürgen Moltmann · Read"
+tags: ["book","read"]
 book_author: "Wolf-Dieter Marsch & Jürgen Moltmann"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2015-04"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Wolf-Dieter Marsch & Jürgen Moltmann
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2015-04
 **Added:** 2026-12-25

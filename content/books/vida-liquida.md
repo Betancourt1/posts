@@ -6,14 +6,14 @@ image: "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/ce/b4/9f/ceb4
 image_alt: "Vida líquida — Zygmunt Bauman"
 search: true
 translationKey: "book-vida-liquida"
-summary: "By Zygmunt Bauman · Want to read"
-tags: ["book","to-read"]
+summary: "By Zygmunt Bauman · Read"
+tags: ["book","read"]
 book_author: "Zygmunt Bauman"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Zygmunt Bauman
-**Progress:** 0%
+**Progress:** 100%
 **Added:** 2026-12-25

@@ -6,14 +6,13 @@ image: "https://i.pinimg.com/736x/b4/81/ec/b481ec0bc435e283f930f9ed81baf49c.jpg"
 image_alt: "Deseo postcapitalista — Mark Fisher"
 search: true
 translationKey: "book-deseo-postcapitalista"
-summary: "By Mark Fisher · Want to read"
-tags: ["book","to-read"]
+summary: "By Mark Fisher · Reading"
+tags: ["book","currently-reading"]
 book_author: "Mark Fisher"
-book_status: "to-read"
-book_progress: 0
+book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["currently-reading"]
 ---
 **Author:** Mark Fisher
-**Progress:** 0%
+**Progress:** not set
 **Added:** 2026-12-25

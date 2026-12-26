@@ -6,14 +6,16 @@ image: "https://cms.anagrama-ed.es/uploads/media/portadas/0001/24/1d6f47328b01fd
 image_alt: "Manifiesto contrasexual — Paul B. Preciado"
 search: true
 translationKey: "book-manifiesto-contrasexual"
-summary: "By Paul B. Preciado · Want to read"
-tags: ["book","to-read"]
+summary: "By Paul B. Preciado · Read"
+tags: ["book","read"]
 book_author: "Paul B. Preciado"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
+date_read: "2025-01"
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Paul B. Preciado
-**Progress:** 0%
+**Progress:** 100%
+**Finished:** 2025-01
 **Added:** 2026-12-25

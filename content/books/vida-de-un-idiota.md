@@ -6,14 +6,14 @@ image: "https://www.tiposinfames.com/media/img/portadas/9788413624426.jpg"
 image_alt: "Vida de un idiota — Ryūnosuke Akutagawa"
 search: true
 translationKey: "book-vida-de-un-idiota"
-summary: "By Ryūnosuke Akutagawa · Want to read"
-tags: ["book","to-read"]
+summary: "By Ryūnosuke Akutagawa · Read"
+tags: ["book","read"]
 book_author: "Ryūnosuke Akutagawa"
-book_status: "to-read"
-book_progress: 0
+book_status: "read"
+book_progress: 100
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["read"]
 ---
 **Author:** Ryūnosuke Akutagawa
-**Progress:** 0%
+**Progress:** 100%
 **Added:** 2026-12-25
