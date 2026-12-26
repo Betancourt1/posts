@@ -16,7 +16,7 @@ additional_authors: ["Fernando Savater"]
 rating: 4
 date_read: 2018-10-18
 date_added: 2025-12-30
-bookshelves: ["aforismos", "ensayo"]
+bookshelves: ["aforismos","ensayo","filosofía-contemporánea","filosofía","literatura"]
 publication_year: 1980
 publisher: "Alianza Editorial"
 binding: "Paperback"

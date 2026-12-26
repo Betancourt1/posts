@@ -15,7 +15,7 @@ image_alt: "Kubernetes: Up & Running — Kelsey Hightower"
 additional_authors: ["Brendan Burns", "Joe Beda"]
 date_read: 2025-12-19
 date_added: 2025-12-09
-bookshelves: ["libro-técnico", "tecnología"]
+bookshelves: ["libro-técnico","tecnología","infraestructura"]
 publication_year: 2016
 publisher: "O'Reilly"
 binding: "Paperback"

@@ -12,7 +12,7 @@ book_author: "Michael Rescorla"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","probabilidad","matemáticas","estadística-bayesiana","filosofía-de-la-mente","filosofía","cognición","psicología"]
 ---
 **Author:** Michael Rescorla
 **Progress:** 0%

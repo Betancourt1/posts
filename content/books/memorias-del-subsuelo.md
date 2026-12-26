@@ -16,7 +16,7 @@ additional_authors: ["Rafael Cañete"]
 rating: 5
 date_read: 2018-05-12
 date_added: 2025-12-30
-bookshelves: ["novelas"]
+bookshelves: ["novelas","literatura"]
 publication_year: 1864
 publisher: "Losada"
 binding: "Paperback"

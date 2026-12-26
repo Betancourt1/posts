@@ -9,7 +9,7 @@ binding: "Paperback"
 book_author: "Eva Illouz"
 book_progress: "20"
 book_status: "currently-reading"
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","sociología","ciencias-sociales","capitalismo","economía","emociones","psicología"]
 date_added: "2026-01-04"
 goodreads_id: "1088620"
 goodreads_url: "https://www.goodreads.com/book/show/1088620"

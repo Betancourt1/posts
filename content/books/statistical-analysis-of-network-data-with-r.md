@@ -12,7 +12,7 @@ book_author: "Eric D. Kolaczyk & Gábor Csárdi"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estadística","matemáticas","ciencia-de-redes","ciencias","programación","tecnología","análisis-de-redes-sociales","ciencias-sociales","libro-técnico"]
 ---
 **Author:** Eric D. Kolaczyk & Gábor Csárdi
 **Progress:** 0%

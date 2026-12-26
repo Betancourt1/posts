@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2026-01"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","escritura","literatura","creatividad","arte","ensayo"]
 ---
 **Author:** Valeria Mata
 **Progress:** 100%

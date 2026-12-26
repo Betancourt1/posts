@@ -15,7 +15,7 @@ image_alt: "Team Topologies: Organizing Business and Technology Teams for Fast F
 additional_authors: ["Manuel Pais"]
 date_read: 2025-12-20
 date_added: 2025-12-09
-bookshelves: ["ensayo", "tecnología"]
+bookshelves: ["ensayo","tecnología","ingeniería-de-software","organizaciones","economía","libro-técnico"]
 publication_year: 2019
 publisher: "It Revolution Press"
 binding: "ebook"

@@ -12,7 +12,7 @@ book_author: "Nancy Fraser"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía-política","filosofía","desigualdad","ciencias-sociales","derechos-humanos","política"]
 ---
 **Author:** Nancy Fraser
 **Progress:** 0%

@@ -12,7 +12,7 @@ book_author: "Carlos Madrid Casado"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","física","ciencias","cosmología","filosofía-de-la-ciencia","filosofía"]
 ---
 **Author:** Carlos Madrid Casado
 **Progress:** 0%

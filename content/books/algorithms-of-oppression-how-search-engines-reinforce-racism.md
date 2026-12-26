@@ -13,7 +13,7 @@ goodreads_url: "https://www.goodreads.com/book/show/34762552"
 image: "https://covers.openlibrary.org/b/isbn/9781479837243-L.jpg?default=false"
 image_alt: "Algorithms of Oppression: How Search Engines Reinforce Racism — Safiya Umoja Noble"
 date_added: 2025-02-17
-bookshelves: ["to-read"]
+bookshelves: ["to-read","cultura-digital","tecnología","ética-tecnológica"]
 publication_year: 2018
 publisher: "NYU Press"
 binding: "Paperback"

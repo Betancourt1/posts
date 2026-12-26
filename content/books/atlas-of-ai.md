@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2025-10"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","inteligencia-artificial","tecnología","ética-tecnológica","ensayo"]
 ---
 **Author:** Kate Crawford
 **Progress:** 100%

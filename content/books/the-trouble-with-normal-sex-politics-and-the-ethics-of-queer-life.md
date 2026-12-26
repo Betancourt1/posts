@@ -13,7 +13,7 @@ goodreads_url: "https://www.goodreads.com/book/show/219843"
 image: "https://covers.openlibrary.org/b/isbn/9780674004412-L.jpg?default=false"
 image_alt: "The Trouble with Normal: Sex, Politics, and the Ethics of Queer Life — Michael   Warner"
 date_added: 2026-01-26
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estudios-de-género","ciencias-sociales","teoría-queer","política"]
 publication_year: 1999
 publisher: "Harvard University Press"
 binding: "Paperback"

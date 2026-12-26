@@ -21,6 +21,7 @@ publisher: "Schocken"
 binding: "Paperback"
 pages: 144
 isbn13: "9780805212662"
+bookshelves: ["correspondencia","diarios-y-cartas","literatura"]
 ---
 **Author:** Franz Kafka
 **Additional contributors:** Ernst Kaiser, Eithne Wilkins, Tom McCarthy

@@ -16,7 +16,7 @@ additional_authors: ["Jaime Zulaika"]
 rating: 5
 date_read: 2022-10-30
 date_added: 2025-02-21
-bookshelves: ["ensayo"]
+bookshelves: ["ensayo","memorias","literatura"]
 publication_year: 2008
 publisher: "Anagrama"
 binding: "Paperback"

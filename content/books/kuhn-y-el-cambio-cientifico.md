@@ -12,7 +12,7 @@ book_author: "Ana Rosa Pérez Ransanz"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","historia-de-la-ciencia","ciencias","filosofía-de-la-ciencia","filosofía","epistemología"]
 ---
 **Author:** Ana Rosa Pérez Ransanz
 **Progress:** 0%

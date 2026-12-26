@@ -16,7 +16,7 @@ additional_authors: ["F.W. Gehring", "Sheldon Axler"]
 rating: 5
 date_read: 2025-11-17
 date_added: 2025-02-17
-bookshelves: ["matemáticas"]
+bookshelves: ["matemáticas","teoría-de-grafos","libro-técnico"]
 publication_year: 1998
 publisher: "Springer"
 binding: "Paperback"

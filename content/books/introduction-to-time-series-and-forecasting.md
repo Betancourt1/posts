@@ -12,7 +12,7 @@ book_author: "Peter J. Brockwell & Richard A. Davis"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estadística","matemáticas","series-de-tiempo","pronósticos","economía","libro-técnico"]
 ---
 **Author:** Peter J. Brockwell & Richard A. Davis
 **Progress:** 0%

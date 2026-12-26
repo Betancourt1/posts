@@ -12,7 +12,7 @@ book_author: "Shoshana Zuboff"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","cultura-digital","tecnología","privacidad","ética-tecnológica","capitalismo","economía"]
 ---
 **Author:** Shoshana Zuboff
 **Progress:** 0%

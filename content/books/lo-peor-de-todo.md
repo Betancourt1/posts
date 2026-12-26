@@ -20,6 +20,7 @@ publisher: "Schoenhofsforeign Books Inc"
 binding: "Paperback"
 pages: 127
 isbn13: "9788401423536"
+bookshelves: ["novelas","literatura"]
 ---
 **Author:** Ray Loriga
 **Status:** Read

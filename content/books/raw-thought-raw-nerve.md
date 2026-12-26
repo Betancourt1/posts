@@ -11,7 +11,7 @@ tags: ["book","currently-reading"]
 book_author: "Aaron Swartz"
 book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","cultura-digital","tecnología","política","ensayo"]
 ---
 **Author:** Aaron Swartz
 **Progress:** not set

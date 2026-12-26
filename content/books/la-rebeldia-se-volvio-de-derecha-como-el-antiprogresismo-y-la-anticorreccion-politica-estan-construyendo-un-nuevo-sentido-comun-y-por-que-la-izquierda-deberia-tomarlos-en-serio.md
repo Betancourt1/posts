@@ -15,7 +15,7 @@ image_alt: "¿La rebeldía se volvió de derecha?: cómo el antiprogresismo y la
 rating: 3
 date_read: 2025-06-03
 date_added: 2025-02-21
-bookshelves: ["ciencias-sociales", "ensayo"]
+bookshelves: ["ciencias-sociales","ensayo","democracia","política"]
 publication_year: 2021
 publisher: "Siglo XXI Editores"
 binding: "Kindle Edition"

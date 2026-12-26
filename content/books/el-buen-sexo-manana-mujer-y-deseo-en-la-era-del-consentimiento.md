@@ -19,6 +19,7 @@ publication_year: 2021
 publisher: "Alpha Decay"
 binding: "Paperback"
 pages: 176
+bookshelves: ["estudios-de-género","ciencias-sociales"]
 ---
 **Author:** Katherine Angel
 **Status:** Read

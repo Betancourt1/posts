@@ -12,7 +12,7 @@ book_author: "Richard M. Cyert & James G. March"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","organizaciones","economía","toma-de-decisiones","psicología"]
 ---
 **Author:** Richard M. Cyert & James G. March
 **Progress:** 0%

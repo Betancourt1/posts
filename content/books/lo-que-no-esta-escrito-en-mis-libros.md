@@ -12,7 +12,7 @@ book_author: "Viktor Frankl"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","psicoterapia","psicología","memorias","literatura"]
 ---
 **Author:** Viktor Frankl
 **Progress:** 0%

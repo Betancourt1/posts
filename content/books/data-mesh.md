@@ -12,7 +12,7 @@ book_author: "Zhamak Dehghani"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","ingeniería-de-datos","tecnología","gobierno-de-datos","libro-técnico"]
 ---
 **Author:** Zhamak Dehghani
 **Progress:** 0%

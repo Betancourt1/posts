@@ -16,7 +16,7 @@ additional_authors: ["Gregory G. Colomb", "Joseph M. Williams"]
 rating: 5
 date_read: 2025-07-01
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","investigación-social","escritura","literatura","metodología-de-investigación","educación"]
 publication_year: 1995
 publisher: "University of Chicago Press"
 binding: "Paperback"

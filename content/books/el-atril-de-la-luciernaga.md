@@ -15,7 +15,7 @@ image_alt: "El atril de la luciérnaga — Marco Ángel"
 rating: 5
 date_read: 2025-08-13
 date_added: 2025-07-20
-bookshelves: ["aforismos"]
+bookshelves: ["aforismos","literatura"]
 publication_year: 2011
 publisher: "Ediciones Arlequín"
 binding: "Paperback"

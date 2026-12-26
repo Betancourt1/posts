@@ -20,6 +20,7 @@ publisher: "O'Reilly Media"
 binding: "Kindle Edition"
 pages: 422
 isbn13: "9781491916872"
+bookshelves: ["ciencia-de-datos","tecnología","gobierno-de-datos","organizaciones","economía"]
 ---
 **Author:** Carl  Anderson
 **Status:** Read

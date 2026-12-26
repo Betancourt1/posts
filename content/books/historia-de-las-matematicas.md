@@ -12,7 +12,7 @@ book_author: "Jean-Paul Collette"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","matemáticas","historia-de-la-ciencia","ciencias","historia"]
 ---
 **Author:** Jean-Paul Collette
 **Progress:** 0%

@@ -15,7 +15,7 @@ image_alt: "On Bullshit — Harry G. Frankfurt"
 rating: 5
 date_read: 2019-11-17
 date_added: 2025-12-30
-bookshelves: ["ensayo", "ciencias-sociales"]
+bookshelves: ["ensayo","ciencias-sociales","filosofía-del-lenguaje","filosofía"]
 publication_year: 2005
 publisher: "Princeton University Press"
 binding: "Hardcover"

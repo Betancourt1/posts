@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2024-12"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","inteligencia-artificial","tecnología","ética-tecnológica"]
 ---
 **Author:** Éric Sadin
 **Progress:** 100%

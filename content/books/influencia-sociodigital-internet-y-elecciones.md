@@ -12,7 +12,7 @@ book_author: "Julián Atilano Morales"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","cultura-digital","tecnología","comunicación","ciencias-sociales","democracia","política"]
 ---
 **Author:** Julián Atilano Morales
 **Progress:** 0%

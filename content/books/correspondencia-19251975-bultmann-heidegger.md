@@ -12,7 +12,7 @@ book_author: "Rudolf Bultmann & Martin Heidegger"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","correspondencia","diarios-y-cartas","teología","religión"]
 ---
 **Author:** Rudolf Bultmann & Martin Heidegger
 **Progress:** 0%

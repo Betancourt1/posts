@@ -12,7 +12,7 @@ book_author: "Jeremy Adamson"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","ciencia-de-datos","tecnología"]
 ---
 **Author:** Jeremy Adamson
 **Progress:** 0%

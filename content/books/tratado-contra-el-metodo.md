@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2017-12"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","filosofía-de-la-ciencia","filosofía","epistemología"]
 ---
 **Author:** Paul Feyerabend
 **Progress:** 100%

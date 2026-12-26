@@ -12,7 +12,7 @@ book_author: "Jinhu Lü, Xinghuo Yu, Guanrong Chen & Wenwu Yu"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","complejidad","ciencias","ciencia-de-redes","libro-técnico"]
 ---
 **Author:** Jinhu Lü, Xinghuo Yu, Guanrong Chen & Wenwu Yu
 **Progress:** 0%

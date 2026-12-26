@@ -12,7 +12,7 @@ book_author: "Román Gubern"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","cultura-digital","tecnología","estudios-culturales","ciencias-sociales","comunicación"]
 ---
 **Author:** Román Gubern
 **Progress:** 0%

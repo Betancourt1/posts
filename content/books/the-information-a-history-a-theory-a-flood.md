@@ -12,7 +12,7 @@ book_author: "James Gleick"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","teoría-de-la-información","ciencias","historia-de-la-tecnología","tecnología","historia-cultural","historia"]
 ---
 **Author:** James Gleick
 **Progress:** 0%

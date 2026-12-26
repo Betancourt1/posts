@@ -15,7 +15,7 @@ image_alt: "Capitalist Realism: Is There No Alternative? — Mark Fisher"
 rating: 5
 date_read: 2025-03-31
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","anticapitalismo","política","capitalismo","economía","ensayo"]
 publication_year: 2009
 publisher: "Zero Books"
 binding: "Paperback"

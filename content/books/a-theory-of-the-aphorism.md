@@ -11,7 +11,7 @@ tags: ["book","currently-reading"]
 book_author: "Andrew Hui"
 book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","crítica-literaria","literatura"]
 ---
 **Author:** Andrew Hui
 **Progress:** not set

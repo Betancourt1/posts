@@ -15,7 +15,7 @@ image_alt: "Fragments of an Anarchist Anthropology (Paradigm) — David Graeber"
 rating: 5
 date_read: 2023-08-31
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","antropología","anarquismo","política","ensayo"]
 publication_year: 2004
 publisher: "Prickly Paradigm Press"
 binding: "Paperback"

@@ -12,7 +12,7 @@ book_author: "Tania Rodríguez Salazar & Zeyda Rodríguez Morales"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","sociología","ciencias-sociales","emociones","psicología"]
 ---
 **Author:** Tania Rodríguez Salazar & Zeyda Rodríguez Morales
 **Progress:** 0%

@@ -12,7 +12,7 @@ book_author: "Andrés Lema-Hincapié"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía-de-la-religión","filosofía","teología","religión","estudios-bíblicos"]
 ---
 **Author:** Andrés Lema-Hincapié
 **Progress:** 0%

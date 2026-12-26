@@ -15,7 +15,7 @@ image_alt: "QP (éramos nosotros) — Power Paola"
 rating: 5
 date_read: 2026-04-20
 date_added: 2026-03-22
-bookshelves: ["comic"]
+bookshelves: ["comic","novela-gráfica","literatura"]
 publication_year: 2014
 publisher: "RIL editores"
 binding: "Kindle Edition"

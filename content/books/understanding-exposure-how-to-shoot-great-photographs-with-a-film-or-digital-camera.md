@@ -9,7 +9,7 @@ binding: "Paperback"
 book_author: "Bryan Peterson"
 book_progress: "33"
 book_status: "currently-reading"
-bookshelves: ["libro-técnico", "fotografía", "currently-reading"]
+bookshelves: ["libro-técnico","fotografía","currently-reading","arte"]
 date_added: "2025-06-24"
 goodreads_id: "142239"
 goodreads_url: "https://www.goodreads.com/book/show/142239"

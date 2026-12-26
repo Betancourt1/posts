@@ -12,7 +12,7 @@ book_author: "Roger Bartra"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","inteligencia-artificial","tecnología","filosofía-de-la-mente","filosofía","antropología","ciencias-sociales"]
 ---
 **Author:** Roger Bartra
 **Progress:** 0%

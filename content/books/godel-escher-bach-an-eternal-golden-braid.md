@@ -15,7 +15,7 @@ image_alt: "Gödel, Escher, Bach: An Eternal Golden Braid — Douglas R. Hofstad
 rating: 5
 date_read: 2016-05-06
 date_added: 2025-12-09
-bookshelves: ["ensayo", "ciencias-sociales", "matemáticas", "tecnología"]
+bookshelves: ["ensayo","ciencias-sociales","matemáticas","tecnología","fundamentos-de-las-matemáticas","lógica","filosofía","filosofía-de-la-mente"]
 publication_year: 1979
 publisher: "Basic Books"
 binding: "Paperback"

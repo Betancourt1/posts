@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2016-08"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","cibernética","ciencias","filosofía-de-la-tecnología","filosofía","ciencia-y-religión","religión"]
 ---
 **Author:** Norbert Wiener
 **Progress:** 100%

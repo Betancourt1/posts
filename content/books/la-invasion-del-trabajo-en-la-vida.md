@@ -13,7 +13,7 @@ goodreads_url: "https://www.goodreads.com/book/show/27801606"
 image: "https://images-na.ssl-images-amazon.com/images/P/9788483199831.01.LZZZZZZZ.jpg"
 image_alt: "La invasión del trabajo en la vida — Juan José Castillo"
 date_added: 2025-02-17
-bookshelves: ["to-read"]
+bookshelves: ["to-read","sociología","ciencias-sociales","sociología-del-trabajo"]
 publication_year: 2015
 publisher: "Los libros de la catarata"
 binding: "Paperback"

@@ -15,7 +15,7 @@ image_alt: "No seas tú mismo. Apuntes sobre una generación fatigada — Eudald
 rating: 4
 date_read: 2024-12-01
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","sociología","sociología-del-trabajo","ensayo"]
 publication_year: 2021
 publisher: "Paidós"
 binding: "Paperback"

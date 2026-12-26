@@ -12,7 +12,7 @@ book_author: "Rhiannon Beaubien & Rosie Leizrowice"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","matemáticas","teoría-de-sistemas","ciencias"]
 ---
 **Author:** Rhiannon Beaubien & Rosie Leizrowice
 **Progress:** 0%

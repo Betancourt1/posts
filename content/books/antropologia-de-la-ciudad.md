@@ -12,7 +12,7 @@ book_author: "Lluís Duch"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","urbanismo","transporte-urbanismo-y-logística","antropología","ciencias-sociales"]
 ---
 **Author:** Lluís Duch
 **Progress:** 0%

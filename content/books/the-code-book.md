@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2022-11"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","seguridad-informática","tecnología","criptografía","historia-de-la-tecnología"]
 ---
 **Author:** Simon Singh
 **Progress:** 100%

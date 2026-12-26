@@ -11,7 +11,7 @@ tags: ["book","currently-reading"]
 book_author: "Mark Fisher"
 book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","anticapitalismo","política","capitalismo","economía"]
 ---
 **Author:** Mark Fisher
 **Progress:** not set

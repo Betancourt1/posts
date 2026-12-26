@@ -12,7 +12,7 @@ book_author: "Ignacio Manuel Altamirano"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","diarios","diarios-y-cartas","historia-de-méxico","historia"]
 ---
 **Author:** Ignacio Manuel Altamirano
 **Progress:** 0%

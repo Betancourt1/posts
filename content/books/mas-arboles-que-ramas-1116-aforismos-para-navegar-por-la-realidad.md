@@ -15,7 +15,7 @@ image_alt: "Más árboles que ramas. 1116 aforismos para navegar por la realidad
 rating: 5
 date_read: 2023-04-01
 date_added: 2025-02-17
-bookshelves: ["aforismos"]
+bookshelves: ["aforismos","literatura"]
 publication_year: 2012
 publisher: "Tusquets Editores"
 binding: "Paperback"

@@ -15,7 +15,7 @@ image_alt: "Ghosts of My Life: Writings on Depression, Hauntology and Lost Futur
 rating: 5
 date_read: 2025-02-05
 date_added: 2025-06-03
-bookshelves: ["ensayo"]
+bookshelves: ["ensayo","estudios-culturales","ciencias-sociales"]
 publication_year: 2014
 publisher: "Zer0 Books"
 binding: "Paperback"

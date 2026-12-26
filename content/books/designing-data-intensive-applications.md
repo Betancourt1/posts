@@ -9,7 +9,7 @@ binding: "ebook"
 book_author: "Martin Kleppmann"
 book_progress: "50"
 book_status: "currently-reading"
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","ingeniería-de-datos","tecnología","ingeniería-de-software","libro-técnico"]
 date_added: "2025-12-30"
 goodreads_id: "23463279"
 goodreads_url: "https://www.goodreads.com/book/show/23463279"

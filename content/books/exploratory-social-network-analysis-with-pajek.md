@@ -12,7 +12,7 @@ book_author: "Wouter de Nooy, Andrej Mrvar & Vladimir Batagelj"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","análisis-de-redes-sociales","ciencias-sociales","investigación-social","libro-técnico"]
 ---
 **Author:** Wouter de Nooy, Andrej Mrvar & Vladimir Batagelj
 **Progress:** 0%

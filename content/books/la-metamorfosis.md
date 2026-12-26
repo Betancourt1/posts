@@ -20,6 +20,7 @@ publisher: "Agebe"
 binding: "Paperback"
 pages: 125
 isbn13: "9789871165070"
+bookshelves: ["novelas","literatura"]
 ---
 **Author:** Franz Kafka
 **Status:** Read

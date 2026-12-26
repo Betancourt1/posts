@@ -12,7 +12,7 @@ book_author: "Stephen Holmes & Cass R. Sunstein"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía-política","filosofía","teoría-política","política","democracia","derechos-humanos"]
 ---
 **Author:** Stephen Holmes & Cass R. Sunstein
 **Progress:** 0%

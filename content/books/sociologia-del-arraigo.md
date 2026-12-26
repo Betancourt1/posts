@@ -12,7 +12,7 @@ book_author: "Enrique del Acebo Ibáñez"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","sociología","ciencias-sociales"]
 ---
 **Author:** Enrique del Acebo Ibáñez
 **Progress:** 0%

@@ -20,6 +20,7 @@ publisher: "Drakontos"
 binding: "Mass Market Paperback"
 pages: 212
 isbn13: "9788484327899"
+bookshelves: ["física","ciencias","cosmología","divulgación-científica"]
 ---
 **Author:** Stephen W. Hawking
 **Status:** Read

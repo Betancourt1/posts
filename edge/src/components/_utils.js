@@ -97,6 +97,8 @@ export function normalizeBookshelves(value) {
 }
 
 export function formatShelfLabel(slug) {
+  if (slug === "comic") return "Cómic";
+  if (slug === "transporte-urbanismo-y-logística") return "Transporte, urbanismo y logística";
   const clean = String(slug || "").trim().replace(/[-_]+/g, " ");
   if (!clean) return "";
   return clean.charAt(0).toLocaleUpperCase("es") + clean.slice(1);

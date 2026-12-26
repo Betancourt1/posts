@@ -15,7 +15,7 @@ image_alt: "Data Science for Supply Chain Forecast — Nicolas Vandeput"
 rating: 4
 date_read: 2024-08-01
 date_added: 2025-02-21
-bookshelves: ["libro-técnico", "matemáticas", "tecnología"]
+bookshelves: ["libro-técnico","matemáticas","tecnología","logística","transporte-urbanismo-y-logística","series-de-tiempo","ciencia-de-datos","pronósticos","economía"]
 publication_year: 2018
 publisher: "Independently published"
 binding: "Paperback"

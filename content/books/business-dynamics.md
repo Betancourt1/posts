@@ -12,7 +12,7 @@ book_author: "John D. Sterman"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","modelación-matemática","matemáticas","complejidad","ciencias","teoría-de-sistemas"]
 ---
 **Author:** John D. Sterman
 **Progress:** 0%

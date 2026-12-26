@@ -9,7 +9,7 @@ binding: "Hardcover"
 book_author: "Sherry Turkle"
 book_progress: "100"
 book_status: "read"
-bookshelves: ["currently-reading", "ciencias-sociales", "tecnología"]
+bookshelves: ["currently-reading","ciencias-sociales","tecnología","cultura-digital","sociología"]
 date_added: "2025-02-17"
 goodreads_id: "8694125"
 goodreads_url: "https://www.goodreads.com/book/show/8694125"

@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2022-12"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","teoría-de-números","matemáticas","criptografía","tecnología"]
 ---
 **Author:** Sarah Flannery & David Flannery
 **Progress:** 100%

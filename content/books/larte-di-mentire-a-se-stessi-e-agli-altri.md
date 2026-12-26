@@ -15,7 +15,7 @@ image_alt: "L'arte di mentire a se stessi e agli altri — Giorgio Nardone"
 rating: 4
 date_read: 2021-09-16
 date_added: 2025-12-30
-bookshelves: ["ciencias-sociales", "ensayo"]
+bookshelves: ["ciencias-sociales","ensayo","toma-de-decisiones","psicología"]
 publication_year: 2014
 publisher: "Ponte alle Grazie"
 binding: "Paperback"

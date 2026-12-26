@@ -20,6 +20,7 @@ publisher: "Debolsillo"
 binding: "Paperback"
 pages: 123
 isbn13: "9786073119375"
+bookshelves: ["aforismos","literatura"]
 ---
 **Author:** Franz Kafka
 **Status:** Read

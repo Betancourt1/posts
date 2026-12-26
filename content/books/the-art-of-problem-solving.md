@@ -12,7 +12,7 @@ book_author: "Russell L. Ackoff"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","teoría-de-sistemas","ciencias","toma-de-decisiones","psicología"]
 ---
 **Author:** Russell L. Ackoff
 **Progress:** 0%

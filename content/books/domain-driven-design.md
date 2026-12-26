@@ -12,7 +12,7 @@ book_author: "Eric Evans"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","ingeniería-de-software","tecnología","libro-técnico"]
 ---
 **Author:** Eric Evans
 **Progress:** 0%

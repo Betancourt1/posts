@@ -15,7 +15,7 @@ image_alt: "Diarios indios — Chantal Maillard"
 rating: 3
 date_read: 2022-01-17
 date_added: 2025-12-30
-bookshelves: ["aforismos", "diarios-y-cartas"]
+bookshelves: ["aforismos","diarios-y-cartas","diarios","literatura"]
 publication_year: 2005
 publisher: "Pre-Textos"
 binding: "Paperback"

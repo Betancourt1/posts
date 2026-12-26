@@ -12,7 +12,7 @@ book_author: "Guy Rozat Dupeyron"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","historia-de-méxico","historia","historia-de-américa-latina"]
 ---
 **Author:** Guy Rozat Dupeyron
 **Progress:** 0%

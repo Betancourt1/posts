@@ -21,6 +21,7 @@ publisher: "Kairós"
 binding: "Paperback"
 pages: 298
 isbn13: "9788472451728"
+bookshelves: ["física","ciencias","mecánica-cuántica","ciencia-y-religión","religión"]
 ---
 **Author:** Ken Wilber
 **Additional contributors:** Pedro de Casso García

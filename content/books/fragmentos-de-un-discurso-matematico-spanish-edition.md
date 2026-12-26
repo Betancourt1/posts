@@ -15,7 +15,7 @@ image_alt: "Fragmentos de un discurso matemático (Spanish Edition) — Pablo Am
 rating: 5
 date_read: 2021-01-16
 date_added: 2025-12-30
-bookshelves: ["matemáticas", "ensayo"]
+bookshelves: ["matemáticas","ensayo","fundamentos-de-las-matemáticas","divulgación-científica","ciencias"]
 publication_year: 2007
 publisher: "Fondo de Cultura Económica"
 binding: "Paperback"

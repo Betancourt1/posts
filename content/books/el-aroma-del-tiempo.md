@@ -12,7 +12,7 @@ book_author: "Byung-Chul Han"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía-contemporánea","filosofía","ensayo"]
 ---
 **Author:** Byung-Chul Han
 **Progress:** 0%

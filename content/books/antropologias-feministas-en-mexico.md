@@ -12,7 +12,7 @@ book_author: "Lina Rosa Berrio Palomo, Martha Patricia Castañeda Salgado, Mary 
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","antropología","ciencias-sociales","etnografía","estudios-de-género","feminismo","política"]
 ---
 **Author:** Lina Rosa Berrio Palomo, Martha Patricia Castañeda Salgado, Mary R. Goldsmith Connelly, Marisa G. Ruiz-Trejo, Monserrat Salas Valenzuela & Laura R. Valladares de la Cruz
 **Progress:** 0%

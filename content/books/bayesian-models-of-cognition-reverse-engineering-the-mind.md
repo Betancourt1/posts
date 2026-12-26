@@ -12,7 +12,7 @@ book_author: "Thomas L. Griffiths, Nick Chater & Joshua B. Tenenbaum"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","probabilidad","matemáticas","estadística-bayesiana","cognición","psicología"]
 ---
 **Author:** Thomas L. Griffiths, Nick Chater & Joshua B. Tenenbaum
 **Progress:** 0%

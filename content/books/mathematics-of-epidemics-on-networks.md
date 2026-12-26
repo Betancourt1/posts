@@ -12,7 +12,7 @@ book_author: "István Z. Kiss, Joel C. Miller & Péter L. Simon"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","modelación-matemática","matemáticas","ciencia-de-redes","ciencias","libro-técnico"]
 ---
 **Author:** István Z. Kiss, Joel C. Miller & Péter L. Simon
 **Progress:** 0%

@@ -14,7 +14,7 @@ image: "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/85/65/db/8565
 image_alt: "Sapiens: A Brief History of Humankind — Yuval Noah Harari"
 date_read: 2018-12-16
 date_added: 2025-12-30
-bookshelves: ["ensayo", "ciencias-sociales"]
+bookshelves: ["ensayo","ciencias-sociales","antropología","historia-global","historia"]
 publication_year: 2011
 publisher: "Vintage"
 binding: "Paperback"

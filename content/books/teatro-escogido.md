@@ -12,7 +12,7 @@ book_author: "Pedro Calderón de la Barca"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","teatro","literatura"]
 ---
 **Author:** Pedro Calderón de la Barca
 **Progress:** 0%

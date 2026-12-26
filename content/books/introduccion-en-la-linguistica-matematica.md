@@ -12,7 +12,7 @@ book_author: "Solomon Marcus, Edmond Nicolau & Sorin Stati"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","lingüística","lingüística-matemática"]
 ---
 **Author:** Solomon Marcus, Edmond Nicolau & Sorin Stati
 **Progress:** 0%

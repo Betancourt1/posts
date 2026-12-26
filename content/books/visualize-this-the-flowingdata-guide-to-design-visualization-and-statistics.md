@@ -13,7 +13,7 @@ goodreads_url: "https://www.goodreads.com/book/show/11054622"
 image: "https://covers.openlibrary.org/b/isbn/9780470944882-L.jpg?default=false"
 image_alt: "Visualize This: The FlowingData Guide to Design, Visualization, and Statistics — Nathan Yau"
 date_added: 2025-02-17
-bookshelves: ["to-read"]
+bookshelves: ["to-read","infografía","visualización-de-datos","ciencia-de-datos","tecnología"]
 publication_year: 2011
 publisher: "WILEY"
 binding: "Paperback"

@@ -15,7 +15,7 @@ image_alt: "Teoría de Galois — Felipe Zaldívar"
 rating: 5
 date_read: 2021-12-17
 date_added: 2025-12-30
-bookshelves: ["matemáticas", "libro-técnico"]
+bookshelves: ["matemáticas","libro-técnico","álgebra"]
 publication_year: 1996
 publisher: "Antrophos"
 binding: "Paperback"

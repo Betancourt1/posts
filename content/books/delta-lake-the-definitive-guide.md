@@ -12,7 +12,7 @@ book_author: "Denny Lee, Tristen Wentling, Scott Haines & Prashanth Babu"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","ingeniería-de-datos","tecnología","libro-técnico"]
 ---
 **Author:** Denny Lee, Tristen Wentling, Scott Haines & Prashanth Babu
 **Progress:** 0%

@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2025-04"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","transporte","transporte-urbanismo-y-logística","logística"]
 ---
 **Author:** Jean-Paul Rodrigue, Claude Comtois & Brian Slack
 **Progress:** 100%

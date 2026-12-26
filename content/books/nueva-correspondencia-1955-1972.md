@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2026-10"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","correspondencia","diarios-y-cartas","literatura"]
 ---
 **Author:** Alejandra Pizarnik
 **Progress:** 100%

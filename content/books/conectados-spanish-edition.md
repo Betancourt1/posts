@@ -15,7 +15,7 @@ image_alt: "Conectados (Spanish Edition) — Nicholas A. Christakis"
 rating: 5
 date_read: 2022-12-16
 date_added: 2025-12-30
-bookshelves: ["ciencias-sociales", "ensayo", "libro-técnico"]
+bookshelves: ["ciencias-sociales","ensayo","libro-técnico","análisis-de-redes-sociales","sociología"]
 publication_year: 2008
 publisher: "Taurus"
 binding: "Paperback"

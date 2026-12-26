@@ -16,7 +16,7 @@ additional_authors: ["W.S. Merwin"]
 rating: 5
 date_read: 2025-06-23
 date_added: 2025-06-23
-bookshelves: ["aforismos"]
+bookshelves: ["aforismos","literatura"]
 publication_year: 1943
 publisher: "Copper Canyon Press"
 binding: "Paperback"

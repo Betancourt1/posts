@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2016-09"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","teología","religión","cristianismo","biografía","literatura"]
 ---
 **Author:** Martin E. Marty
 **Progress:** 100%

@@ -12,7 +12,7 @@ book_author: "A. A. Anderson"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estudios-bíblicos","religión","antiguo-testamento"]
 ---
 **Author:** A. A. Anderson
 **Progress:** 0%

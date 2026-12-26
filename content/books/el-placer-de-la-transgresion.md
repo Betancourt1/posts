@@ -16,7 +16,7 @@ additional_authors: ["Florencia Ferre"]
 rating: 5
 date_read: 2026-03-22
 date_added: 2025-12-24
-bookshelves: ["ensayo", "ciencias-sociales"]
+bookshelves: ["ensayo","ciencias-sociales","psicoanálisis","psicología"]
 publication_year: 2017
 publisher: "Ediciones Godot"
 binding: "Kindle Edition"

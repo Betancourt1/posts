@@ -13,7 +13,7 @@ goodreads_url: "https://www.goodreads.com/book/show/225665"
 image: "https://covers.openlibrary.org/b/isbn/9780844659992-L.jpg?default=false"
 image_alt: "The Tacit Dimension — Michael Polanyi"
 date_added: 2025-04-15
-bookshelves: ["to-read"]
+bookshelves: ["to-read","epistemología","filosofía","cognición","psicología"]
 publication_year: 1966
 publisher: "Peter Smith Pub Inc"
 binding: "Hardcover"

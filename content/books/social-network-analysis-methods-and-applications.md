@@ -12,7 +12,7 @@ book_author: "Stanley Wasserman & Katherine Faust"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","análisis-de-redes-sociales","ciencias-sociales","libro-técnico"]
 ---
 **Author:** Stanley Wasserman & Katherine Faust
 **Progress:** 0%

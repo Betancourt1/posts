@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2022-02"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","estudios-culturales","ciencias-sociales","historia-cultural","historia","música","arte"]
 ---
 **Author:** Phil Strongman
 **Progress:** 100%

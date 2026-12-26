@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2023-10"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","sociolingüística","lingüística","ensayo"]
 ---
 **Author:** Yásnaya Elena Aguilar Gil
 **Progress:** 100%

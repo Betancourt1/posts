@@ -20,6 +20,7 @@ publisher: "Open University Press"
 binding: "Paperback"
 pages: 266
 isbn13: "9780335201099"
+bookshelves: ["filosofía-de-la-ciencia","filosofía","epistemología"]
 ---
 **Author:** Alan F. Chalmers
 **Status:** Read

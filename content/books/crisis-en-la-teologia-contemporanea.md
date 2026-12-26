@@ -12,7 +12,7 @@ book_author: "Carlos Jiménez"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","teología","religión","cristianismo"]
 ---
 **Author:** Carlos Jiménez
 **Progress:** 0%

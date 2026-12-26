@@ -14,7 +14,7 @@ image: "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/c1/40/e3/c140
 image_alt: "The Art of Insight : How Great Visualization Designers Think — Alberto Cairo"
 additional_authors: ["Alyssa Flowers"]
 date_added: 2025-02-17
-bookshelves: ["currently-reading", "matemáticas", "visualización-de-datos", "libro-técnico"]
+bookshelves: ["currently-reading","matemáticas","visualización-de-datos","libro-técnico","infografía","diseño-de-información","diseño"]
 publication_year: 2022
 publisher: "Wiley"
 binding: "Kindle Edition"

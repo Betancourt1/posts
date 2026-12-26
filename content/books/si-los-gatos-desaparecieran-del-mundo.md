@@ -21,6 +21,7 @@ publisher: "Alianza"
 binding: "Paperback"
 pages: 176
 isbn13: "9788491047841"
+bookshelves: ["novelas","literatura"]
 ---
 **Author:** Genki Kawamura
 **Additional contributors:** Jordi Fibla Feito, Keiko Takahashi

@@ -12,7 +12,7 @@ book_author: "J. M. Coetzee"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","memorias","literatura"]
 ---
 **Author:** J. M. Coetzee
 **Progress:** 0%

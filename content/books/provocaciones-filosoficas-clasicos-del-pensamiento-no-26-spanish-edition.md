@@ -19,6 +19,7 @@ publication_year: 2011
 publisher: "Biblioteca Nueva / Digitalia"
 binding: "Kindle Edition"
 pages: 280
+bookshelves: ["filosofía-de-la-ciencia","filosofía","ensayo"]
 ---
 **Author:** Paul Karl Feyerabend
 **Status:** Read

@@ -15,7 +15,7 @@ image_alt: "Storytelling with Data: A Data Visualization Guide for Business Prof
 rating: 4
 date_read: 2023-10-31
 date_added: 2025-02-17
-bookshelves: ["visualización-de-datos", "tecnología"]
+bookshelves: ["visualización-de-datos","tecnología","infografía","diseño-de-información","diseño"]
 publication_year: 2015
 publisher: "Wiley"
 binding: "Paperback"

@@ -15,7 +15,7 @@ image_alt: "How to Lie with Statistics — Darrell Huff"
 additional_authors: ["Irving Geis"]
 date_read: 2024-05-13
 date_added: 2025-02-17
-bookshelves: ["ensayo", "matemáticas"]
+bookshelves: ["ensayo","matemáticas","estadística"]
 publication_year: 1954
 publisher: "W. W. Norton & Company"
 binding: "Paperback"

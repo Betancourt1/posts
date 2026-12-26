@@ -19,6 +19,7 @@ publication_year: 1997
 publisher: "Arcade Pub"
 binding: "Hardcover"
 isbn13: "9781559706322"
+bookshelves: ["diarios","diarios-y-cartas","literatura"]
 ---
 **Author:** Emil M. Cioran
 **Status:** Read

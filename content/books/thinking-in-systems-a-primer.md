@@ -21,6 +21,7 @@ publisher: "Chelsea Green Publishing"
 binding: "Paperback"
 pages: 218
 isbn13: "9781603580557"
+bookshelves: ["complejidad","ciencias","teoría-de-sistemas"]
 ---
 **Author:** Donella H. Meadows
 **Additional contributors:** Diana Wright

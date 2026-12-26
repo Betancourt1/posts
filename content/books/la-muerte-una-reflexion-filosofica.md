@@ -15,7 +15,7 @@ image_alt: "La muerte: Una reflexión filosófica — Todd  May"
 rating: 5
 date_read: 2022-10-17
 date_added: 2025-12-30
-bookshelves: ["ensayo"]
+bookshelves: ["ensayo","existencialismo","filosofía"]
 publication_year: 2009
 binding: "ebook"
 pages: 102

@@ -12,7 +12,7 @@ book_author: "Carles Feixa"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","crítica-literaria","literatura","escritura"]
 ---
 **Author:** Carles Feixa
 **Progress:** 0%

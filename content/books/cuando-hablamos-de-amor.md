@@ -15,7 +15,7 @@ image_alt: "Cuando hablamos de amor — Aura García-Junco"
 rating: 5
 date_read: 2025-12-31
 date_added: 2025-12-24
-bookshelves: ["ciencias-sociales", "ensayo"]
+bookshelves: ["ciencias-sociales","ensayo","sociología","emociones","psicología"]
 publication_year: 2025
 publisher: "Sexto Piso"
 pages: 196

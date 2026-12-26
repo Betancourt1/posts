@@ -16,7 +16,7 @@ additional_authors: ["Laura Ibáñez"]
 rating: 5
 date_read: 2023-03-18
 date_added: 2025-02-21
-bookshelves: ["novelas"]
+bookshelves: ["novelas","literatura"]
 publication_year: 2020
 publisher: "Blackie Books"
 binding: "Hardcover"

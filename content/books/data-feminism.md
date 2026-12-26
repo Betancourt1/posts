@@ -16,7 +16,7 @@ additional_authors: ["Lauren F. Klein"]
 rating: 5
 date_read: 2024-03-31
 date_added: 2025-02-17
-bookshelves: ["ensayo", "ciencias-sociales", "visualización-de-datos", "tecnología"]
+bookshelves: ["ensayo","ciencias-sociales","visualización-de-datos","tecnología","ciencia-de-datos","feminismo","política"]
 publication_year: 2020
 publisher: "MIT Press"
 binding: "Hardcover"

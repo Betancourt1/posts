@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2022-12"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","historia-cultural","historia","humor","literatura","ensayo"]
 ---
 **Author:** José María Perceval
 **Progress:** 100%

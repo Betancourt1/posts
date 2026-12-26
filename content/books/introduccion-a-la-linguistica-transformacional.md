@@ -12,7 +12,7 @@ book_author: "Carlos Peregrín Otero"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","gramática","lingüística"]
 ---
 **Author:** Carlos Peregrín Otero
 **Progress:** 0%

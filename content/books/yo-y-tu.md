@@ -12,7 +12,7 @@ book_author: "Martin Buber"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","existencialismo","filosofía","filosofía-de-la-religión","religión"]
 ---
 **Author:** Martin Buber
 **Progress:** 0%

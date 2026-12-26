@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2016-04"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","filosofía-contemporánea","filosofía","ensayo"]
 ---
 **Author:** Friedrich Nietzsche
 **Progress:** 100%

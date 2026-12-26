@@ -15,7 +15,7 @@ image_alt: "Fundamentals of Data Engineering: Plan and Build Robust Data Systems
 additional_authors: ["Matt Housley"]
 date_read: 2025-12-09
 date_added: 2025-07-02
-bookshelves: ["libro-técnico"]
+bookshelves: ["libro-técnico","ingeniería-de-datos","tecnología"]
 publication_year: 2022
 publisher: "O'Reilly"
 binding: "Paperback"

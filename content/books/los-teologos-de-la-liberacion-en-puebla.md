@@ -12,7 +12,7 @@ book_author: "Varios autores"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","teología","religión","teología-de-la-liberación","historia-de-la-iglesia"]
 ---
 **Author:** Varios autores
 **Progress:** 0%

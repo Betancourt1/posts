@@ -12,7 +12,7 @@ book_author: "Thomas Frank"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estudios-culturales","ciencias-sociales","capitalismo","economía","consumo"]
 ---
 **Author:** Thomas Frank
 **Progress:** 0%

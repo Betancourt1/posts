@@ -12,7 +12,7 @@ book_author: "Nicolas Vandeput"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","logística","transporte-urbanismo-y-logística","libro-técnico"]
 ---
 **Author:** Nicolas Vandeput
 **Progress:** 0%

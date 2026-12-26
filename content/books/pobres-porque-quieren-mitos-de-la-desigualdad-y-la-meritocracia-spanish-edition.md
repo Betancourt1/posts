@@ -15,7 +15,7 @@ image_alt: "Pobres porque quieren: Mitos de la desigualdad y la meritocracia (Sp
 rating: 5
 date_read: 2025-12-07
 date_added: 2025-08-13
-bookshelves: ["ensayo", "ciencias-sociales", "visualización-de-datos"]
+bookshelves: ["ensayo","ciencias-sociales","visualización-de-datos","desigualdad","economía"]
 publication_year: 2024
 publisher: "GRIJALBO"
 binding: "Kindle Edition"

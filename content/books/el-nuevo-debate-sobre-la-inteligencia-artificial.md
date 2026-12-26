@@ -12,7 +12,7 @@ book_author: "Stephen R. Graubard"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","inteligencia-artificial","tecnología","filosofía-de-la-mente","filosofía"]
 ---
 **Author:** Stephen R. Graubard
 **Progress:** 0%

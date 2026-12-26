@@ -15,7 +15,7 @@ image_alt: "Laws of UX: Using Psychology to Design Better Products & Services �
 rating: 5
 date_read: 2024-10-31
 date_added: 2025-02-17
-bookshelves: ["visualización-de-datos", "tecnología"]
+bookshelves: ["visualización-de-datos","tecnología","experiencia-de-usuario","diseño","cognición","psicología","libro-técnico"]
 publication_year: 2020
 publisher: "O'Reilly Media"
 binding: "Paperback"

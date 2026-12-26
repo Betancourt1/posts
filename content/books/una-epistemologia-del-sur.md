@@ -12,7 +12,7 @@ book_author: "Boaventura de Sousa Santos"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","epistemología","filosofía"]
 ---
 **Author:** Boaventura de Sousa Santos
 **Progress:** 0%

@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2021-03"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","estudios-culturales","ciencias-sociales","teoría-queer","política","movimientos-sociales","historia-cultural","historia"]
 ---
 **Author:** Arthur Evans
 **Progress:** 100%

@@ -16,7 +16,7 @@ additional_authors: ["Francisco José Ramos Mena"]
 rating: 5
 date_read: 2025-04-28
 date_added: 2025-03-10
-bookshelves: ["ensayo"]
+bookshelves: ["ensayo","teoría-política","política","democracia"]
 publication_year: 2021
 publisher: "Anagrama"
 binding: "Paperback"

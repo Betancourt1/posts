@@ -12,7 +12,7 @@ book_author: "Shane Parrish & Rhiannon Beaubien"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","economía","arte"]
 ---
 **Author:** Shane Parrish & Rhiannon Beaubien
 **Progress:** 0%

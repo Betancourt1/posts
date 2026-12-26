@@ -12,7 +12,7 @@ book_author: "Zhiyong Zhang & Lijuan Wang"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estadística","matemáticas","ciencia-de-datos","tecnología","programación","libro-técnico"]
 ---
 **Author:** Zhiyong Zhang & Lijuan Wang
 **Progress:** 0%

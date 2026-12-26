@@ -11,7 +11,7 @@ tags: ["book","currently-reading"]
 book_author: "Alejandra Pizarnik"
 book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","diarios","diarios-y-cartas","literatura"]
 ---
 **Author:** Alejandra Pizarnik
 **Progress:** not set

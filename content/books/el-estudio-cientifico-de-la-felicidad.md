@@ -12,7 +12,7 @@ book_author: "Mariano Rojas"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","emociones","psicología"]
 ---
 **Author:** Mariano Rojas
 **Progress:** 0%

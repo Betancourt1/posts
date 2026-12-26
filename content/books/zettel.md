@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2019-08"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","filosofía-del-lenguaje","filosofía","filosofía-analítica","filosofía-contemporánea"]
 ---
 **Author:** Ludwig Wittgenstein
 **Progress:** 100%

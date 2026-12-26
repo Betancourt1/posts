@@ -16,7 +16,7 @@ additional_authors: ["Adolfo Castañón"]
 rating: 5
 date_read: 2024-09-30
 date_added: 2025-02-21
-bookshelves: ["diarios-y-cartas"]
+bookshelves: ["diarios-y-cartas","diarios","literatura"]
 publication_year: 2009
 publisher: "Siglo XXI"
 binding: "Paperback"

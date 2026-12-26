@@ -12,7 +12,7 @@ book_author: "Michael Windzio, Ivo Mossig, Fabian Besche-Truthe & Helen Seitzer"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","análisis-de-redes-sociales","ciencias-sociales","movimientos-sociales","política"]
 ---
 **Author:** Michael Windzio, Ivo Mossig, Fabian Besche-Truthe & Helen Seitzer
 **Progress:** 0%

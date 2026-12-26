@@ -12,7 +12,7 @@ book_author: "D. Brent Sandy & Ronald L. Giese Jr."
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estudios-bíblicos","religión","antiguo-testamento"]
 ---
 **Author:** D. Brent Sandy & Ronald L. Giese Jr.
 **Progress:** 0%

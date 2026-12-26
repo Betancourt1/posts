@@ -15,7 +15,7 @@ image_alt: "País sin techo: Ciudades, historias y luchas sobre la vivienda (Spa
 rating: 5
 date_read: 2024-10-01
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","urbanismo","transporte-urbanismo-y-logística","desigualdad","derechos-humanos","política"]
 publication_year: 2023
 publisher: "GRIJALBO"
 binding: "Kindle Edition"

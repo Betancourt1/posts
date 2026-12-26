@@ -12,7 +12,7 @@ book_author: "Sarah T. Roberts"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","cultura-digital","tecnología","etnografía","ciencias-sociales","sociología-del-trabajo"]
 ---
 **Author:** Sarah T. Roberts
 **Progress:** 0%

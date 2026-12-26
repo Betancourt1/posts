@@ -12,7 +12,7 @@ book_author: "Philippe Ariès"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","historia-cultural","historia"]
 ---
 **Author:** Philippe Ariès
 **Progress:** 0%

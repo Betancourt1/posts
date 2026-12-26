@@ -16,7 +16,7 @@ additional_authors: ["Alba Pagán"]
 rating: 5
 date_read: 2023-07-17
 date_added: 2025-12-30
-bookshelves: ["comic", "ciencias-sociales", "ensayo"]
+bookshelves: ["comic","ciencias-sociales","ensayo","novela-gráfica","literatura"]
 publication_year: 2019
 publisher: "Reservoir Books"
 binding: "Hardcover"

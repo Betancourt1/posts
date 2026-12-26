@@ -12,7 +12,7 @@ book_author: "Pablito Wilson"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estudios-culturales","ciencias-sociales","historia-cultural","historia","música","arte"]
 ---
 **Author:** Pablito Wilson
 **Progress:** 0%

@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2016-10"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","cristianismo","religión","historia-de-la-iglesia","biografía","literatura"]
 ---
 **Author:** Mateo Lelièvre
 **Progress:** 100%

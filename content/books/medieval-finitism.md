@@ -12,7 +12,7 @@ book_author: "Mohammad Saleh Zarepour"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","fundamentos-de-las-matemáticas","matemáticas","filosofía-de-las-matemáticas","filosofía"]
 ---
 **Author:** Mohammad Saleh Zarepour
 **Progress:** 0%

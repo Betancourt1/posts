@@ -12,7 +12,7 @@ book_author: "Martin Treder"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","gobierno-de-datos","tecnología","organizaciones","economía"]
 ---
 **Author:** Martin Treder
 **Progress:** 0%

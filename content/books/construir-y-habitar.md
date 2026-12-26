@@ -12,7 +12,7 @@ book_author: "Richard Sennett"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","urbanismo","transporte-urbanismo-y-logística"]
 ---
 **Author:** Richard Sennett
 **Progress:** 0%

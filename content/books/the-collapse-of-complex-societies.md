@@ -12,7 +12,7 @@ book_author: "Joseph A. Tainter"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","complejidad","ciencias","historia-global","historia"]
 ---
 **Author:** Joseph A. Tainter
 **Progress:** 0%

@@ -11,7 +11,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2018-11"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","complejidad","ciencias","filosofía"]
 ---
 **Author:** Rodolfo Cortés del Moral y otros
 **Progress:** 100%

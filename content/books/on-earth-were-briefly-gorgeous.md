@@ -15,7 +15,7 @@ image_alt: "On Earth We're Briefly Gorgeous — Ocean Vuong"
 rating: 5
 date_read: 2025-04-22
 date_added: 2025-02-17
-bookshelves: ["aforismos", "diarios-y-cartas"]
+bookshelves: ["aforismos","diarios-y-cartas","correspondencia","novelas","literatura"]
 publication_year: 2019
 publisher: "Penguin Press"
 binding: "Hardcover"

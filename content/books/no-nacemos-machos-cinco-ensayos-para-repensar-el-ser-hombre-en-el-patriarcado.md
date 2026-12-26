@@ -15,7 +15,7 @@ image_alt: "No nacemos machos. Cinco ensayos para repensar el ser hombre en el p
 rating: 5
 date_read: 2025-02-26
 date_added: 2025-02-26
-bookshelves: ["ciencias-sociales", "ensayo"]
+bookshelves: ["ciencias-sociales","ensayo","estudios-de-género"]
 publication_year: 2017
 publisher: "Ediciones La Social"
 binding: "ebook"

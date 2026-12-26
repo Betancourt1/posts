@@ -12,7 +12,7 @@ book_author: "Mortimer J. Adler & Charles Van Doren"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","escritura","literatura","pedagogía","educación"]
 ---
 **Author:** Mortimer J. Adler & Charles Van Doren
 **Progress:** 0%

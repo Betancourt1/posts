@@ -12,7 +12,7 @@ book_author: "Humberto Gutiérrez Pulido & Porfirio Gutiérrez González"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estadística","matemáticas","probabilidad","estadística-bayesiana","libro-técnico"]
 ---
 **Author:** Humberto Gutiérrez Pulido & Porfirio Gutiérrez González
 **Progress:** 0%

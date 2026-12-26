@@ -14,7 +14,7 @@ image: "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/ab/f5/10/abf5
 image_alt: "Mathematics for Human Flourishing — Francis Su"
 date_read: 2022-10-15
 date_added: 2025-12-30
-bookshelves: ["ensayo"]
+bookshelves: ["ensayo","fundamentos-de-las-matemáticas","matemáticas","filosofía-de-las-matemáticas","filosofía"]
 publication_year: 2020
 binding: "Hardcover"
 pages: 286

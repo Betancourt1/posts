@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2016-01"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","estudios-bíblicos","religión","antiguo-testamento"]
 ---
 **Author:** Walter C. Kaiser Jr.
 **Progress:** 100%

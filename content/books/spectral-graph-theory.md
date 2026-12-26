@@ -12,7 +12,7 @@ book_author: "Fan R. K. Chung"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","teoría-de-grafos","matemáticas","libro-técnico"]
 ---
 **Author:** Fan R. K. Chung
 **Progress:** 0%

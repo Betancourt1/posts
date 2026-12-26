@@ -15,7 +15,7 @@ image_alt: "Estuve aquí y me acordé de nosotros: Una historia sobre turismo, t
 rating: 5
 date_read: 2026-01-25
 date_added: 2025-12-26
-bookshelves: ["ciencias-sociales", "ensayo"]
+bookshelves: ["ciencias-sociales","ensayo","etnografía","sociología-del-trabajo","consumo","economía"]
 publication_year: 2024
 publisher: "Anagrama"
 binding: "Paperback"

@@ -14,7 +14,7 @@ goodreads_url: "https://www.goodreads.com/book/show/123239819-understanding-deep
 image: "https://raw.githubusercontent.com/udlbook/udlbook/main/UDLCover.jpg"
 image_alt: "Understanding Deep Learning — Simon J.D. Prince"
 date_added: 2026-09-14
-bookshelves: ["currently-reading", "libro-técnico", "tecnología"]
+bookshelves: ["currently-reading","libro-técnico","tecnología","inteligencia-artificial","aprendizaje-automático","aprendizaje-profundo"]
 publication_year: 2023
 publisher: "The MIT Press"
 binding: "Hardcover"

@@ -16,7 +16,7 @@ additional_authors: ["José Aigner", "Isabel Baraona"]
 rating: 5
 date_read: 2021-08-15
 date_added: 2025-12-30
-bookshelves: ["poemas"]
+bookshelves: ["poemas","literatura"]
 publication_year: 2024
 publisher: "Herder"
 binding: "Paperback"

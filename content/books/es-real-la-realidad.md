@@ -12,7 +12,7 @@ book_author: "Paul Watzlawick"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","epistemología","filosofía","comunicación","ciencias-sociales","psicología"]
 ---
 **Author:** Paul Watzlawick
 **Progress:** 0%

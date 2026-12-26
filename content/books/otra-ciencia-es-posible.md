@@ -12,7 +12,7 @@ book_author: "Isabelle Stengers"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía-de-la-ciencia","filosofía","epistemología","ensayo"]
 ---
 **Author:** Isabelle Stengers
 **Progress:** 0%

@@ -12,7 +12,7 @@ book_author: "Graciela de Garay"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","investigación-social","ciencias-sociales","historia-de-méxico","historia","metodología-de-investigación","educación"]
 ---
 **Author:** Graciela de Garay
 **Progress:** 0%

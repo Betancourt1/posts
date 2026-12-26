@@ -1282,6 +1282,17 @@ button.quotes-order-option:focus-visible {
   font-size: 0.72rem;
 }
 
+.book-topic-select {
+  max-width: 100%;
+  width: auto;
+  field-sizing: content;
+}
+
+.book-topic-select:has(option:checked:not([value=""])) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .book-filter-chip-count {
   color: var(--ink-muted);
   font-size: 0.68rem;

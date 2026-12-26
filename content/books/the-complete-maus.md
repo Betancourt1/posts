@@ -15,7 +15,7 @@ image_alt: "The Complete Maus — Art Spiegelman"
 rating: 5
 date_read: 2016-02-11
 date_added: 2025-12-24
-bookshelves: ["comic"]
+bookshelves: ["comic","holocausto","historia","memorias","literatura","novela-gráfica"]
 publication_year: 1980
 publisher: "Penguin Books"
 binding: "Paperback"

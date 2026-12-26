@@ -20,6 +20,7 @@ publisher: "Literatura Random House"
 binding: "Paperback"
 pages: 176
 isbn13: "9786073185950"
+bookshelves: ["novelas","literatura"]
 ---
 **Author:** Alaíde Ventura
 **Status:** Read

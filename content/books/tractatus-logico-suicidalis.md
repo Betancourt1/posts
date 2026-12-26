@@ -12,7 +12,7 @@ book_author: "Hermann Burger"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","existencialismo","filosofía","ensayo"]
 ---
 **Author:** Hermann Burger
 **Progress:** 0%

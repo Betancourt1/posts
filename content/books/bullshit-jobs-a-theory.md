@@ -15,7 +15,7 @@ image_alt: "Bullshit Jobs: A Theory — David Graeber"
 rating: 5
 date_read: 2023-07-01
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","sociología-del-trabajo","anticapitalismo","política","economía-política","economía","ensayo"]
 publication_year: 2018
 publisher: "Simon & Schuster"
 binding: "Hardcover"

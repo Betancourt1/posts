@@ -1,0 +1,20 @@
+{
+  "arte": ["arte", "creatividad", "fotografía", "historia-del-arte", "música"],
+  "ciencias": ["ciencias", "biología", "cibernética", "ciencia-de-redes", "complejidad", "cosmología", "divulgación-científica", "ecología", "evolución", "física", "historia-de-la-ciencia", "mecánica-cuántica", "neurociencia", "teoría-de-la-información", "teoría-de-sistemas"],
+  "ciencias-sociales": ["ciencias-sociales", "antropología", "análisis-de-redes-sociales", "comunicación", "desigualdad", "estudios-culturales", "estudios-de-género", "etnografía", "investigación-social", "sociología", "sociología-del-trabajo"],
+  "diarios-y-cartas": ["diarios-y-cartas", "correspondencia", "diarios"],
+  "diseño": ["diseño", "diseño-de-información", "diseño-social", "experiencia-de-usuario"],
+  "economía": ["economía", "capitalismo", "consumo", "economía-política", "organizaciones", "pronósticos"],
+  "educación": ["educación", "metodología-de-investigación", "pedagogía"],
+  "filosofía": ["filosofía", "epistemología", "estética", "existencialismo", "filosofía-analítica", "filosofía-antigua", "filosofía-contemporánea", "filosofía-de-la-ciencia", "filosofía-de-la-mente", "filosofía-de-la-religión", "filosofía-de-la-tecnología", "filosofía-de-las-matemáticas", "filosofía-del-lenguaje", "filosofía-política", "historia-de-la-filosofía", "introducción-a-la-filosofía", "lógica", "metafísica", "ética"],
+  "historia": ["historia", "historia-cultural", "historia-de-américa-latina", "historia-de-méxico", "historia-global", "holocausto"],
+  "lingüística": ["lingüística", "gramática", "lingüística-matemática", "semiótica", "sociolingüística"],
+  "literatura": ["literatura", "aforismos", "antologías", "biografía", "ciencia-ficción", "crítica-literaria", "cuento", "escritura", "fantasía", "humor", "memorias", "novela-gráfica", "novelas", "poemas", "teatro", "épica"],
+  "matemáticas": ["matemáticas", "análisis-matemático", "estadística", "estadística-bayesiana", "fundamentos-de-las-matemáticas", "modelación-matemática", "probabilidad", "series-de-tiempo", "teoría-de-grafos", "teoría-de-números", "álgebra"],
+  "política": ["política", "anarquismo", "anticapitalismo", "democracia", "derechos-humanos", "feminismo", "movimientos-sociales", "teoría-política", "teoría-queer"],
+  "psicología": ["psicología", "cognición", "emociones", "psicoanálisis", "psicología-experimental", "psicología-social", "psicoterapia", "toma-de-decisiones", "trauma"],
+  "religión": ["religión", "antiguo-testamento", "ciencia-y-religión", "cristianismo", "estudios-bíblicos", "historia-de-la-iglesia", "islam", "nuevo-testamento", "teología", "teología-de-la-liberación"],
+  "tecnología": ["tecnología", "aprendizaje-automático", "aprendizaje-profundo", "ciencia-de-datos", "criptografía", "cultura-digital", "gobierno-de-datos", "historia-de-la-tecnología", "infraestructura", "ingeniería-de-datos", "ingeniería-de-software", "inteligencia-artificial", "privacidad", "programación", "seguridad-informática", "ética-tecnológica"],
+  "transporte-urbanismo-y-logística": ["transporte-urbanismo-y-logística", "logística", "transporte", "urbanismo"],
+  "visualización-de-datos": ["visualización-de-datos", "color", "infografía", "tableros"]
+}

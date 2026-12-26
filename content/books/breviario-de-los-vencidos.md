@@ -20,6 +20,7 @@ publisher: "Tusquets Editores S.A."
 binding: "Paperback"
 pages: 160
 isbn13: "9788483105641"
+bookshelves: ["filosofía-contemporánea","filosofía","aforismos","literatura","ensayo"]
 ---
 **Author:** Emil M. Cioran
 **Status:** Read

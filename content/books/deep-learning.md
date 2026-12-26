@@ -14,7 +14,7 @@ goodreads_url: "https://www.goodreads.com/book/show/24072897-deep-learning"
 image: "https://covers.openlibrary.org/b/isbn/9780262035613-L.jpg?default=false"
 image_alt: "Deep Learning — Ian Goodfellow, Yoshua Bengio, Aaron Courville"
 date_added: 2026-09-14
-bookshelves: ["currently-reading", "libro-técnico", "tecnología"]
+bookshelves: ["currently-reading","libro-técnico","tecnología","inteligencia-artificial","aprendizaje-automático","aprendizaje-profundo"]
 publication_year: 2016
 publisher: "The MIT Press"
 binding: "Hardcover"

@@ -15,7 +15,7 @@ image_alt: "Weapons of Math Destruction: How Big Data Increases Inequality and T
 rating: 4
 date_read: 2022-12-31
 date_added: 2025-02-17
-bookshelves: ["ensayo", "ciencias-sociales"]
+bookshelves: ["ensayo","ciencias-sociales","ciencia-de-datos","tecnología","ética-tecnológica","desigualdad"]
 publication_year: 2016
 publisher: "Crown"
 binding: "Hardcover"

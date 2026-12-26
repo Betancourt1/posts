@@ -13,7 +13,7 @@ goodreads_url: "https://www.goodreads.com/book/show/51781479"
 image: "https://covers.openlibrary.org/b/isbn/9781787634046-L.jpg?default=false"
 image_alt: "Privacy is Power: Why and How You Should Take Back Control of Your Data — Carissa Véliz"
 date_added: 2025-02-17
-bookshelves: ["currently-reading", "ensayo", "ciencias-sociales", "tecnología"]
+bookshelves: ["currently-reading","ensayo","ciencias-sociales","tecnología","seguridad-informática","privacidad","ética-tecnológica"]
 publication_year: 2020
 publisher: "Bantam Press"
 binding: "Hardcover"

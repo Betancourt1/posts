@@ -12,7 +12,7 @@ book_author: "John von Neumann"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","modelación-matemática","matemáticas","física","ciencias","mecánica-cuántica","libro-técnico"]
 ---
 **Author:** John von Neumann
 **Progress:** 0%

@@ -12,7 +12,7 @@ book_author: "Rosario Castellanos & Raúl Ortiz y Ortiz"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","correspondencia","diarios-y-cartas","literatura"]
 ---
 **Author:** Rosario Castellanos & Raúl Ortiz y Ortiz
 **Progress:** 0%

@@ -20,6 +20,7 @@ publisher: "Maxi-Tusquets"
 binding: "Mass Market Paperback"
 pages: 201
 isbn13: "9788483108161"
+bookshelves: ["filosofía-contemporánea","filosofía","aforismos","literatura"]
 ---
 **Author:** Emil M. Cioran
 **Status:** Read

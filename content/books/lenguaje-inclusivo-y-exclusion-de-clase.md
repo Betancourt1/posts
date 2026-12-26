@@ -14,7 +14,7 @@ image: "https://covers.openlibrary.org/b/isbn/9788418100994-L.jpg?default=false"
 image_alt: "Lenguaje inclusivo y exclusión de clase — Brigitte Vasallo"
 rating: 5
 date_added: 2026-03-22
-bookshelves: ["aforismos", "ciencias-sociales"]
+bookshelves: ["aforismos","ciencias-sociales","sociolingüística","lingüística"]
 publication_year: 2021
 publisher: "Larousse"
 binding: "Paperback"

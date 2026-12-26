@@ -11,7 +11,7 @@ tags: ["book","currently-reading"]
 book_author: "Nancy Fraser"
 book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","anticapitalismo","política","capitalismo","economía","ensayo"]
 ---
 **Author:** Nancy Fraser
 **Progress:** not set

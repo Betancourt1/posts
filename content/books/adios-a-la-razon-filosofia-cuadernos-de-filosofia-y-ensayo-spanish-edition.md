@@ -15,7 +15,7 @@ image_alt: "Adiós a la razón (Filosofia-cuadernos De Filosofia Y Ensayo) (Span
 rating: 5
 date_read: 2022-09-18
 date_added: 2025-12-30
-bookshelves: ["ensayo"]
+bookshelves: ["ensayo","filosofía-de-la-ciencia","filosofía","epistemología"]
 publication_year: 1987
 publisher: "Tecnos"
 binding: "Paperback"

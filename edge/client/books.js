@@ -56,6 +56,7 @@ export function initBookShelves(root = document) {
   const searchInput = controls?.querySelector("[data-book-search-input]");
   const yearSelect = controls?.querySelector("[data-book-year-select]");
   const reviewToggle = controls?.querySelector("[data-book-review-toggle]");
+  const topicSelect = controls?.querySelector("[data-book-topic-select]");
   const shelfChips = Array.from(controls?.querySelectorAll("[data-book-shelf-chip]") || []);
   const filterStatus = controls?.querySelector("[data-book-filter-status]");
   const filterCount = controls?.querySelector("[data-book-filter-count]");
@@ -210,12 +211,18 @@ export function initBookShelves(root = document) {
 
   function setActiveShelf(slug) {
     state.shelf = slug;
+    if (topicSelect) topicSelect.value = slug;
     shelfChips.forEach((chip) => {
       const active = (chip.dataset.bookShelfChip || "") === slug;
       chip.classList.toggle("is-active", active);
       chip.setAttribute("aria-pressed", String(active));
     });
   }
+
+  topicSelect?.addEventListener("change", () => {
+    setActiveShelf(topicSelect.value);
+    applyFilters();
+  });
 
   shelfChips.forEach((chip) => {
     chip.addEventListener("click", () => {
@@ -246,12 +253,7 @@ export function initBookShelves(root = document) {
     const initialShelf = new URLSearchParams(window.location.search).get("shelf");
     if (initialShelf) {
       const normalized = initialShelf.trim().toLocaleLowerCase("es");
-      const matchingChip = shelfChips.find((chip) => (chip.dataset.bookShelfChip || "") === normalized);
-      if (matchingChip) {
-        setActiveShelf(normalized);
-      } else {
-        state.shelf = normalized;
-      }
+      setActiveShelf(normalized);
       applyFilters();
     }
   }

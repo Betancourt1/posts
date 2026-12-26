@@ -12,7 +12,7 @@ book_author: "Zygmunt Bauman"
 book_status: "read"
 book_progress: 100
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","sociología","ciencias-sociales","ensayo"]
 ---
 **Author:** Zygmunt Bauman
 **Progress:** 100%

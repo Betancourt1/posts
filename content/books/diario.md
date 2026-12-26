@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2022-04"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","diarios","diarios-y-cartas","holocausto","historia"]
 ---
 **Author:** Hélène Berr
 **Progress:** 100%

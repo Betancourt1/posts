@@ -12,7 +12,7 @@ book_author: "Rebeca Wild"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","psicología","pedagogía","educación"]
 ---
 **Author:** Rebeca Wild
 **Progress:** 0%

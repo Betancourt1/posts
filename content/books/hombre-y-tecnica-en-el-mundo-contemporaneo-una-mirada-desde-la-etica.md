@@ -12,7 +12,7 @@ book_author: "Célida Godina Herrera"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","ética-tecnológica","tecnología","ética","filosofía","filosofía-de-la-tecnología"]
 ---
 **Author:** Célida Godina Herrera
 **Progress:** 0%

@@ -12,7 +12,7 @@ book_author: "E. T. Jaynes"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","probabilidad","matemáticas","estadística-bayesiana"]
 ---
 **Author:** E. T. Jaynes
 **Progress:** 0%

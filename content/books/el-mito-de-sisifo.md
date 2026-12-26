@@ -16,7 +16,7 @@ additional_authors: ["Esther Benítez"]
 rating: 5
 date_read: 2019-06-07
 date_added: 2025-12-26
-bookshelves: ["ensayo"]
+bookshelves: ["ensayo","existencialismo","filosofía"]
 publication_year: 1942
 publisher: "Alianza Editorial"
 binding: "Paperback"

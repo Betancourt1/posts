@@ -15,7 +15,7 @@ image_alt: "The Utopia of Rules: On Technology, Stupidity, and the Secret Joys o
 rating: 4
 date_read: 2024-02-28
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","antropología","organizaciones","economía","ensayo"]
 publication_year: 2013
 publisher: "Melville House"
 binding: "Hardcover"

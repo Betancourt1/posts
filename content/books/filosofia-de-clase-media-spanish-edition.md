@@ -19,6 +19,7 @@ publisher: "Arlequín"
 binding: "Kindle Edition"
 pages: 108
 isbn13: "9786079046873"
+bookshelves: ["filosofía-contemporánea","filosofía","ensayo"]
 ---
 **Author:** Federico Fabregat
 **Status:** Read

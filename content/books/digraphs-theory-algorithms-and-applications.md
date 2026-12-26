@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2025-09"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","teoría-de-grafos","matemáticas","libro-técnico"]
 ---
 **Author:** Jørgen Bang-Jensen & Gregory Gutin
 **Progress:** 100%

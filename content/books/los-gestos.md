@@ -12,7 +12,7 @@ book_author: "Vilém Flusser"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía","comunicación","ciencias-sociales","semiótica","lingüística"]
 ---
 **Author:** Vilém Flusser
 **Progress:** 0%

@@ -16,7 +16,7 @@ additional_authors: ["Borja Villa Pacheco"]
 rating: 5
 date_read: 2026-01-18
 date_added: 2025-12-26
-bookshelves: ["ciencias-sociales", "ensayo"]
+bookshelves: ["ciencias-sociales","ensayo","desigualdad"]
 publication_year: 2025
 publisher: "Bauplan"
 binding: "Paperback"

@@ -12,7 +12,7 @@ book_author: "Dwight Bolinger y otros"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","sociolingüística","lingüística"]
 ---
 **Author:** Dwight Bolinger y otros
 **Progress:** 0%

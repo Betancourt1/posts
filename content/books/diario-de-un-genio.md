@@ -12,7 +12,7 @@ book_author: "Salvador Dalí"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","diarios","diarios-y-cartas","historia-del-arte","arte"]
 ---
 **Author:** Salvador Dalí
 **Progress:** 0%

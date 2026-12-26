@@ -121,6 +121,15 @@ test("normalizes bookshelves and strips Goodreads metadata from book detail HTML
   assert.equal(stripBookMetadataHtml(esNoReview), "");
 });
 
+test("topic groups keep distinct filter values and include their parent", async () => {
+  const groups = JSON.parse(await readFile(new URL("../src/components/book-topics.json", import.meta.url), "utf8"));
+  const slugs = Object.values(groups).flat();
+  assert.equal(new Set(slugs).size, slugs.length);
+  for (const [parent, topics] of Object.entries(groups)) assert.equal(topics[0], parent);
+  assert.deepEqual(groups["diarios-y-cartas"].slice(1).sort(), ["correspondencia", "diarios"]);
+  assert.ok(groups["visualización-de-datos"] && groups["diseño"]);
+});
+
 test("renders hidden rows, filter controls, covers default view, and BookDetail", async () => {
   const [books, bookRow, bookDetail, layout, css] = await Promise.all([
     readFile(booksPath, "utf8"),
@@ -132,6 +141,7 @@ test("renders hidden rows, filter controls, covers default view, and BookDetail"
 
   assert.match(books, /data-book-shelf/);
   assert.match(books, /data-book-controls/);
+  assert.match(books, /data-book-topic-select/);
   assert.match(books, /data-view=\{isRead \? "grid" : undefined\}/);
   assert.match(books, /remainingBooks\.map[\s\S]*initiallyHidden/);
   assert.match(books, /data-book-more/);

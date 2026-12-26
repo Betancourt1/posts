@@ -12,7 +12,7 @@ book_author: "Roland Barthes"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","comunicación","ciencias-sociales","emociones","psicología","literatura"]
 ---
 **Author:** Roland Barthes
 **Progress:** 0%

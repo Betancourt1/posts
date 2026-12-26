@@ -12,7 +12,7 @@ book_author: "Bas C. van Fraassen"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía-de-la-ciencia","filosofía","epistemología"]
 ---
 **Author:** Bas C. van Fraassen
 **Progress:** 0%

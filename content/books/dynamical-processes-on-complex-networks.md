@@ -12,7 +12,7 @@ book_author: "Alain Barrat, Marc Barthélemy & Alessandro Vespignani"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","modelación-matemática","matemáticas","complejidad","ciencias","ciencia-de-redes","libro-técnico"]
 ---
 **Author:** Alain Barrat, Marc Barthélemy & Alessandro Vespignani
 **Progress:** 0%

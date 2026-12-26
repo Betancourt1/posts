@@ -12,7 +12,7 @@ book_author: "Aram Sinnreich & Jesse Gilbert"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","gobierno-de-datos","tecnología","privacidad","ética-tecnológica"]
 ---
 **Author:** Aram Sinnreich & Jesse Gilbert
 **Progress:** 0%

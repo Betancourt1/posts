@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2023-01"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","historia-cultural","historia","historia-del-arte","arte"]
 ---
 **Author:** Victoria Finlay
 **Progress:** 100%

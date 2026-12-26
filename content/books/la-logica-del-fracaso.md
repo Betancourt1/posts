@@ -12,7 +12,7 @@ book_author: "Dietrich Dörner"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","complejidad","ciencias","cognición","psicología","toma-de-decisiones"]
 ---
 **Author:** Dietrich Dörner
 **Progress:** 0%

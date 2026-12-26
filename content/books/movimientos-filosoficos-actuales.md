@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2021-05"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","filosofía-contemporánea","filosofía","historia-de-la-filosofía"]
 ---
 **Author:** Luis Sáez Rueda
 **Progress:** 100%

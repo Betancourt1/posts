@@ -12,7 +12,7 @@ book_author: "Silvia Domínguez & Betina Hollstein"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","análisis-de-redes-sociales","ciencias-sociales","investigación-social","metodología-de-investigación","educación","libro-técnico"]
 ---
 **Author:** Silvia Domínguez & Betina Hollstein
 **Progress:** 0%

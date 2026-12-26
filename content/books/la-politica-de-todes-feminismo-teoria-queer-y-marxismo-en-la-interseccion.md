@@ -16,7 +16,7 @@ additional_authors: ["Javier Sáez del Álamo"]
 rating: 5
 date_read: 2026-07-11
 date_added: 2026-01-26
-bookshelves: ["ciencias-sociales", "ensayo"]
+bookshelves: ["ciencias-sociales","ensayo","estudios-de-género","feminismo","política","teoría-queer"]
 publication_year: 2015
 publisher: "Bellaterra"
 binding: "Paperback"

@@ -9,7 +9,7 @@ binding: "Paperback"
 book_author: "Stephen Few"
 book_progress: "100"
 book_status: "read"
-bookshelves: ["currently-reading", "visualización-de-datos", "tecnología"]
+bookshelves: ["currently-reading","visualización-de-datos","tecnología","tableros","diseño-de-información","diseño","libro-técnico"]
 date_added: "2025-12-24"
 goodreads_id: "336258"
 goodreads_url: "https://www.goodreads.com/book/show/336258"

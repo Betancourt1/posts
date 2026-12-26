@@ -15,7 +15,7 @@ image_alt: "Ciencia ficción capitalista: Cómo los multimillonarios nos salvar�
 rating: 5
 date_read: 2025-10-25
 date_added: 2025-12-24
-bookshelves: ["ciencias-sociales", "ensayo", "tecnología"]
+bookshelves: ["ciencias-sociales","ensayo","tecnología","cultura-digital","estudios-culturales","capitalismo","economía"]
 publication_year: 2024
 publisher: "Editorial Anagrama"
 binding: "Kindle Edition"

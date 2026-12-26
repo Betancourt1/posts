@@ -15,7 +15,7 @@ image_alt: "Docker Deep Dive — Nigel Poulton"
 rating: 5
 date_read: 2025-07-19
 date_added: 2025-07-15
-bookshelves: ["libro-técnico"]
+bookshelves: ["libro-técnico","infraestructura","tecnología"]
 publication_year: 2017
 binding: "Kindle Edition"
 pages: 227

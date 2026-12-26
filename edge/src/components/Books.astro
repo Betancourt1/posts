@@ -1,4 +1,5 @@
 ---
+import topicGroups from "./book-topics.json";
 import BookRow from "./BookRow.astro";
 import { bookReadYear, formatShelfLabel, normalizeBookshelves } from "./_utils";
 import type { BookItem } from "./types";
@@ -75,10 +76,22 @@ for (const book of visibleBooks) {
     else shelfCounts.set(key, { slug: key, label: formatShelfLabel(shelf), count: 1 });
   }
 }
+const shortcuts = new Set(["diarios-y-cartas", "visualización-de-datos", "diseño", "transporte-urbanismo-y-logística"]);
 const topShelves = Array.from(shelfCounts.values())
-  .filter((shelf) => shelf.count >= 3)
-  .sort((left, right) => right.count - left.count)
+  .sort((a, b) => Number(shortcuts.has(b.slug)) - Number(shortcuts.has(a.slug)) || b.count - a.count)
   .slice(0, 8);
+
+const remaining = new Map(shelfCounts);
+const categoryGroups = Object.entries(topicGroups).map(([group, slugs]) => {
+  const options = slugs.flatMap((slug) => {
+    const shelf = remaining.get(slug);
+    remaining.delete(slug);
+    return shelf ? [shelf] : [];
+  });
+  return { label: formatShelfLabel(group), options };
+});
+categoryGroups.push({ label: "Other", options: Array.from(remaining.values()) });
+categoryGroups.sort((a, b) => a.label.localeCompare(b.label, "es"));
 
 const readYears = Array.from(
   new Set(
@@ -180,6 +193,16 @@ const batchSize = 6;
           <span class="book-filter-chip-count">{shelf.count}</span>
         </button>
       ))}
+      <select class="book-filter-chip book-topic-select" data-book-topic-select aria-label="Browse all categories">
+        <option value="">All categories ({shelfCounts.size})</option>
+        {categoryGroups.map(({ label, options }) => options.length > 0 && (
+          <optgroup label={label}>
+            {options.map(({ slug, label, count }) => (
+              <option value={slug}>{label} ({count})</option>
+            ))}
+          </optgroup>
+        ))}
+      </select>
     </div>
   )}
 

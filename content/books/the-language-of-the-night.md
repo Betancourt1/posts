@@ -12,7 +12,7 @@ book_author: "Ursula K. Le Guin"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","ciencia-ficción","literatura","crítica-literaria","fantasía","ensayo"]
 ---
 **Author:** Ursula K. Le Guin
 **Progress:** 0%

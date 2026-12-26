@@ -12,7 +12,7 @@ book_author: "Carles M. Cuadras"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estadística","matemáticas","libro-técnico"]
 ---
 **Author:** Carles M. Cuadras
 **Progress:** 0%

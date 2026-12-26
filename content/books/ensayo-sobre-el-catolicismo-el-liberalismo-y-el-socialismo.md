@@ -12,7 +12,7 @@ book_author: "Juan Donoso Cortés"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía-política","filosofía","teoría-política","política","cristianismo","religión"]
 ---
 **Author:** Juan Donoso Cortés
 **Progress:** 0%

@@ -15,7 +15,7 @@ image_alt: "Manifiesto cíborg (Teorías del caos nº 1) (Spanish Edition) — D
 rating: 5
 date_read: 2020-12-15
 date_added: 2025-12-30
-bookshelves: ["ensayo", "ciencias-sociales"]
+bookshelves: ["ensayo","ciencias-sociales","ética-tecnológica","tecnología","estudios-de-género","feminismo","política"]
 publication_year: 1985
 publisher: "Kaótica Libros"
 binding: "Kindle Edition"

@@ -9,7 +9,7 @@ binding: "Paperback"
 book_author: "Karios Mainec"
 book_progress: "30"
 book_status: "currently-reading"
-bookshelves: ["currently-reading"]
+bookshelves: ["currently-reading","divulgación-científica","ciencias","pedagogía","educación"]
 date_added: "2026-01-04"
 goodreads_id: "155968362"
 goodreads_url: "https://www.goodreads.com/book/show/155968362"

@@ -13,7 +13,7 @@ book_status: "read"
 book_progress: 100
 date_read: "2025-01"
 date_added: 2026-12-25
-bookshelves: ["read"]
+bookshelves: ["read","estudios-de-género","ciencias-sociales","feminismo","política","teoría-queer"]
 ---
 **Author:** Paul B. Preciado
 **Progress:** 100%

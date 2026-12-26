@@ -12,7 +12,7 @@ book_author: "Simon May"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","estética","filosofía","estudios-culturales","ciencias-sociales","arte","ensayo"]
 ---
 **Author:** Simon May
 **Progress:** 0%

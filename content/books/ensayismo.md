@@ -9,7 +9,7 @@ binding: "Paperback"
 book_author: "Brian Dillon"
 book_progress: "100"
 book_status: "read"
-bookshelves: ["currently-reading", "ensayo", "crítica-literaria", "escritura"]
+bookshelves: ["currently-reading","ensayo","crítica-literaria","escritura","literatura"]
 date_added: "2026-08-30"
 date_read: "2026-11-23"
 goodreads_id: "123985110"

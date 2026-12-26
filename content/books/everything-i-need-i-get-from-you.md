@@ -15,7 +15,7 @@ image_alt: "Everything I Need I Get from You — Kaitlyn Tiffany"
 rating: 5
 date_read: 2023-03-03
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales"]
+bookshelves: ["ciencias-sociales","cultura-digital","tecnología","etnografía","estudios-culturales","comunicación"]
 publication_year: 2022
 publisher: "MCD X FSG Originals"
 binding: "Paperback"

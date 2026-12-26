@@ -12,7 +12,7 @@ book_author: "Martin Heidegger"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","filosofía","introducción-a-la-filosofía"]
 ---
 **Author:** Martin Heidegger
 **Progress:** 0%

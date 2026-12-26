@@ -15,7 +15,7 @@ image_alt: "The Shame Machine: Who Profits in the New Age of Humiliation — Cat
 rating: 4
 date_read: 2024-01-31
 date_added: 2025-02-17
-bookshelves: ["ciencias-sociales", "ensayo", "tecnología"]
+bookshelves: ["ciencias-sociales","ensayo","tecnología","cultura-digital","estudios-culturales"]
 publication_year: 2022
 publisher: "Crown"
 binding: "Hardcover"

@@ -15,7 +15,7 @@ image_alt: "Supersaurio — Meryem El Mehdati"
 rating: 5
 date_read: 2024-04-12
 date_added: 2025-02-21
-bookshelves: ["novelas"]
+bookshelves: ["novelas","literatura"]
 publication_year: 2022
 publisher: "Blackie Books"
 binding: "Hardcover"

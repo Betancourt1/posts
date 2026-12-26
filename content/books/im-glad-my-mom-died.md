@@ -13,7 +13,7 @@ goodreads_url: "https://www.goodreads.com/book/show/59366244"
 image: "https://covers.openlibrary.org/b/isbn/9781982185824-L.jpg?default=false"
 image_alt: "I'm Glad My Mom Died — Jennette McCurdy"
 date_added: 2026-07-11
-bookshelves: ["to-read"]
+bookshelves: ["to-read","memorias","literatura"]
 publication_year: 2022
 publisher: "Simon & Schuster"
 binding: "Hardcover"

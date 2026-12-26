@@ -12,7 +12,7 @@ book_author: "Paulo Freire"
 book_status: "to-read"
 book_progress: 0
 date_added: 2026-12-25
-bookshelves: ["to-read"]
+bookshelves: ["to-read","correspondencia","diarios-y-cartas","pedagogía","educación"]
 ---
 **Author:** Paulo Freire
 **Progress:** 0%
