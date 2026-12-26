@@ -2,6 +2,8 @@
 title: "Qué nos hace humanos"
 date: 2026-12-25
 draft: false
+image: "https://imagessl2.casadellibro.com/a/l/t1/22/9788430605422.jpg"
+image_alt: "Qué nos hace humanos — Matt Ridley"
 search: true
 translationKey: "book-que-nos-hace-humanos"
 summary: "By Matt Ridley · Want to read"

@@ -2,6 +2,8 @@
 title: "Made to Stick"
 date: 2026-12-25
 draft: false
+image: "https://m.media-amazon.com/images/I/71ZtF6rSKYL.jpg"
+image_alt: "Made to Stick — Chip Heath & Dan Heath"
 search: true
 translationKey: "book-made-to-stick"
 summary: "By Chip Heath & Dan Heath · Want to read"

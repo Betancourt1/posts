@@ -2,6 +2,8 @@
 title: "Cápsulas"
 date: 2026-12-25
 draft: false
+image: "https://www.gedisa-mexico.com/backend/vistas/img/libros/isbn/9788474329520.jpg"
+image_alt: "Cápsulas — Mario Bunge"
 search: true
 translationKey: "book-capsulas"
 summary: "By Mario Bunge · Want to read"

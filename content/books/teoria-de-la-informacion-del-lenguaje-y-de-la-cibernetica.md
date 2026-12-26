@@ -2,6 +2,8 @@
 title: "Teoría de la información, del lenguaje y de la cibernética"
 date: 2026-12-25
 draft: false
+image: "https://retrocomputingforum.com/uploads/default/original/2X/0/0cd3f8fe1bf1f8119080503ba72447e97b1f7e9a.jpeg"
+image_alt: "Teoría de la información, del lenguaje y de la cibernética — Jagjit Singh"
 search: true
 translationKey: "book-teoria-de-la-informacion-del-lenguaje-y-de-la-cibernetica"
 summary: "By Jagjit Singh · Want to read"

@@ -2,6 +2,8 @@
 title: "Cartas a Guinea-Bissau"
 date: 2026-12-25
 draft: false
+image: "https://imagessl2.casadellibro.com/a/l/t1/12/9788432303012.jpg"
+image_alt: "Cartas a Guinea-Bissau — Paulo Freire"
 search: true
 translationKey: "book-cartas-a-guinea-bissau"
 summary: "By Paulo Freire · Want to read"

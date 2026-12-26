@@ -2,6 +2,8 @@
 title: "K-Punk"
 date: 2026-12-25
 draft: false
+image: "https://san-serriffe.com/wp-content/uploads/2021/11/2020_San-Serriffe_1999.jpg"
+image_alt: "K-Punk — Mark Fisher"
 search: true
 translationKey: "book-k-punk"
 summary: "By Mark Fisher · Want to read"

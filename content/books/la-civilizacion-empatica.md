@@ -2,6 +2,8 @@
 title: "La civilización empática"
 date: 2026-12-25
 draft: false
+image: "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/fotos/25/original/45175.jpg"
+image_alt: "La civilización empática — Jeremy Rifkin"
 search: true
 translationKey: "book-la-civilizacion-empatica"
 summary: "By Jeremy Rifkin · Want to read"

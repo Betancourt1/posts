@@ -2,6 +2,8 @@
 title: "El doble"
 date: 2026-12-25
 draft: false
+image: "https://pendulo.com/imagenes/9786076/978607641090.GIF"
+image_alt: "El doble — Fiódor Dostoyevski"
 search: true
 translationKey: "book-el-doble"
 summary: "By Fiódor Dostoyevski · Want to read"

@@ -2,6 +2,8 @@
 title: "El hombre rebelde"
 date: 2026-12-25
 draft: false
+image: "https://www.marcialpons.es/media/img/portadas/2020/1/10/9788420676562.jpg"
+image_alt: "El hombre rebelde — Albert Camus"
 search: true
 translationKey: "book-el-hombre-rebelde"
 summary: "By Albert Camus · Want to read"

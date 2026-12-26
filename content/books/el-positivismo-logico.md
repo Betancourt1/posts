@@ -2,6 +2,8 @@
 title: "El positivismo lógico"
 date: 2026-12-25
 draft: false
+image: "https://www.correosclic.gob.mx/images/thumbs/0045386_el-positivismo-logico_550.jpeg"
+image_alt: "El positivismo lógico — A. J. Ayer"
 search: true
 translationKey: "book-el-positivismo-logico"
 summary: "By A. J. Ayer · Want to read"

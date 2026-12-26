@@ -2,6 +2,8 @@
 title: "Infancia"
 date: 2026-12-25
 draft: false
+image: "https://puntoscolombia.vtexassets.com/arquivos/ids/21005662/image-3767554613d247a98c78fadd9261cb0c.jpg?v=638010069339070000"
+image_alt: "Infancia — J. M. Coetzee"
 search: true
 translationKey: "book-infancia"
 summary: "By J. M. Coetzee · Want to read"

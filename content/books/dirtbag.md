@@ -2,6 +2,8 @@
 title: "Dirtbag"
 date: 2026-12-25
 draft: false
+image: "https://www.publishersweekly.com/cover/9781250269621"
+image_alt: "Dirtbag — Amber A'Lee Frost"
 search: true
 translationKey: "book-dirtbag"
 summary: "By Amber A'Lee Frost · Want to read"

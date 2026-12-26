@@ -2,6 +2,8 @@
 title: "Capitalismo caníbal"
 date: 2026-12-25
 draft: false
+image: "https://www.sigloxxieditores.com/media/sigloxxi/images/cover-53059.jpg"
+image_alt: "Capitalismo caníbal — Nancy Fraser"
 search: true
 translationKey: "book-capitalismo-canibal"
 summary: "By Nancy Fraser · Want to read"

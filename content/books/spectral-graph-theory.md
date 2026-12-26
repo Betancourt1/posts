@@ -2,6 +2,8 @@
 title: "Spectral Graph Theory"
 date: 2026-12-25
 draft: false
+image: "https://www.langtoninfo.com/images/cover/41VI6RJp%2B2L.jpg"
+image_alt: "Spectral Graph Theory — Fan R. K. Chung"
 search: true
 translationKey: "book-spectral-graph-theory"
 summary: "By Fan R. K. Chung · Want to read"

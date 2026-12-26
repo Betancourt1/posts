@@ -2,6 +2,8 @@
 title: "La definición del arte"
 date: 2026-12-25
 draft: false
+image: "https://dialnet.unirioja.es/recursos/imagen?entidad=LIBRO&libro=588127&tipo_contenido=74"
+image_alt: "La definición del arte — Umberto Eco"
 search: true
 translationKey: "book-la-definicion-del-arte"
 summary: "By Umberto Eco · Want to read"

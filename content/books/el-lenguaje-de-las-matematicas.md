@@ -2,6 +2,8 @@
 title: "El lenguaje de las matemáticas"
 date: 2026-12-25
 draft: false
+image: "https://www.gonvill.com.mx/imagenes/0260571/02605715.webp"
+image_alt: "El lenguaje de las matemáticas — Raúl Rojas"
 search: true
 translationKey: "book-el-lenguaje-de-las-matematicas"
 summary: "By Raúl Rojas · Want to read"

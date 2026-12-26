@@ -2,6 +2,8 @@
 title: "Del sentimiento trágico de la vida"
 date: 2026-12-25
 draft: false
+image: "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1664261992i/62804145.jpg"
+image_alt: "Del sentimiento trágico de la vida — Miguel de Unamuno"
 search: true
 translationKey: "book-del-sentimiento-tragico-de-la-vida"
 summary: "By Miguel de Unamuno · Want to read"

@@ -2,6 +2,8 @@
 title: "La investigación científica"
 date: 2026-12-25
 draft: false
+image: "https://i.pinimg.com/736x/f5/1e/9a/f51e9ac78dc63dc941b3e9b53b79da49.jpg"
+image_alt: "La investigación científica — Mario Bunge"
 search: true
 translationKey: "book-la-investigacion-cientifica"
 summary: "By Mario Bunge · Want to read"

@@ -2,6 +2,8 @@
 title: "In Code: A Mathematical Journey"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/isbn/9781565123779-us.jpg"
+image_alt: "In Code: A Mathematical Journey — Sarah Flannery & David Flannery"
 search: true
 translationKey: "book-in-code-a-mathematical-journey"
 summary: "By Sarah Flannery & David Flannery · Want to read"

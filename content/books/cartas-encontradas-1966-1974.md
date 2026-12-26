@@ -2,6 +2,8 @@
 title: "Cartas encontradas (1966-1974)"
 date: 2026-12-25
 draft: false
+image: "https://resources.claroshop.com/imagenes-sanborns-ii/1200/9786071676368.jpg"
+image_alt: "Cartas encontradas (1966-1974) — Rosario Castellanos & Raúl Ortiz y Ortiz"
 search: true
 translationKey: "book-cartas-encontradas-1966-1974"
 summary: "By Rosario Castellanos & Raúl Ortiz y Ortiz · Want to read"

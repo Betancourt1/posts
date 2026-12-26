@@ -2,6 +2,8 @@
 title: "Artificios"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/isbn/9788420646060-es.jpg"
+image_alt: "Artificios — Jorge Luis Borges"
 search: true
 translationKey: "book-artificios"
 summary: "By Jorge Luis Borges · Want to read"

@@ -2,6 +2,8 @@
 title: "La filosofía científica"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/31508799356.jpg"
+image_alt: "La filosofía científica — Hans Reichenbach"
 search: true
 translationKey: "book-la-filosofia-cientifica"
 summary: "By Hans Reichenbach · Want to read"

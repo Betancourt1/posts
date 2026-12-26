@@ -2,6 +2,8 @@
 title: "Compendio para entender el Antiguo Testamento"
 date: 2026-12-25
 draft: false
+image: "https://books.google.com.mx/books/content?id=6uIMPQAACAAJ&printsec=frontcover&img=1&zoom=1"
+image_alt: "Compendio para entender el Antiguo Testamento — D. Brent Sandy & Ronald L. Giese Jr."
 search: true
 translationKey: "book-compendio-para-entender-el-antiguo-testamento"
 summary: "By D. Brent Sandy & Ronald L. Giese Jr. · Want to read"

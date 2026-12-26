@@ -2,6 +2,8 @@
 title: "Teología protestante"
 date: 2026-12-25
 draft: false
+image: "https://www.alcanalibros.com/1429290.jpg"
+image_alt: "Teología protestante — José María García Gómez-Heras"
 search: true
 translationKey: "book-teologia-protestante"
 summary: "By José María García Gómez-Heras · Want to read"

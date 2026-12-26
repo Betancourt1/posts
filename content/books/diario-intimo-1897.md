@@ -2,6 +2,8 @@
 title: "Diario íntimo 1897"
 date: 2026-12-25
 draft: false
+image: "https://www.cervantesvirtual.com/portadas/092/0923812/Cover.jpg"
+image_alt: "Diario íntimo 1897 — Miguel de Unamuno"
 search: true
 translationKey: "book-diario-intimo-1897"
 summary: "By Miguel de Unamuno · Want to read"

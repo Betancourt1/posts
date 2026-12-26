@@ -2,6 +2,8 @@
 title: "Metafísica"
 date: 2026-12-25
 draft: false
+image: "https://images.librotea.com/uploads/media/1985/01/01/117-metafisica.jpg"
+image_alt: "Metafísica — Aristóteles"
 search: true
 translationKey: "book-metafisica"
 summary: "By Aristóteles · Want to read"

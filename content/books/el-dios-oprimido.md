@@ -2,6 +2,8 @@
 title: "El Dios oprimido"
 date: 2026-12-25
 draft: false
+image: "https://www.libreriaproteo.com/portadas//0/8/4/7/1/9788429308471.JPG"
+image_alt: "El Dios oprimido — Benjamín González Buelta"
 search: true
 translationKey: "book-el-dios-oprimido"
 summary: "By Benjamín González Buelta · Want to read"

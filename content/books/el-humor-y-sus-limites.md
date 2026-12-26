@@ -2,6 +2,8 @@
 title: "El humor y sus límites"
 date: 2026-12-25
 draft: false
+image: "https://dam.elcorteingles.es/producto/www-001006517120405-00.jpg"
+image_alt: "El humor y sus límites — José María Perceval"
 search: true
 translationKey: "book-el-humor-y-sus-limites"
 summary: "By José María Perceval · Want to read"

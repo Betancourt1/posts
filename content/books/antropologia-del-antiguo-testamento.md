@@ -2,6 +2,8 @@
 title: "Antropología del Antiguo Testamento"
 date: 2026-12-25
 draft: false
+image: "https://www.sigueme.es/docs/libros/beb-099-antropologia-at.jpg"
+image_alt: "Antropología del Antiguo Testamento — Hans Walter Wolff"
 search: true
 translationKey: "book-antropologia-del-antiguo-testamento"
 summary: "By Hans Walter Wolff · Want to read"

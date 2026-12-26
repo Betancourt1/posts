@@ -2,6 +2,8 @@
 title: "El posmodernismo"
 date: 2026-12-25
 draft: false
+image: "https://ww2.ebookelo.com/images/cover/78294.jpg"
+image_alt: "El posmodernismo — Heath White"
 search: true
 translationKey: "book-el-posmodernismo"
 summary: "By Heath White · Want to read"

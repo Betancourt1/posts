@@ -2,6 +2,8 @@
 title: "Contrato social"
 date: 2026-12-25
 draft: false
+image: "https://gandhi.vtexassets.com/arquivos/ids/21988349/Imagen.jpg?v=639332236982700000"
+image_alt: "Contrato social — Jean-Jacques Rousseau"
 search: true
 translationKey: "book-contrato-social"
 summary: "By Jean-Jacques Rousseau · Want to read"

@@ -2,6 +2,8 @@
 title: "Reggaetón: Una revolución latina"
 date: 2026-12-25
 draft: false
+image: "https://img.buzzfeed.com/buzzfeed-static/static/2025-11/28/16/subbuzz/gn9NAq5Mb.png?crop=1478%3A1654%3B0%2C0"
+image_alt: "Reggaetón: Una revolución latina — Pablito Wilson"
 search: true
 translationKey: "book-reggaeton-una-revolucion-latina"
 summary: "By Pablito Wilson · Want to read"

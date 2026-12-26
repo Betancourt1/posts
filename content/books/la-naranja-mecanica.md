@@ -2,6 +2,8 @@
 title: "La naranja mecánica"
 date: 2026-12-25
 draft: false
+image: "https://tienda.hueders.cl/cdn/shop/products/Planeta-lanaranjamecanica-1_1800x.jpg?v=1637962451"
+image_alt: "La naranja mecánica — Anthony Burgess"
 search: true
 translationKey: "book-la-naranja-mecanica"
 summary: "By Anthony Burgess · Want to read"

@@ -2,6 +2,8 @@
 title: "Colores"
 date: 2026-12-25
 draft: false
+image: "https://imagessl7.casadellibro.com/a/l/t1/57/9788449419157.jpg"
+image_alt: "Colores — Victoria Finlay"
 search: true
 translationKey: "book-colores"
 summary: "By Victoria Finlay · Want to read"

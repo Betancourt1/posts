@@ -2,6 +2,8 @@
 title: "Semiología de la representación"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/22926077783.jpg"
+image_alt: "Semiología de la representación — A. Helbo y otros"
 search: true
 translationKey: "book-semiologia-de-la-representacion"
 summary: "By A. Helbo y otros · Want to read"

@@ -2,6 +2,8 @@
 title: "Behind the Screen"
 date: 2026-12-25
 draft: false
+image: "https://img1.od-cdn.com/ImageType-100/0955-1/{A52BA0DF-8631-40DC-BA8E-6336FCA0ABBD}Img100.jpg"
+image_alt: "Behind the Screen — Sarah T. Roberts"
 search: true
 translationKey: "book-behind-the-screen"
 summary: "By Sarah T. Roberts · Want to read"

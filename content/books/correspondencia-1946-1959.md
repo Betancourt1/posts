@@ -2,6 +2,8 @@
 title: "Correspondencia 1946-1959"
 date: 2026-12-25
 draft: false
+image: "https://imagedelivery.net/4fYuQyy-r8_rpBpcY7lH_A/falabellaCO/130043518_01/public"
+image_alt: "Correspondencia 1946-1959 — Albert Camus & René Char"
 search: true
 translationKey: "book-correspondencia-1946-1959"
 summary: "By Albert Camus & René Char · Want to read"

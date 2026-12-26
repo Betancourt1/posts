@@ -2,6 +2,8 @@
 title: "Juventud"
 date: 2026-12-25
 draft: false
+image: "https://m.media-amazon.com/images/I/71F01BLYCTL._SY522_.jpg"
+image_alt: "Juventud — J. M. Coetzee"
 search: true
 translationKey: "book-juventud"
 summary: "By J. M. Coetzee · Want to read"

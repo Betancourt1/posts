@@ -2,6 +2,8 @@
 title: "The Cost of Rights"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/isbn/9780393320336-us.jpg"
+image_alt: "The Cost of Rights — Stephen Holmes & Cass R. Sunstein"
 search: true
 translationKey: "book-the-cost-of-rights"
 summary: "By Stephen Holmes & Cass R. Sunstein · Want to read"

@@ -2,6 +2,8 @@
 title: "Ensayos exegéticos"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/30182507082.jpg"
+image_alt: "Ensayos exegéticos — Ernst Käsemann"
 search: true
 translationKey: "book-ensayos-exegeticos"
 summary: "By Ernst Käsemann · Want to read"

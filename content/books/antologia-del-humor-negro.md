@@ -2,6 +2,8 @@
 title: "Antología del humor negro"
 date: 2026-12-25
 draft: false
+image: "https://cms.anagrama-ed.es/uploads/media/portadas/0001/20/thumb_19989_portadas_big.jpeg"
+image_alt: "Antología del humor negro — André Breton"
 search: true
 translationKey: "book-antologia-del-humor-negro"
 summary: "By André Breton · Want to read"

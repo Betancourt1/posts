@@ -2,6 +2,8 @@
 title: "I Am a Strange Loop"
 date: 2026-12-25
 draft: false
+image: "https://www.hbglibrary.com/wp-content/uploads/2025/06/9780465030798.jpg?w=423"
+image_alt: "I Am a Strange Loop — Douglas R. Hofstadter"
 search: true
 translationKey: "book-i-am-a-strange-loop"
 summary: "By Douglas R. Hofstadter · Want to read"

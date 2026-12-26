@@ -2,6 +2,8 @@
 title: "Clics contra la humanidad"
 date: 2026-12-25
 draft: false
+image: "https://gatopardoediciones.es/wp-content/uploads/2020/12/01_ClicsContraHum-671x1024.jpg"
+image_alt: "Clics contra la humanidad — James Williams"
 search: true
 translationKey: "book-clics-contra-la-humanidad"
 summary: "By James Williams · Want to read"

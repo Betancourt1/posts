@@ -2,6 +2,8 @@
 title: "Between Us"
 date: 2026-12-25
 draft: false
+image: "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1650681597l/58999194.jpg"
+image_alt: "Between Us — Batja Mesquita"
 search: true
 translationKey: "book-between-us"
 summary: "By Batja Mesquita · Want to read"

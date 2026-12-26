@@ -2,6 +2,8 @@
 title: "Grandes cuentistas"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/31260874085.jpg"
+image_alt: "Grandes cuentistas — Varios autores"
 search: true
 translationKey: "book-grandes-cuentistas"
 summary: "By Varios autores · Want to read"

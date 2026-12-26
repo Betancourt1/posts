@@ -2,6 +2,8 @@
 title: "Cuentos de la Alhambra"
 date: 2026-12-25
 draft: false
+image: "https://www.alianzaeditorial.es/imagenes/libros/grande/9788420691404-cuentos-de-la-alhambra.jpg"
+image_alt: "Cuentos de la Alhambra — Washington Irving"
 search: true
 translationKey: "book-cuentos-de-la-alhambra"
 summary: "By Washington Irving · Want to read"

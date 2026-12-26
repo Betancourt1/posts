@@ -2,6 +2,8 @@
 title: "Los orígenes del fundamentalismo"
 date: 2026-12-25
 draft: false
+image: "https://i.ebayimg.com/images/g/w1QAAOSwrWBhnXS7/s-l1200.jpg"
+image_alt: "Los orígenes del fundamentalismo — Karen Armstrong"
 search: true
 translationKey: "book-los-origenes-del-fundamentalismo"
 summary: "By Karen Armstrong · Want to read"

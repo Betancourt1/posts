@@ -2,6 +2,8 @@
 title: "Filosofía del cuidado"
 date: 2026-12-25
 draft: false
+image: "https://mexico.tiendateatral.com/4643-large_default/libro-filosofia-del-cuidado.jpg"
+image_alt: "Filosofía del cuidado — Boris Groys"
 search: true
 translationKey: "book-filosofia-del-cuidado"
 summary: "By Boris Groys · Want to read"

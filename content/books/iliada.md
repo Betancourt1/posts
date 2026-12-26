@@ -2,6 +2,8 @@
 title: "Ilíada"
 date: 2026-12-25
 draft: false
+image: "https://http2.mlstatic.com/D_Q_NP_849784-MLU78027005100_082024-O.webp"
+image_alt: "Ilíada — Homero"
 search: true
 translationKey: "book-iliada"
 summary: "By Homero · Want to read"

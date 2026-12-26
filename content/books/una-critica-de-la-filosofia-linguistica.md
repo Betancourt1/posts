@@ -2,6 +2,8 @@
 title: "Una crítica de la filosofía lingüística"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/32507924171.jpg"
+image_alt: "Una crítica de la filosofía lingüística — C. W. K. Mundle"
 search: true
 translationKey: "book-una-critica-de-la-filosofia-linguistica"
 summary: "By C. W. K. Mundle · Want to read"

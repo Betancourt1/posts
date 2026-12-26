@@ -2,6 +2,8 @@
 title: "El chamanismo y las técnicas arcaicas del éxtasis"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/32071950597.jpg"
+image_alt: "El chamanismo y las técnicas arcaicas del éxtasis — Mircea Eliade"
 search: true
 translationKey: "book-el-chamanismo-y-las-tecnicas-arcaicas-del-extasis"
 summary: "By Mircea Eliade · Want to read"

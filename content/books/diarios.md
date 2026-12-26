@@ -2,6 +2,8 @@
 title: "Diarios"
 date: 2026-12-25
 draft: false
+image: "https://pendulo.com/imagenes/9788426/978842642548.GIF"
+image_alt: "Diarios — Alejandra Pizarnik"
 search: true
 translationKey: "book-diarios"
 summary: "By Alejandra Pizarnik · Want to read"

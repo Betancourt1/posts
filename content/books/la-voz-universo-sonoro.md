@@ -2,6 +2,8 @@
 title: "La voz: universo sonoro"
 date: 2026-12-25
 draft: false
+image: "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1492541070i/34879004.jpg"
+image_alt: "La voz: universo sonoro — Alma Velasco"
 search: true
 translationKey: "book-la-voz-universo-sonoro"
 summary: "By Alma Velasco · Want to read"

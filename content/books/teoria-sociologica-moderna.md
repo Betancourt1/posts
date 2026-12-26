@@ -2,6 +2,8 @@
 title: "Teoría sociológica moderna"
 date: 2026-12-25
 draft: false
+image: "https://imgv2-1-f.scribdassets.com/img/document/312678608/original/05dc092fbf/1702709386?v=1"
+image_alt: "Teoría sociológica moderna — George Ritzer"
 search: true
 translationKey: "book-teoria-sociologica-moderna"
 summary: "By George Ritzer · Want to read"

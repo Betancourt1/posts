@@ -2,6 +2,8 @@
 title: "How to Do Nothing"
 date: 2026-12-25
 draft: false
+image: "https://images1.penguinrandomhouse.com/cover/9781612197494"
+image_alt: "How to Do Nothing — Jenny Odell"
 search: true
 translationKey: "book-how-to-do-nothing"
 summary: "By Jenny Odell · Want to read"

@@ -2,6 +2,8 @@
 title: "Gog"
 date: 2026-12-25
 draft: false
+image: "https://pictures.abebooks.com/inventory/30748747152.jpg"
+image_alt: "Gog — Giovanni Papini"
 search: true
 translationKey: "book-gog"
 summary: "By Giovanni Papini · Want to read"

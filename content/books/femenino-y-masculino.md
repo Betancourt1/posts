@@ -2,6 +2,8 @@
 title: "Femenino y masculino"
 date: 2026-12-25
 draft: false
+image: "https://cdn.agapea.com/Editorial-Trotta-S-A-/Femenino-y-masculino-i7n104085.jpg"
+image_alt: "Femenino y masculino — Rose Marie Muraro & Leonardo Boff"
 search: true
 translationKey: "book-femenino-y-masculino"
 summary: "By Rose Marie Muraro & Leonardo Boff · Want to read"

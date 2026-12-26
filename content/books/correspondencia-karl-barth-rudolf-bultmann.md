@@ -2,6 +2,8 @@
 title: "Correspondencia"
 date: 2026-12-25
 draft: false
+image: "https://www.tvz-verlag.ch/_cover_media/400b/9783290109165.jpg"
+image_alt: "Correspondencia — Karl Barth & Rudolf Bultmann"
 search: true
 translationKey: "book-correspondencia-karl-barth-rudolf-bultmann"
 summary: "By Karl Barth & Rudolf Bultmann · Want to read"

@@ -2,6 +2,8 @@
 title: "Meta-futuros"
 date: 2026-12-25
 draft: false
+image: "https://edicionesholobionte.com/wp-content/uploads/2021/01/meta-futuros_portada-2-608x1024.jpg"
+image_alt: "Meta-futuros — Armen Avanessian"
 search: true
 translationKey: "book-meta-futuros"
 summary: "By Armen Avanessian · Want to read"

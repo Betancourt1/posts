@@ -2,6 +2,8 @@
 title: "Ritual"
 date: 2026-12-25
 draft: false
+image: "https://www.hachette.com.au/content/books/9781800812628.jpg"
+image_alt: "Ritual — Dimitris Xygalatas"
 search: true
 translationKey: "book-ritual"
 summary: "By Dimitris Xygalatas · Want to read"

@@ -2,6 +2,8 @@
 title: "Intelectuales"
 date: 2026-12-25
 draft: false
+image: "https://baproar.vtexassets.com/arquivos/ids/1097491-800-auto?aspect=true&height=auto&v=638544154372200000&width=800"
+image_alt: "Intelectuales — Carlos Altamirano"
 search: true
 translationKey: "book-intelectuales"
 summary: "By Carlos Altamirano · Want to read"

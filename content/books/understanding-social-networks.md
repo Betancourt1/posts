@@ -2,6 +2,8 @@
 title: "Understanding Social Networks"
 date: 2026-12-25
 draft: false
+image: "https://books.google.com.mx/books/content?id=yVcTmVeE3j0C&printsec=frontcover&img=1&zoom=1&edge=curl"
+image_alt: "Understanding Social Networks — Charles Kadushin"
 search: true
 translationKey: "book-understanding-social-networks"
 summary: "By Charles Kadushin · Want to read"

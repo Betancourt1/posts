@@ -2,6 +2,8 @@
 title: "Diario"
 date: 2026-12-25
 draft: false
+image: "https://cms.anagrama-ed.es/uploads/media/portadas/0001/19/thumb_18030_portadas_big.jpeg"
+image_alt: "Diario — Hélène Berr"
 search: true
 translationKey: "book-diario"
 summary: "By Hélène Berr · Want to read"
