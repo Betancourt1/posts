@@ -1,0 +1,17 @@
+---
+title: "Predictive Analytics"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-predictive-analytics"
+summary: "By Eric Siegel · Want to read"
+tags: ["book","to-read"]
+book_author: "Eric Siegel"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Eric Siegel
+**Progress:** 0%
+**Added:** 2026-12-25

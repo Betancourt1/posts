@@ -1,0 +1,17 @@
+---
+title: "Accelerate"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-accelerate"
+summary: "By Nicole Forsgren, Jez Humble & Gene Kim · Want to read"
+tags: ["book","to-read"]
+book_author: "Nicole Forsgren, Jez Humble & Gene Kim"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Nicole Forsgren, Jez Humble & Gene Kim
+**Progress:** 0%
+**Added:** 2026-12-25

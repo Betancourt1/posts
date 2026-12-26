@@ -1,0 +1,17 @@
+---
+title: "El fracaso de la matemática moderna"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-el-fracaso-de-la-matematica-moderna"
+summary: "By Morris Kline · Want to read"
+tags: ["book","to-read"]
+book_author: "Morris Kline"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Morris Kline
+**Progress:** 0%
+**Added:** 2026-12-25

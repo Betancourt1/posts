@@ -1,0 +1,17 @@
+---
+title: "Dynamics On and Of Complex Networks"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-dynamics-on-and-of-complex-networks"
+summary: "By Niloy Ganguly, Andreas Deutsch & Animesh Mukherjee · Want to read"
+tags: ["book","to-read"]
+book_author: "Niloy Ganguly, Andreas Deutsch & Animesh Mukherjee"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Niloy Ganguly, Andreas Deutsch & Animesh Mukherjee
+**Progress:** 0%
+**Added:** 2026-12-25

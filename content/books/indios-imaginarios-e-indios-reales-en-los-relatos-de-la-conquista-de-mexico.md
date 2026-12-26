@@ -1,0 +1,17 @@
+---
+title: "Indios imaginarios e indios reales en los relatos de la conquista de México"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-indios-imaginarios-e-indios-reales-en-los-relatos-de-la-conquista-de-mexico"
+summary: "By Guy Rozat Dupeyron · Want to read"
+tags: ["book","to-read"]
+book_author: "Guy Rozat Dupeyron"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Guy Rozat Dupeyron
+**Progress:** 0%
+**Added:** 2026-12-25

@@ -1,0 +1,17 @@
+---
+title: "El principio de responsabilidad"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-el-principio-de-responsabilidad"
+summary: "By Hans Jonas · Want to read"
+tags: ["book","to-read"]
+book_author: "Hans Jonas"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Hans Jonas
+**Progress:** 0%
+**Added:** 2026-12-25

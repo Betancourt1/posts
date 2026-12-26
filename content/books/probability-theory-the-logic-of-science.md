@@ -1,0 +1,17 @@
+---
+title: "Probability Theory: The Logic of Science"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-probability-theory-the-logic-of-science"
+summary: "By E. T. Jaynes · Want to read"
+tags: ["book","to-read"]
+book_author: "E. T. Jaynes"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** E. T. Jaynes
+**Progress:** 0%
+**Added:** 2026-12-25

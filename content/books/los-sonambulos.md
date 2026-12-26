@@ -1,0 +1,17 @@
+---
+title: "Los sonámbulos"
+date: 2026-12-25
+draft: false
+search: true
+translationKey: "book-los-sonambulos"
+summary: "By Arthur Koestler · Want to read"
+tags: ["book","to-read"]
+book_author: "Arthur Koestler"
+book_status: "to-read"
+book_progress: 0
+date_added: 2026-12-25
+bookshelves: ["to-read"]
+---
+**Author:** Arthur Koestler
+**Progress:** 0%
+**Added:** 2026-12-25
