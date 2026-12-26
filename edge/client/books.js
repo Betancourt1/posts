@@ -1,8 +1,8 @@
 export const BOOK_BATCH_SIZE = 6;
 const VIEW_STORAGE_KEY = "books-read-view";
 
-export function nextBookBatch(remaining) {
-  const revealCount = Math.min(BOOK_BATCH_SIZE, Math.max(0, remaining));
+export function nextBookBatch(remaining, showAll = false) {
+  const revealCount = Math.max(0, showAll ? remaining : Math.min(BOOK_BATCH_SIZE, remaining));
   const nextRemaining = Math.max(0, remaining - revealCount);
 
   return {
@@ -78,16 +78,11 @@ export function initBookShelves(root = document) {
   function updateMoreButton(shelfEl) {
     const button = shelfEl.querySelector("[data-book-more]");
     if (!button) return;
-    if (isFiltering()) {
-      button.hidden = true;
-      return;
-    }
+    const showAll = shelfEl.querySelector("[data-book-show-all]");
     const hiddenRows = shelfEl.querySelectorAll("[data-book-extra][hidden]");
-    if (hiddenRows.length === 0) {
-      button.hidden = true;
-      return;
-    }
-    button.hidden = false;
+    button.hidden = isFiltering() || hiddenRows.length === 0;
+    if (showAll) showAll.hidden = button.hidden || hiddenRows.length <= BOOK_BATCH_SIZE;
+    if (button.hidden) return;
     const nextCount = Math.min(BOOK_BATCH_SIZE, hiddenRows.length);
     button.textContent = bookMoreLabel(button.dataset.labelTemplate, nextCount);
   }
@@ -149,9 +144,10 @@ export function initBookShelves(root = document) {
     const button = shelfEl.querySelector("[data-book-more]");
     if (!button) return;
 
-    button.addEventListener("click", () => {
+    const showAll = shelfEl.querySelector("[data-book-show-all]");
+    function reveal(event) {
       const hiddenRows = Array.from(shelfEl.querySelectorAll("[data-book-extra][hidden]"));
-      const batch = nextBookBatch(hiddenRows.length);
+      const batch = nextBookBatch(hiddenRows.length, event.currentTarget === showAll);
       const revealedRows = hiddenRows.slice(0, batch.revealCount);
 
       revealedRows.forEach((row) => {
@@ -159,16 +155,14 @@ export function initBookShelves(root = document) {
         row.dataset.bookRevealed = "true";
       });
 
-      if (batch.nextRemaining === 0) {
-        if (document.activeElement === button) {
-          revealedRows[0]?.querySelector("a")?.focus({ preventScroll: true });
-        }
-        button.hidden = true;
-        return;
+      if (batch.nextRemaining === 0 && document.activeElement === event.currentTarget) {
+        revealedRows[0]?.querySelector("a")?.focus({ preventScroll: true });
       }
+      updateMoreButton(shelfEl);
+    }
 
-      button.textContent = bookMoreLabel(button.dataset.labelTemplate, batch.nextLabelCount);
-    });
+    button.addEventListener("click", reveal);
+    showAll?.addEventListener("click", reveal);
   });
 
   if (viewTarget && viewButtons.length > 0) {

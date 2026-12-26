@@ -252,6 +252,16 @@ const batchSize = 6;
             {moreLabel.replace("{count}", String(Math.min(batchSize, group.remainingBooks.length)))}
           </button>
         )}
+        {group.status === "to-read" && group.remainingBooks.length > batchSize && (
+          <button
+            type="button"
+            class="book-shelf-more-button"
+            data-book-show-all
+            aria-controls={`book-shelf-list-${group.status}`}
+          >
+            Show all
+          </button>
+        )}
       </section>
     );
   })}

@@ -76,6 +76,14 @@ test("reveals books in independent batches of six", () => {
   assert.equal(secondShelf.nextRemaining, 71);
 });
 
+test("show all reveals every remaining book in one batch", () => {
+  assert.deepEqual(nextBookBatch(1203, true), {
+    revealCount: 1203,
+    nextRemaining: 0,
+    nextLabelCount: 0,
+  });
+});
+
 test("localizes the next batch label", () => {
   assert.equal(bookMoreLabel("Show {count} more", 6), "Show 6 more");
   assert.equal(bookMoreLabel("Show {count} more", 2), "Show 2 more");
@@ -127,6 +135,7 @@ test("renders hidden rows, filter controls, covers default view, and BookDetail"
   assert.match(books, /data-view=\{isRead \? "grid" : undefined\}/);
   assert.match(books, /remainingBooks\.map[\s\S]*initiallyHidden/);
   assert.match(books, /data-book-more/);
+  assert.match(books, /data-book-show-all/);
   assert.match(books, /Math\.min\(batchSize, group\.remainingBooks\.length\)/);
   assert.doesNotMatch(books, /<details|<summary/);
   assert.match(bookRow, /data-book-extra=\{initiallyHidden/);

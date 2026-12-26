@@ -1799,6 +1799,10 @@ button.quotes-order-option:focus-visible {
   cursor: pointer;
 }
 
+.book-shelf-more-button + .book-shelf-more-button {
+  margin-inline-start: 1.25rem;
+}
+
 .book-shelf-more-button[hidden] {
   display: none;
 }
