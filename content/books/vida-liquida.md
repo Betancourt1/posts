@@ -10,10 +10,12 @@ summary: "By Zygmunt Bauman · Read"
 tags: ["book","read"]
 book_author: "Zygmunt Bauman"
 book_status: "read"
+date_read: "2025-02"
 book_progress: 100
 date_added: 2026-12-25
 bookshelves: ["read","sociología","ciencias-sociales","ensayo"]
 ---
 **Author:** Zygmunt Bauman
 **Progress:** 100%
+**Finished:** 2025-02
 **Added:** 2026-12-25

@@ -8,6 +8,7 @@ summary: "By Brigitte Vasallo · Read · 5/5"
 tags: ["book","read","aphorisms","social-sciences","language","class","inclusion","politics"]
 book_author: "Brigitte Vasallo"
 book_status: "read"
+date_read: "2026-02"
 goodreads_id: "57406497"
 goodreads_url: "https://www.goodreads.com/book/show/57406497"
 image: "https://covers.openlibrary.org/b/isbn/9788418100994-L.jpg?default=false"
@@ -23,6 +24,7 @@ isbn13: "9788418100994"
 ---
 **Author:** Brigitte Vasallo
 **Status:** Read
+**Finished:** 2026-02
 **My rating:** 5/5
 **Added:** 2026-03-22
 **Published:** 2021

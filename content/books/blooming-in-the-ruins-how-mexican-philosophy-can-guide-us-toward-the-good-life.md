@@ -8,6 +8,7 @@ image_alt: "Blooming in the ruins: how Mexican Philosophy can guide us toward th
 book_author: "Carlos Alberto Sánchez"
 book_progress: "100"
 book_status: "read"
+date_read: "2026-05"
 rating: "5"
 translationKey: "book-blooming-in-the-ruins-how-mexican-philosophy-can-guide-us-toward-the-good-life"
 bookshelves: ["filosofía-contemporánea","filosofía","ensayo"]
@@ -15,6 +16,7 @@ bookshelves: ["filosofía-contemporánea","filosofía","ensayo"]
 
 **Author:** Carlos Alberto Sánchez
 **Progress:** 100%
+**Finished:** 2026-05
 **My rating:** 5/5
 
 ## My review

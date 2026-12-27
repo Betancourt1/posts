@@ -9,6 +9,7 @@ binding: "Hardcover"
 book_author: "Sherry Turkle"
 book_progress: "100"
 book_status: "read"
+date_read: "2025-03"
 bookshelves: ["currently-reading","ciencias-sociales","tecnología","cultura-digital","sociología"]
 date_added: "2025-02-17"
 goodreads_id: "8694125"
@@ -23,6 +24,7 @@ translationKey: "goodreads-8694125"
 
 **Author:** Sherry Turkle
 **Progress:** 100%
+**Finished:** 2025-03
 **Added:** 2025-02-17
 **Published:** 2011
 **Publisher:** Basic Books

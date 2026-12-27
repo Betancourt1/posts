@@ -9,6 +9,7 @@ binding: "Paperback"
 book_author: "Stephen Few"
 book_progress: "100"
 book_status: "read"
+date_read: "2026-01"
 bookshelves: ["currently-reading","visualización-de-datos","tecnología","tableros","diseño-de-información","diseño","libro-técnico"]
 date_added: "2025-12-24"
 goodreads_id: "336258"
@@ -23,6 +24,7 @@ translationKey: "goodreads-336258"
 
 **Author:** Stephen Few
 **Progress:** 100%
+**Finished:** 2026-01
 **Added:** 2025-12-24
 **Published:** 2010
 **Publisher:** O'REILLY & ASSOCIATES
