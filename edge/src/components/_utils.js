@@ -108,7 +108,7 @@ export function compareBookDates(left, right) {
   const date = (book) => displayDate(book.status === "read" ? book.dateRead : book.dateAdded || book.date);
   const a = date(left);
   const b = date(right);
-  return a && b ? a.localeCompare(b) : Number(!a) - Number(!b);
+  return a && b ? b.localeCompare(a) : Number(!a) - Number(!b);
 }
 
 export function bookReadYear(dateRead) {

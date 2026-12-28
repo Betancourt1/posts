@@ -26,14 +26,14 @@ const layoutPath = new URL("../src/layouts/SiteLayout.astro", import.meta.url);
 const siteCssPath = new URL("../../static/css/site.css", import.meta.url);
 const booksContentPath = new URL("../../content/books/", import.meta.url);
 
-test("orders each shelf oldest first, preserving ties and putting unknown dates last", () => {
-  const early = { status: "read", dateRead: "2013-03" };
-  const late = { status: "read", dateRead: "2026-01-10", review: "Reviewed" };
+test("orders each shelf newest first, preserving ties and putting unknown dates last", () => {
+  const early = { status: "read", dateRead: "2013-03", review: "Reviewed" };
+  const late = { status: "read", dateRead: "2026-01-10" };
   const unknown = { status: "read", date: "2010-01-01" };
-  assert.deepEqual([unknown, late, early].sort(compareBookDates), [early, late, unknown]);
+  assert.deepEqual([unknown, early, late].sort(compareBookDates), [late, early, unknown]);
   for (const status of ["currently-reading", "to-read"]) {
     const added = { status, dateAdded: "2025-01-01", date: "2026-01-01" };
-    assert.ok(compareBookDates(added, { status, date: "2025-02-01" }) < 0);
+    assert.ok(compareBookDates(added, { status, date: "2025-02-01" }) > 0);
     assert.equal(compareBookDates(added, { status, date: "2025-01-01" }), 0);
   }
 });
