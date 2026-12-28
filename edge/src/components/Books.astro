@@ -1,7 +1,7 @@
 ---
 import topicGroups from "./book-topics.json";
 import BookRow from "./BookRow.astro";
-import { bookReadYear, formatShelfLabel, normalizeBookshelves } from "./_utils";
+import { compareBookDates, bookReadYear, formatShelfLabel, normalizeBookshelves } from "./_utils";
 import type { BookItem } from "./types";
 
 interface Props {
@@ -49,14 +49,7 @@ const groups = [
 const grouped = groups.map((group) => {
   const groupBooks = visibleBooks
     .filter((book) => book.status === group.status)
-    .sort((left, right) => {
-      if (group.status !== "read") return 0;
-      const reviewDiff = Number(Boolean(right.review)) - Number(Boolean(left.review));
-      if (reviewDiff !== 0) return reviewDiff;
-      const leftYear = String(left.dateRead || left.date || "");
-      const rightYear = String(right.dateRead || right.date || "");
-      return rightYear.localeCompare(leftYear);
-    });
+    .sort(compareBookDates);
   return {
     ...group,
     books: groupBooks,

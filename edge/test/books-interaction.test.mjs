@@ -12,6 +12,7 @@ import {
 } from "../client/books.js";
 import {
   bookReadYear,
+  compareBookDates,
   formatShelfLabel,
   normalizeBookshelves,
   previewBookCoverUrl,
@@ -24,6 +25,18 @@ const bookDetailPath = new URL("../src/components/BookDetail.astro", import.meta
 const layoutPath = new URL("../src/layouts/SiteLayout.astro", import.meta.url);
 const siteCssPath = new URL("../../static/css/site.css", import.meta.url);
 const booksContentPath = new URL("../../content/books/", import.meta.url);
+
+test("orders each shelf oldest first, preserving ties and putting unknown dates last", () => {
+  const early = { status: "read", dateRead: "2013-03" };
+  const late = { status: "read", dateRead: "2026-01-10", review: "Reviewed" };
+  const unknown = { status: "read", date: "2010-01-01" };
+  assert.deepEqual([unknown, late, early].sort(compareBookDates), [early, late, unknown]);
+  for (const status of ["currently-reading", "to-read"]) {
+    const added = { status, dateAdded: "2025-01-01", date: "2026-01-01" };
+    assert.ok(compareBookDates(added, { status, date: "2025-02-01" }) < 0);
+    assert.equal(compareBookDates(added, { status, date: "2025-01-01" }), 0);
+  }
+});
 
 test("book cover verifier rejects placeholder dimensions", () => {
   assert.equal(hasUsableCoverDimensions({ width: 1, height: 1 }), false);

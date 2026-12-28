@@ -446,6 +446,7 @@ const isMapMural = model.layout === "single"
         progress: book.frontMatter?.book_progress,
         rating: book.frontMatter?.rating,
         dateRead: book.frontMatter?.date_read,
+        dateAdded: book.frontMatter?.date_added,
         pages: book.frontMatter?.pages,
         bookshelves: Array.isArray(book.frontMatter?.bookshelves) ? book.frontMatter.bookshelves : [],
         review: bookReview(book.bodyMarkdown),

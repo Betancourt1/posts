@@ -104,6 +104,13 @@ export function formatShelfLabel(slug) {
   return clean.charAt(0).toLocaleUpperCase("es") + clean.slice(1);
 }
 
+export function compareBookDates(left, right) {
+  const date = (book) => displayDate(book.status === "read" ? book.dateRead : book.dateAdded || book.date);
+  const a = date(left);
+  const b = date(right);
+  return a && b ? a.localeCompare(b) : Number(!a) - Number(!b);
+}
+
 export function bookReadYear(dateRead) {
   if (!dateRead) return "";
   const match = String(dateRead instanceof Date ? dateRead.toISOString() : dateRead).match(/^(\d{4})/);
