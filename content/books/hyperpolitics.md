@@ -6,14 +6,13 @@ image: "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/26/91/f2/2691
 image_alt: "Hyperpolitics — Anton Jäger"
 search: true
 translationKey: "book-hyperpolitics"
-summary: "By Anton Jäger · Want to read"
-tags: ["book","to-read"]
+summary: "By Anton Jäger · Reading"
+tags: ["book","currently-reading"]
 book_author: "Anton Jäger"
-book_status: "to-read"
-book_progress: 0
+book_status: "currently-reading"
 date_added: 2026-12-25
-bookshelves: ["to-read","teoría-política","política"]
+bookshelves: ["currently-reading","teoría-política","política"]
 ---
 **Author:** Anton Jäger
-**Progress:** 0%
+**Progress:** not set
 **Added:** 2026-12-25
