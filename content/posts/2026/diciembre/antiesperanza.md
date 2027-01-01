@@ -1,10 +1,8 @@
 ---
 title: "Antiesperanza"
 date: 2026-12-31
-draft: true
-tags: []
+tags: ["politics", "future", "philosophy", "essay"]
 summary: "Un año"
-hidden: true
 essay: false
 pinned: false
 technical: false
