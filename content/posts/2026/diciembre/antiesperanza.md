@@ -4,7 +4,7 @@ date: 2026-12-31
 tags: ["politics", "future", "philosophy", "essay"]
 summary: "Un año"
 essay: false
-pinned: false
+pinned: true
 technical: false
 ---
 
